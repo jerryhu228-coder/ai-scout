@@ -1,0 +1,10 @@
+{
+  "grid_lmp_spread": {
+    "source_url": "https://api.pjm.com/api/v1/rt_hrl_lmps",
+    "status": "unavailable",
+    "stale": false,
+    "source_error": "ValueError: PJM HTTP 401，请检查 PJM_API_KEY 或 ~/.config/ai_scout/pjm_api_key",
+    "signal_level": "unknown"
+  },
+  "updated_at": "2026-12-28T03:50:31Z"
+}

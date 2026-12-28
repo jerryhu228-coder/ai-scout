@@ -1,0 +1,80 @@
+{
+  "robotics_alt": {
+    "status": "ok",
+    "source_error": null,
+    "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+    "fetched_at": "2026-12-28T01:07:17Z",
+    "stale": false,
+    "signal_level": "normal",
+    "lerobot": {
+      "status": "ok",
+      "source_error": null,
+      "source_url": "https://huggingface.co/api/models?search=lerobot&sort=lastModified&direction=-1&limit=1000&full=true",
+      "active_models_30d": 96,
+      "sample_size": 1000,
+      "public_models": 994,
+      "lower_bound": false,
+      "window_start": "2026-11-28T01:07:17+00:00",
+      "window_end": "2026-12-28T01:07:17Z",
+      "value": "96 个",
+      "summary_note": "LeRobot 30 天内更新 96 个",
+      "stale": false,
+      "fetched_at": "2026-12-28T01:07:19Z"
+    },
+    "companies": {
+      "2049": {
+        "name": "上银",
+        "ym": "2026-11",
+        "revenue_ntd": 2902272000,
+        "yoy_pct": 33.0,
+        "mom_pct": 1.82,
+        "revenues_ntd": {
+          "2026-11": 2902272000,
+          "2026-10": 2850292000,
+          "2025-11": 2182233000
+        },
+        "months": [
+          "2026-10",
+          "2026-11"
+        ],
+        "trend_series": [
+          28.50292,
+          29.02272
+        ],
+        "fetched_at": "2026-12-28T01:07:17Z",
+        "signal_level": "normal",
+        "stale": false,
+        "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+        "error": null
+      },
+      "1597": {
+        "name": "直得",
+        "ym": "2026-11",
+        "revenue_ntd": 153131000,
+        "yoy_pct": 39.76,
+        "mom_pct": 3.17,
+        "revenues_ntd": {
+          "2026-11": 153131000,
+          "2026-10": 148433000,
+          "2025-11": 109568000
+        },
+        "months": [
+          "2026-10",
+          "2026-11"
+        ],
+        "trend_series": [
+          1.48433,
+          1.53131
+        ],
+        "fetched_at": "2026-12-28T01:07:17Z",
+        "signal_level": "normal",
+        "stale": false,
+        "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+        "error": null
+      }
+    },
+    "value": "+33.00% / +39.76%",
+    "summary_note": "上银 / 直得 营收同比 · LeRobot 30 天内更新 96 个"
+  },
+  "updated_at": "2026-12-28T01:07:17Z"
+}

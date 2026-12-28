@@ -1,0 +1,56 @@
+{
+  "updated_at": "2026-12-28T01:17:23Z",
+  "tsmc": {
+    "fetched_at": "2026-12-28T01:17:23Z",
+    "source_url": "https://investor.tsmc.com/english/monthly-revenue/2026",
+    "monthly": [
+      {
+        "ym": "2026-06",
+        "revenue_ntd_billion": 442.68,
+        "yoy_pct": 67.9,
+        "mom_pct": 6.16
+      },
+      {
+        "ym": "2026-07",
+        "revenue_ntd_billion": 467.58,
+        "yoy_pct": 44.7,
+        "mom_pct": 5.62
+      },
+      {
+        "ym": "2026-08",
+        "revenue_ntd_billion": 514.806,
+        "yoy_pct": 53.3,
+        "mom_pct": 10.1
+      },
+      {
+        "ym": "2026-09",
+        "revenue_ntd_billion": 511.857,
+        "yoy_pct": 54.6,
+        "mom_pct": -0.57
+      },
+      {
+        "ym": "2026-10",
+        "revenue_ntd_billion": 586.89,
+        "yoy_pct": 59.7,
+        "mom_pct": 14.66
+      },
+      {
+        "ym": "2026-11",
+        "revenue_ntd_billion": 561.907,
+        "yoy_pct": 63.5,
+        "mom_pct": -4.26
+      }
+    ],
+    "trend_series": [
+      67.9,
+      44.7,
+      53.3,
+      54.6,
+      59.7,
+      63.5
+    ],
+    "signal_level": "normal",
+    "signal_reason": "同比达到 30% 且未连续两个月走弱",
+    "error": null
+  }
+}

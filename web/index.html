@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>AI Scout · AI 产业链全景地图</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css?v=21">
+  <script>
+    try { if (localStorage.getItem('ai-scout.theme') === 'light') document.documentElement.dataset.theme = 'light' } catch {}
+  </script>
+  <link rel="stylesheet" href="watchlist.css">
+  <link rel="stylesheet" href="map.css?v=21">
+  <script async id="chart-lib" src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.js"></script>
+  <script defer src="charts.js?v=21"></script>
+  <script defer src="map.js?v=21"></script>
+  <script defer src="indicators.js?v=20"></script>
+  <script type="module" src="watchlist.js"></script>
+  <script defer src="zoom.js?v=21"></script>
+  <script defer src="alerts.js?v=16"></script>
+  <script defer src="app.js?v=21"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#overview"><img src="mark.svg" width="33" height="33" alt="">AI Scout</a>
+      <nav class="flex items-center" aria-label="主导航">
+        <a class="active" href="#overview">全景地图</a>
+        <a href="#signals">信号中心</a>
+      </nav>
+      <div class="actions">
+        <button id="theme" class="icon-btn" title="切换主题" aria-label="切换明暗主题">
+          <svg class="icon"><use href="icons.svg#sun"/></svg>
+        </button>
+        <button class="primary" data-add><svg class="icon"><use href="icons.svg#plus"/></svg>投喂信号</button>
+      </div>
+    </div>
+  </header>
+  <div class="wrap" id="load-msg" role="status">正在读取指标快照…</div>
+  <main class="wrap" hidden>
+    <p id="template-warning" role="status" hidden></p>
+    <p id="registry-warning" class="status-warning" role="status" hidden></p>
+    <section id="overview" aria-labelledby="map-title">
+      <div class="page-head">
+        <div>
+          <h1 id="map-title">AI 产业链全景地图</h1>
+          <p class="sub" id="map-stats"></p>
+        </div>
+        <div class="map-legend" aria-label="状态灯图例">
+          <span><i class="lamp normal"></i>正常</span><span><i class="lamp elevated"></i>关注</span>
+          <span><i class="lamp high"></i>预警</span><span><i class="lamp reference"></i>预期基准</span>
+          <span><i class="lamp pending-light"></i>待接入</span><span><i class="lamp saved"></i>历史快照</span>
+        </div>
+      </div>
+      <div id="sectors"></div>
+    </section>
+    <section id="signals" hidden>
+      <div class="page-head">
+        <h1>信号中心</h1>
+      </div>
+      <section class="panel alert-panel" aria-labelledby="alert-title">
+        <div class="panel-head">
+          <div>
+            <div class="alert-heading">
+              <h2 id="alert-title"><svg class="icon" aria-hidden="true"><use href="icons.svg#radio"/></svg>全站红/黄灯异动监控</h2>
+              <span id="alert-scope"></span>
+            </div>
+            <div id="alert-counts" role="status"></div>
+          </div>
+          <div class="segments" id="alert-filter" role="group" aria-label="按状态筛选 Live 指标">
+            <button data-mode="alerts" aria-pressed="true" aria-controls="alert-list">仅看红/黄灯异动</button>
+            <button data-mode="all" aria-pressed="false" aria-controls="alert-list">全部 Live 指标一览</button>
+          </div>
+        </div>
+        <ul id="alert-list" aria-label="Live 指标列表"></ul>
+      </section>
+      <section class="panel manual-panel" aria-labelledby="manual-title" hidden>
+        <h2 id="manual-title">手动信号</h2>
+        <ul id="manual-list"></ul>
+      </section>
+    </section>
+    <section id="zoom" aria-labelledby="sector-title" hidden>
+      <div class="zoom-bar">
+        <button id="back-map" class="secondary">← 返回全景地图</button>
+        <span id="crumb"></span>
+        <span id="sector-summary"></span>
+      </div>
+      <div class="zoom-head">
+        <h1 id="sector-title"></h1>
+        <p id="driver"></p>
+      </div>
+      <div id="metrics-panel" role="region" aria-label="监测指标">
+        <div class="metric-toolbar">
+          <div id="metric-filters" role="group" aria-label="按指标状态筛选">
+            <button data-status="all">全部 <b></b></button>
+            <button data-status="live">Live 指标 <b></b></button>
+            <button data-status="benchmark">预期基准 <b></b></button>
+            <button data-status="pending">待接入 <b></b></button>
+          </div>
+          <div id="metric-view" class="segments" role="group" aria-label="指标视图">
+            <button data-view="grid" aria-pressed="true">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>网格卡片
+            </button>
+            <button data-view="list" aria-pressed="false">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h2m4 0h12M3 12h2m4 0h12M3 19h2m4 0h12"/></svg>紧凑列表
+            </button>
+          </div>
+        </div>
+        <div id="metric-matrix" data-view="grid"></div>
+        <div id="metrics-empty" role="status" hidden>
+          <span></span> <button class="accent"></button>
+        </div>
+        <details id="research-extra" hidden>
+          <summary></summary>
+          <div id="research-nodes" class="node-grid"></div>
+        </details>
+        <details id="watchlist" hidden>
+          <summary><span>垂直 AI Agent 真实付费验证</span><small id="watch-size">季度观察表</small></summary>
+          <div id="watch-msg" role="status">正在读取公司与季度快照…</div>
+          <div id="watch-body" class="downstream" hidden>
+            <div class="page-head">
+              <div>
+                <h2>季度观察表</h2>
+                <p class="sub" id="scope"></p>
+              </div>
+              <div class="window">
+                <label class="hint" for="quarter"><svg class="icon"><use href="icons.svg#calendar"/></svg>观察季度</label>
+                <select id="quarter"></select>
+                <button id="export" class="secondary" title="导出全部公司与所有季度的合并快照">导出 JSON</button>
+                <button class="primary" id="add" disabled><svg class="icon"><use href="icons.svg#plus"/></svg>录入快照</button>
+              </div>
+            </div>
+            <section class="kpis grid" id="watch-kpis" aria-label="季度景气度" aria-live="polite"></section>
+            <div class="trend-layout">
+              <section class="panel trend">
+                <div class="panel-head">
+                  <div>
+                    <h2><svg class="icon"><use href="icons.svg#trend"/></svg>融资热度 vs. 交付岗招聘</h2>
+                    <p class="sub">按季度汇总已披露数据，融资额为累计值。比较走势时请核对样本覆盖。</p>
+                  </div>
+                  <div class="legend">
+                    <span><b></b>融资（万美元）</span>
+                    <span><b></b>交付 / 销售岗（个）</span>
+                  </div>
+                </div>
+                <div id="plot" hidden><canvas id="trend" role="img" aria-label="左轴为累计融资额，右轴为交付及销售在招数。各季度数据见下表。"></canvas></div>
+                <div id="empty">
+                  <svg class="icon"><use href="icons.svg#chart"/></svg>
+                  <strong>等待首笔融资或招聘数据</strong>
+                  <p>录入后显示季度读数，连续两个季度可观察剪刀差。</p>
+                  <button class="secondary" id="first">录入季度快照</button>
+                </div>
+                <details id="series" hidden>
+                  <summary>季度数值与样本覆盖</summary>
+                  <table>
+                    <thead><tr><th>季度</th><th>融资（万美元）</th><th>交付 / 销售岗</th></tr></thead>
+                    <tbody></tbody>
+                  </table>
+                </details>
+              </section>
+              <section class="panel method">
+                <h2><svg class="icon"><use href="icons.svg#scope"/></svg>季度评分口径</h2>
+                <p class="sub">四项均可判定后，计入 Watchlist 总指数。</p>
+                <div class="bands">
+                  <span class="healthy">&gt;65 健康扩张</span>
+                  <span class="mixed">45–65 分化拉锯</span>
+                  <span class="weak">&lt;45 买单疲软</span>
+                </div>
+                <dl>
+                  <dt>交付与商业化招聘 <b>35 分</b></dt>
+                  <dd>≥ 3 岗或占比 ≥ 40% 得满分，其余 1–2 岗得 20 分。</dd>
+                  <dt>资本晋级与存活 <b>25 分</b></dt>
+                  <dd>A 轮及以上得满分，种子轮超 400 万美元得 15 分，YC 标准轮得 5 分。</dd>
+                  <dt>团队扩张 <b>20 分</b></dt>
+                  <dd>人数环比 ≥ 20% 得满分，5% 至不足 20% 得 12 分。</dd>
+                  <dt>定价与客户证言 <b>20 分</b></dt>
+                  <dd>公开或自助定价且展示 ≥ 3 家客户得满分，仅预约演示且有客户展示得 12 分。</dd>
+                </dl>
+              </section>
+            </div>
+            <section class="panel directory">
+              <div class="panel-head">
+                <div>
+                  <h2><svg class="icon"><use href="icons.svg#layers"/></svg>公司明细 <span id="count" aria-live="polite"></span></h2>
+                  <p class="sub">点击行查看得分与证据。筛选仅作用于明细。</p>
+                </div>
+                <div class="filters">
+                  <select id="vertical" aria-label="行业"></select>
+                  <select id="role_type" aria-label="样本类型"></select>
+                  <select id="pricing_type" aria-label="定价方式"></select>
+                  <button class="secondary" id="reset">重置</button>
+                </div>
+              </div>
+              <div class="table-scroll">
+                <table id="companies" aria-label="公司季度观察明细">
+                  <thead>
+                    <tr><th>公司 / 批次</th><th>行业</th><th>融资阶段</th><th>融资（万美元）</th><th>交付 / 总岗</th><th>团队环比</th><th>定价方式</th><th>Q Score</th><th>快照</th></tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+              <p class="sub" id="no-match" hidden>没有符合条件的公司，请调整筛选。</p>
+            </section>
+            <footer id="storage-note"></footer>
+          </div>
+          <dialog id="snapshot-dialog" aria-labelledby="edit-title">
+            <form id="editor">
+              <div class="section-head">
+                <h2 id="edit-title">季度快照</h2>
+                <button class="icon-btn" type="button" id="close" aria-label="关闭"><svg class="icon"><use href="icons.svg#close"/></svg></button>
+              </div>
+              <p class="sub">空白表示未核实。确认没有时填 0。相同公司、季度只保留一条记录。</p>
+              <div class="fields">
+                <label>公司<select name="company_id" required></select></label>
+                <label>季度<input name="snapshot_qtr" required pattern="[0-9]{4}Q[1-4]" maxlength="6" placeholder="2026Q4" title="格式如 2026Q4"></label>
+                <label>融资阶段<select name="funding_stage"></select></label>
+                <label>累计融资（万美元）<input name="funding_total_usd" type="number" min="0" step="any"></label>
+                <label>距批次（月）<input name="months_since_batch" type="number" min="0"></label>
+                <label>团队人数<input name="headcount_total" type="number" min="0"></label>
+                <label>人数环比（%）<input name="headcount_qoq_pct" type="number" min="-100" step="any"></label>
+                <label>在招总岗数<input name="open_roles_total" type="number" min="0"></label>
+                <label>交付 / 销售在招<input name="open_roles_delivery_gtm" type="number" min="0"></label>
+                <label>算法 / 大模型 / 后端在招<input name="open_roles_eng_ai" type="number" min="0"></label>
+                <label>定价方式<select name="pricing_type"></select></label>
+                <label>展示客户数<input name="logo_wall_count" type="number" min="0"></label>
+              </div>
+              <p class="sub">交付 / 销售含 FDE、Implementation、Solutions Engineer、Customer Success 与 AE，按岗位去重。</p>
+              <label>信号备注与来源<textarea rows="2" name="signal_notes" placeholder="记录证据、采集日期和来源链接"></textarea></label>
+              <p class="sub">保存在此浏览器。导出 JSON 后可写回项目。</p>
+              <p id="snapshot-error" role="alert"></p>
+              <div class="form-actions">
+                <button class="secondary" id="restore" type="button">撤销本机记录</button>
+                <button class="secondary" id="cancel" type="button">取消</button>
+                <button class="primary" type="submit">保存快照</button>
+              </div>
+            </form>
+          </dialog>
+        </details>
+      </div>
+      <dialog id="metric-drawer" aria-labelledby="drawer-title">
+        <div class="drawer-head">
+          <div>
+            <p id="drawer-context"></p>
+            <h2 id="drawer-title"></h2>
+          </div>
+          <button class="icon-btn" id="drawer-close" aria-label="关闭指标详情" autofocus>
+            <svg class="icon" aria-hidden="true"><use href="icons.svg#close"/></svg>
+          </button>
+        </div>
+        <div id="market-detail" hidden>
+          <div class="panel metric-panel midstream" id="market">
+            <div class="metric-heading">
+              <h3>厂商状态与调用结构</h3>
+              <div class="snapshot-times muted">
+                <time id="status-updated"></time>
+                <time id="metrics-updated">正在读取快照…</time>
+              </div>
+            </div>
+            <p id="history-warning" class="status-warning" role="status" hidden></p>
+            <div class="metrics-layout">
+              <div id="status-cards" aria-label="模型厂商限流与高负载监控" aria-live="polite"></div>
+              <div class="slots grid gap-4" id="slots" aria-label="模型需求与算力供给" aria-live="polite"></div>
+            </div>
+            <p class="sub status-method">系统状态来自厂商公告。近 7 天内，事件标题或更新正文命中负载关键词 0 次为绿灯，1–2 次为黄灯，3 次及以上为红灯。每个事件只计一次，命中不代表已确认算力短缺。</p>
+            <details>
+              <summary>查看数据口径与 JSON 接口</summary>
+              <p>以 UTC 发布时间统计滚动 7 天和 30 天。OpenAI 事件列表如有截断，按事件 ID 与官方历史页合并。</p>
+              <p>指标标签标注观察频率。待接入项仅列拟用来源与自动化评估。注册表的 data_ref 使用相对文件名和 JSON Pointer，指向同目录下的快照或研究基准。</p>
+              <dl>
+                <dt>updated_at</dt><dd>最近一次快照合并时间。各数据源分别标注抓取时刻（UTC）。页面每分钟重读本地文件。</dd>
+                <dt>trend_series</dt><dd>按采集电脑的本地日期归档，只保留当天最后一次成功读数。缺失日不补值。OpenRouter 周榜第一可在对应日期的折线悬停提示中查看。</dd>
+                <dt>status_pages</dt><dd>按厂商记录系统状态、事件与命中数、最近事件、7 天预警和抓取异常。缺失计数为 null。</dd>
+                <dt>openrouter</dt><dd>按模型 ID 前缀统计厂商。基础输入、输出及固定请求费均为零计为免费。输入单价至少 2 美元 / 百万 tokens 计为高价，分母为全部在架模型。周榜按 token 用量排名，编程份额仅在公开分类数据明确提供时显示。</dd>
+                <dt>vast_ai</dt><dd>按已验证、可租 GPU 去重，每张卡取所在租约中最低的折算时价。价差为中位价减最低价。H100 合并 SXM 和 PCIe，低于 2 美元亮红灯，2 至 2.8 美元亮黄灯，高于 2.8 美元亮绿灯。报价不代表成交价，缺少已租库存时不估算空闲率。</dd>
+              </dl>
+              <a class="accent" href="../output/live_metrics.json" target="_blank" rel="noopener">查看本地快照 ↗</a> ·
+              <a class="accent" href="../output/history_snapshots.json" target="_blank" rel="noopener">查看历史快照 ↗</a> ·
+              <a class="accent" href="metrics.schema.json" target="_blank" rel="noopener">打开 JSON Schema ↗</a> ·
+              <a class="accent" href="../output/indicator_registry.json" target="_blank" rel="noopener">查看指标注册表 ↗</a>
+            </details>
+          </div>
+        </div>
+        <div id="detail-grid">
+          <article class="panel node-card downstream-metrics" id="alt-D1" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-D2" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-D3" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-D4" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-D7" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-D8" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-D9" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-D10" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-D11" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-D12" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-D13" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-D14" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-M5" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-M6" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-M7" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-U2" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-U3" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-U4" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-U7" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-U8" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-U9" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-U10" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-U11" hidden></article>
+          <article class="panel node-card" id="tsmc" data-node="chips_packaging" hidden></article>
+          <div id="registry-detail"></div>
+        </div>
+      </dialog>
+    </section>
+  </main>
+  <dialog id="feed" aria-labelledby="feed-title">
+    <form id="feed-form">
+      <div class="section-head"><h2 id="feed-title">手动投喂新信号</h2><button type="button" class="icon-btn" data-close aria-label="关闭"><svg class="icon"><use href="icons.svg#close"/></svg></button></div>
+      <p class="sub">仅保存在当前浏览器，显示在信号中心的异动榜下方，不计入指标统计。</p>
+      <label>标题<input name="title" required maxlength="300" placeholder="输入信号标题" autofocus></label>
+      <label>所属赛道<select name="track" required></select></label>
+      <label>来源 / 链接<input name="source" required maxlength="1500" placeholder="来源名称或 https://…"></label>
+      <label>备注 <span class="muted">（可选）</span><textarea name="note" rows="3" maxlength="1600" placeholder="记录观察或待验证的问题"></textarea></label>
+      <p id="form-error" role="alert"></p>
+      <div class="form-actions">
+        <button type="button" class="secondary" data-close>取消</button>
+        <button class="primary" type="submit">保存信号</button>
+      </div>
+    </form>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

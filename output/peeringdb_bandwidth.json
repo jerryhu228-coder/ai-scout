@@ -1,0 +1,60 @@
+{
+  "peeringdb_bandwidth": {
+    "status": "partial",
+    "source_error": {
+      "232": "无已披露速率的在用 IX 接入记录",
+      "401518": "无已披露速率的在用 IX 接入记录",
+      "399358": "未匹配网络"
+    },
+    "source_url": "https://www.peeringdb.com/api/net",
+    "fetched_at": "2026-12-28T03:27:00Z",
+    "stale": false,
+    "signal_level": "normal",
+    "networks": [
+      {
+        "vendor": "OpenAI",
+        "asn": 232,
+        "net_id": 40966,
+        "port_count": null,
+        "speed_mbps": null
+      },
+      {
+        "vendor": "OpenAI",
+        "asn": 401518,
+        "net_id": 42754,
+        "port_count": null,
+        "speed_mbps": null
+      },
+      {
+        "vendor": "Anthropic",
+        "asn": 399358,
+        "net_id": null,
+        "port_count": null,
+        "speed_mbps": null
+      },
+      {
+        "vendor": "xAI",
+        "asn": 63179,
+        "net_id": 42234,
+        "port_count": 2,
+        "speed_mbps": 200000
+      },
+      {
+        "vendor": "CoreWeave",
+        "asn": 33425,
+        "net_id": 33996,
+        "port_count": 30,
+        "speed_mbps": 4200000
+      }
+    ],
+    "observed_asns": [
+      63179,
+      33425
+    ],
+    "port_count": 32,
+    "total_tbps": 4.4,
+    "value": "4.4 Tbps",
+    "summary_note": "32 条在用互联 · 覆盖 2/5 个 ASN"
+  },
+  "updated_at": "2026-12-28T03:27:00Z"
+}

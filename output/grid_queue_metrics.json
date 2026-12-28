@@ -1,0 +1,47 @@
+{
+  "grid_queue": {
+    "grids": {
+      "ERCOT": {
+        "status": "ok",
+        "source_error": "未核实同批次获批送电、实际通电容量",
+        "source_url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
+        "report_date": "2026-12-10",
+        "metric": "batch_zero_eligible_gw",
+        "eligible_gw": 155.555,
+        "submitted_gw": 166.798,
+        "eligible_projects": 234,
+        "submitted_projects": 252,
+        "scope": "Batch Zero 大负荷资格核验，含非数据中心项目，尚不代表获准送电",
+        "queue_gw": 166.798,
+        "approved_gw": null,
+        "energized_gw": null,
+        "energization_rate_pct": null,
+        "eligibility_rate_pct": 93.26,
+        "summary_note": "Batch Zero 申请 166.798 GW，资格通过 155.555 GW，实际通电转化率待披露",
+        "stale": false,
+        "fetched_at": "2026-12-28T01:17:08Z"
+      },
+      "PJM": {
+        "status": "ok",
+        "source_error": null,
+        "source_url": "https://insidelines.pjm.com/pjm-kicks-off-annual-process-of-vetting-large-load-requests/",
+        "report_date": "2026-09-29",
+        "metric": "forecast_submitting_utilities",
+        "utilities": 12,
+        "forecast_year": 2027,
+        "scope": "无独立负荷并网队列，仅列年度预测调整申报单位，不能换算为项目数或容量",
+        "stale": false,
+        "fetched_at": "2026-12-28T01:17:09Z"
+      }
+    },
+    "fetched_at": "2026-12-28T01:17:09Z",
+    "stale": false,
+    "source_error": {
+      "ERCOT": "未核实同批次获批送电、实际通电容量"
+    },
+    "summary_note": "Batch Zero 申请 166.798 GW，资格通过 155.555 GW，实际通电转化率待披露",
+    "status": "partial",
+    "signal_level": "normal"
+  },
+  "updated_at": "2026-12-28T01:17:09Z"
+}

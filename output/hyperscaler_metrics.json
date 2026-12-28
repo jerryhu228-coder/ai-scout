@@ -1,0 +1,292 @@
+{
+  "hiring": {
+    "vendors": {
+      "AWS": {
+        "status": "unavailable",
+        "source_error": "TimeoutError: The read operation timed out",
+        "source_url": "https://www.amazon.jobs/en/search.json",
+        "count": 123,
+        "keyword_hits": {
+          "Data Center Electrical": 280,
+          "Data Center Cooling": 74,
+          "Data Center Construction": 310,
+          "Critical Environment": 942
+        },
+        "searches": {
+          "Data Center Electrical": "https://www.amazon.jobs/en/search.json?base_query=%22Data+Center+Electrical%22&offset=0&result_limit=100",
+          "Data Center Cooling": "https://www.amazon.jobs/en/search.json?base_query=%22Data+Center+Cooling%22&offset=0&result_limit=100",
+          "Data Center Construction": "https://www.amazon.jobs/en/search.json?base_query=%22Data+Center+Construction%22&offset=0&result_limit=100",
+          "Critical Environment": "https://www.amazon.jobs/en/search.json?base_query=%22Critical+Environment%22&offset=0&result_limit=100"
+        },
+        "positions": {
+          "10606817": "Engineering Manager, Data Center Electrical Products and Services",
+          "10607374": "Cleared Data Center Electrical Field Engineer, Field Engineering",
+          "10598339": "Product Lifecycle Engineer, Generators, Data Center Electrical Products and Services",
+          "10606818": "Product Lifecycle Electrical Engineer, Data Center Electrical Products and Services",
+          "10628888": "Manufacturing Engineer, Data Center Engineering - Electrical Products and Services",
+          "10485603": "Product Lifecycle Electrical Engineer, Data Center Engineering - Electrical Products and Services (DCE-EPS)",
+          "10569548": "Senior Product Design Electrical Engineer, Data Center Engineering - Electrical Products and Services (DCE-EPS)",
+          "10616735": "Senior Product Design Electrical Engineer, Data Center Engineering - Electrical Products and Services (DCE-EPS)",
+          "10628475": "Principal Product Engineer, Data Center Eng, Electrical Products & Services",
+          "10570564": "Senior Product Design Electrical Engineer, Data Center Engineering - Electrical Products and Services (DCE-EPS)",
+          "10557190": "Senior Product Design Electrical Engineer, Data Center Engineering - Electrical Products and Services (DCE-EPS)",
+          "10570582": "Senior Product Design Electrical Engineer, Data Center Engineering - Electrical Products and Services (DCE-EPS)",
+          "10485475": "Data Center Regional Electrical Engineer (Field Engineering), Data Center Field Engineering",
+          "3205608": "Sr. Product Design Engineer, Data Center Engineering, Electrical Products and Services",
+          "10606816": "Sr. Product Design Mechanical Engineer, Data Center Engineering - Electrical Products and Services",
+          "10628887": "Product Lifecycle Management (PLM) Analyst, Data Center Engineering - Electrical Products and Services",
+          "10612127": "Product Design Electrical Engineer, Generators, Data Center Engineering - Electrical Products and Services (DCE-EPS)",
+          "10623373": "Product Design Engineer, LV Power Distribution, Data Center Engineering, Electrical Products and Services",
+          "10612234": "Product Design Mechanical Engineer, Generators, Data Center Engineering - Electrical Products and Services (DCE-EPS)",
+          "10624743": "Senior Product Design Engineer, Power Generation, Data Center Engineering - Electrical Products and Services (DCE-EPS)",
+          "10624747": "Senior Product Design Engineer, Power Generation, Data Center Engineering - Electrical Products and Services (DCE-EPS)",
+          "10411136": "Data Center Regional Engineer -Colo Electrical Engineer",
+          "10525805": "Sr. Electrical Engineer, Data Center Engineering ",
+          "10490785": "Sr. Electrical Engineer, Data Center Engineering ",
+          "10493009": "Sr. Electrical Engineer, Data Center Engineering ",
+          "10411849": "Sr. Electrical Engineer, Data Center Engineering ",
+          "10510527": "Sr. Electrical Engineer, Data Center Engineering ",
+          "10485469": "Electrical Engineer, Data Center, Colocation Regional Engineering - AMER",
+          "10482351": "Electrical Engineer, Data Center, Colocation Regional Engineering - AMER",
+          "10624750": "Senior Product Manager - Data Center Power Distribution, Electrical Products and Services, Data Center Engineering",
+          "10446023": "Electrical Engineer, Data Center, Colocation Regional Engineering - AMER",
+          "10615165": "Sr. Project Construction Manager , Data Center Capacity Delivery",
+          "10445576": "Sr. Project Construction Manager , AWS Data Center Capacity Delivery (DCCD)",
+          "10617489": "Sr. Project Construction Manager, Data Center Capacity Delivery",
+          "10617810": "Product Design Engineer, Mechanical – Low Voltage Power Distribution, Electrical Products and Services, Data Center Engineering",
+          "10536543": "Electrical Design Engineer, Data Center Design Engineering",
+          "10479460": "DC Construction Manager",
+          "10512647": "DC Construction Manager",
+          "10541193": "Senior Product Manager - Tech, Electrical Products and Services, Data Center Engineering",
+          "10631322": "Senior Product Manager - Tech, Power Generation, Electrical Products and Services, Data Center Engineering",
+          "10570956": "Sr. Mechanical Product Engineer, Data Center Eng, MPS",
+          "10570690": "Sr. Mechanical Product Engineer, Data Center Eng, MPS",
+          "10619570": "Sr. Electrical Design Engineer, APAC Data Center Design Engineering",
+          "10541177": "Senior Product Lifecycle Mechanical Engineer, Data Center Mechanical Products & Services",
+          "10598340": "Sr. Mechanical Product Laboratory Engineer , Data Center Eng, MPS",
+          "10569597": "Sr. Mechanical Product Engineer, Data Center Eng, MPS",
+          "10599947": "Sr. Mechanical Design Engineer, Data Center Design Engineering",
+          "10541179": "Senior Product Lifecycle Mechanical Engineer, Data Center Mechanical Products & Services",
+          "10573953": "Senior Product Manager - Tech, Electrical Products and Services, Data Center Engineering",
+          "10490799": "Electrical Design Engineer, Data Center Engineering ",
+          "10510651": "Sr. Electrical Design Engineer, Data Center Engineering ",
+          "10510142": "Sr. Mechanical Design Engineer, Data Center Design Engineering",
+          "10510154": "Senior Mechanical Design Engineer, Data Center Design Engineering",
+          "10490813": "Sr. Mechanical Design Engineer, Data Center Design Engineering",
+          "10602591": "Sr. Mechanical Design Engineer, Data Center Design Engineering",
+          "10421530": "Commissioning Engineer, AWS Data Center Commissioning",
+          "10450928": "Sr. Construction Manager, Data Center Construction",
+          "10570516": "Electrical Engineering Manager, Data Center Design Engineering",
+          "10477968": "Commissioning Engineer, AWS Data Center Commissioning",
+          "10384357": "Electrical Design Engineer, Data Center Design Engineering",
+          "10541195": "Electrical Design Engineer, Data Center Design Engineering",
+          "10480054": "Electrical Design Engineer, Data Center Design Engineering, Data Center Design Engineering",
+          "10437311": "Sr. Engineering Manager - Liquid Cooling, Data Center Eng, Mech Products & Services",
+          "10610611": "Infrastructure TPM, Data Center Acquisition and Construction",
+          "10398086": "Construction Manager, Data Center Construction, Data Center Construction",
+          "10386817": "Construction Manager, Data Center Construction, Data Center Construction",
+          "10371268": "Construction Manager, Data Center Construction, Data Center Construction",
+          "10536782": "Construction Manager , Data Center Construction",
+          "10536789": "Construction Manager , Data Center Construction",
+          "10536762": "Construction Manager, Data Center Construction",
+          "10536765": "Construction Manager , Data Center Construction",
+          "10382560": "Construction Manager, Data Center Construction",
+          "10536778": "Construction Manager , Data Center Construction",
+          "10536795": "Construction Manager , Data Center Construction",
+          "10626956": "DC Construction Manager, Data Center Construction",
+          "10530073": "Sr. Construction Manager, Data Center Construction",
+          "10584695": "Manager of Construction, ADC - Data Center Construction",
+          "10622948": "Project Engineer, Data Center Construction, AWS Sweden",
+          "10536421": "Manager of Construction, ADC - Data Center Construction",
+          "10462980": "Pre-Construction Manager, AMER West Data Center Construction",
+          "10446596": "Pre-Construction Manager, AMER West Data Center Construction",
+          "10612985": "Senior Data Center Construction Procurement Manager, Data Center Sourcing & Procurement",
+          "10586918": "Senior Data Center Construction Procurement Manager, Data Center Sourcing & Procurement",
+          "10610646": "Infrastructure TPM, Data Center Acquisition and Construction",
+          "10612358": "Project Manager Construction, Data Center Capacity Delivery",
+          "10498334": "Regional Commercial Manager, Data Center Delivery, EMEA Construction Cost Control",
+          "10629258": "Regional Commercial Manager, Data Center Delivery, EMEA Construction Cost Control",
+          "10626647": "Project Manager Construction, Data Center Capacity Delivery",
+          "10628974": "Project Manager Construction, Data Center Capacity Delivery",
+          "10612354": "Project Manager Construction, Data Center Capacity Delivery",
+          "10591044": "Regional Commercial Manager, Data Center Delivery, EMEA Construction Cost Control",
+          "10615163": "Project Manager Construction, Data Center Capacity Delivery",
+          "10531453": "Regional Commercial Manager, Data Center Delivery, EMEA Construction Cost Control",
+          "10610211": "Regional Commercial Manager, Data Center Delivery,, EMEA Construction Cost Control",
+          "10463239": "Senior Project Manager - Construction , Data Center Planning & Delivery",
+          "10595119": "Cost Program Manager, APJC Data Center Capacity Delivery, APJC Construction Program (PMO)",
+          "10493743": "調達カテゴリマネージャー/Procurement Category Manager - General Construction, Data Center Sourcing and Procurement",
+          "10636288": "Sr Manager Pre-Construction, AMER Data Center Delivery, Data Center Planning and Delivery",
+          "10456871": "Electrical BIM Designer, DC Design Engineering",
+          "10603113": "Senior Construction Manager, Data Centre Planning & Delivery (DCPD)",
+          "10609892": "DC Construction Manager",
+          "10618428": "DC Construction Manager",
+          "10608891": "DC Construction Manager",
+          "10591868": "DC Construction Manager",
+          "10492821": "DC Construction Manager",
+          "10563824": "DC Construction Manager",
+          "10604132": "DC Construction Manager",
+          "10401589": "DC Construction Manager",
+          "10591867": "DC Construction Manager",
+          "10526981": "DC Construction Manager",
+          "10618427": "Construction Coordination Program Manager- AWS AMER Data Centers, Construction Coordination (CCPM)",
+          "10526980": "DC Construction Manager, DC Communities",
+          "10587815": "Sr. DC Construction Manager",
+          "10516362": "Project Coordinator, AWS Data Centre Construction",
+          "10608719": "Senior Cost Program Manager, AMER Data Center Planning and Delivery, AMER Pre-Construction Team",
+          "10504309": "DC Construction Manager",
+          "10619129": "DC Construction Manager",
+          "10577303": "Principal Product Manager - Technical, Mechanical Infrastructure, Data Center Engineering",
+          "10604125": "DC Construction Manager",
+          "10487867": "DC Construction Manager",
+          "10633515": "Data Centre Critical Facilities Technician, Data Centre Engineering Operations (DCEO)",
+          "10609133": "Electrical BIM Designer, DC Design Engineering",
+          "10608485": "Controls Technician, AWS DC Acquisition & Construction - VAR"
+        },
+        "method": "按招聘编号去重并筛选基建岗标题",
+        "stale": true,
+        "fetched_at": "2026-12-25T03:09:00Z"
+      },
+      "Microsoft": {
+        "source_url": "https://gcsservices.careers.microsoft.com/search/api/v1/search",
+        "status": "unavailable",
+        "stale": false,
+        "source_error": "ValueError: 原接口 URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gcsservices.careers.microsoft.com'. (_ssl.c:1082)> / 微软招聘站 HTTPError: HTTP Error 429: Too Many Requests"
+      },
+      "Google": {
+        "status": "ok",
+        "source_error": null,
+        "source_url": "https://www.google.com/about/careers/applications/jobs/results/",
+        "count": 13,
+        "keyword_hits": {
+          "Data Center Electrical": 54,
+          "Data Center Cooling": 3,
+          "Data Center Construction": 17,
+          "Critical Environment": 40
+        },
+        "searches": {
+          "Data Center Electrical": "https://www.google.com/about/careers/applications/jobs/results/?q=%22Data+Center+Electrical%22&page=1",
+          "Data Center Cooling": "https://www.google.com/about/careers/applications/jobs/results/?q=%22Data+Center+Cooling%22&page=1",
+          "Data Center Construction": "https://www.google.com/about/careers/applications/jobs/results/?q=%22Data+Center+Construction%22&page=1",
+          "Critical Environment": "https://www.google.com/about/careers/applications/jobs/results/?q=%22Critical+Environment%22&page=1"
+        },
+        "positions": {
+          "139052024325907142": "data center engineer electrical engineering",
+          "94714548648321734": "staff data center engineer electrical engineering",
+          "83976057740239558": "data center facilities electrical technician",
+          "134496335335170758": "data center metro electrical engineer",
+          "94711812754154182": "data center plant electrical engineer",
+          "132961163699724998": "electrical facilities engineer data center operations",
+          "108380532215030470": "electrical engineer data center",
+          "80191498988987078": "senior electrical manufacturing engineer advanced operations engineering google data center",
+          "75599620603814598": "data center plant engineer mechanical",
+          "110306035847045830": "data center plant engineer mechanical",
+          "73555642446422726": "area program manager ehs data center construction thai",
+          "79527502413734598": "technical program manager data center construction",
+          "72435308817195718": "program manager data center construction"
+        },
+        "method": "按招聘编号去重并筛选基建岗标题",
+        "stale": false,
+        "fetched_at": "2026-12-28T01:07:47Z"
+      },
+      "Meta": {
+        "source_url": "https://www.metacareers.com/jobs",
+        "status": "unavailable",
+        "stale": false,
+        "source_error": "ValueError: https://www.metacareers.com/jobs?q=%22Data+Center+Electrical%22&page=1 职位与编号匹配 0 条，结果总数未披露，无法核验完整列表"
+      },
+      "CoreWeave": {
+        "status": "ok",
+        "source_error": null,
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/coreweave/jobs",
+        "count": 1,
+        "positions": {
+          "4714715006": "Senior Construction Manager - Data Center Construction"
+        },
+        "method": "Greenhouse 全量标题筛选",
+        "stale": false,
+        "fetched_at": "2026-12-28T01:07:36Z"
+      }
+    },
+    "counts": {
+      "Google": 13
+    },
+    "total_jobs": 13,
+    "previous_day": "2026-12-25",
+    "change": null,
+    "change_pct": null,
+    "coverage_changed": true,
+    "status": "partial",
+    "fetched_at": "2026-12-28T01:17:05Z",
+    "stale": false,
+    "source_error": {
+      "AWS": "TimeoutError: The read operation timed out",
+      "Microsoft": "ValueError: 原接口 URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gcsservices.careers.microsoft.com'. (_ssl.c:1082)> / 微软招聘站 HTTPError: HTTP Error 429: Too Many Requests",
+      "Meta": "ValueError: https://www.metacareers.com/jobs?q=%22Data+Center+Electrical%22&page=1 职位与编号匹配 0 条，结果总数未披露，无法核验完整列表"
+    },
+    "signal_level": "elevated",
+    "source_url": null
+  },
+  "api_pricing": {
+    "status": "ok",
+    "source_error": null,
+    "source_url": "https://openrouter.ai/api/v1/models",
+    "prices": {
+      "openai/gpt-6.3-astra": {
+        "name": "OpenAI: GPT-6.3 Astra",
+        "input_usd": 8.0,
+        "output_usd": 40.0
+      },
+      "anthropic/claude-opus-5.6": {
+        "name": "Anthropic: Claude Opus 5.6",
+        "input_usd": 4.0,
+        "output_usd": 20.0
+      },
+      "google/gemini-helium": {
+        "name": "Google: Gemini Helium",
+        "input_usd": 1.5,
+        "output_usd": 7.5
+      },
+      "deepseek/deepseek-v4-pro": {
+        "name": "DeepSeek: DeepSeek V4 Pro 0423",
+        "input_usd": 0.89,
+        "output_usd": 1.5069
+      }
+    },
+    "input_mean_usd": 3.5975,
+    "output_mean_usd": 17.251725,
+    "input_median_usd": 2.75,
+    "output_median_usd": 13.75,
+    "total_models": 496,
+    "free_models": 15,
+    "free_pct": 3.02,
+    "free_change": 0,
+    "previous_day": "2026-12-25",
+    "changes": {
+      "openai/gpt-6.3-astra": {
+        "input_usd": 0.0,
+        "output_usd": 0.0
+      },
+      "anthropic/claude-opus-5.6": {
+        "input_usd": 0.0,
+        "output_usd": 0.0
+      },
+      "google/gemini-helium": {
+        "input_usd": 0.0,
+        "output_usd": 0.0
+      },
+      "deepseek/deepseek-v4-pro": {
+        "input_usd": 0.0,
+        "output_usd": 0.0
+      }
+    },
+    "direction": "持平",
+    "changed_models": 0,
+    "price_cuts": 0,
+    "price_hikes": 0,
+    "signal_level": "normal",
+    "stale": false,
+    "fetched_at": "2026-12-28T01:07:36Z"
+  },
+  "updated_at": "2026-12-28T01:17:05Z"
+}

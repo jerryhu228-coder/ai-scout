@@ -1,0 +1,112 @@
+/* 仅作用于下游季度观察表。 */
+#watchlist{
+  .window select,.filters select{
+    padding:0 10px;height:36px;border:1px solid var(--border);border-radius:8px;
+    background:var(--panel);color:var(--secondary);font-size:13px;cursor:pointer
+  }
+  .window select{color:var(--accent);font-weight:600}
+  .kpi:first-child{background:linear-gradient(115deg,color-mix(in srgb,var(--tone) 7%,var(--panel)),var(--panel))}
+  .figure strong{font-size:13px;font-weight:550;letter-spacing:0;margin-left:10px}
+  .healthy{color:var(--accent)}.mixed{color:var(--gold)}.weak{color:var(--negative)}
+  .trend-layout{display:grid;grid-template-columns:2.2fr 1fr;gap:var(--gap);margin-block:var(--gap)}
+  .trend,.method,.directory .panel-head{padding:20px 22px}
+  .trend{display:flex;flex-direction:column}
+  .legend span:first-child b{background:var(--blue)}
+  .legend span:last-child b{background:var(--positive);border-radius:50%}
+  #plot{position:relative;min-width:0;height:217px;margin-top:14px}
+  #empty{
+    flex:1;margin-top:16px;display:grid;place-items:center;align-content:center;gap:6px;
+    padding:22px 12px;background:var(--inset);border:1px dashed var(--border);border-radius:9px;
+    color:var(--muted);font-size:12px;text-align:center
+  }
+  #empty strong{color:var(--secondary);font-size:14px;font-weight:550}
+  #empty .icon{color:var(--accent);height:27px;width:27px;margin-bottom:4px}
+  #empty button{margin-top:8px;height:32px;font-size:12px}
+  #series{margin-top:7px;font-size:12px}
+  #series th,#series td{padding:5px;text-align:right}
+  #series th:first-child,#series td:first-child{text-align:left}
+  .bands{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:11px;font-weight:500;margin-top:9px}
+  .method dt{margin:12px 0 2px;display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:var(--secondary)}
+  .method b{color:var(--accent);font-weight:550}
+  .method dd{font-size:12px;color:var(--muted)}
+  .directory{overflow:hidden}
+  .directory .panel-head{align-items:center}
+  #count{font-size:12px;letter-spacing:0;font-weight:500;color:var(--muted)}
+  .filters{display:flex;gap:8px;flex-wrap:wrap}
+  .filters select{background:var(--inset)}
+  .table-scroll{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:13px;text-align:left;color:var(--secondary)}
+  th,td{padding:12px 14px;border-top:1px solid var(--rule)}
+  th{font-size:12px;color:var(--muted);font-weight:500;background:var(--inset)}
+  #companies th,#companies .company td{white-space:nowrap}
+  #companies :is(th,td):first-child{padding-left:22px}
+  #companies :is(th,td):last-child{padding-right:22px}
+  #companies :is(th,td):is(:nth-child(4),:nth-child(5),:nth-child(6),:nth-child(8)){text-align:right}
+  #companies :is(th,td):last-child{text-align:center}
+  .company{cursor:pointer}
+  .company:hover,.company:has([aria-expanded=true]){background:var(--hover)}
+  .expand{display:flex;gap:9px;align-items:center;font-weight:600;text-align:left;color:var(--text)}
+  .expand small{display:block;margin-top:3px;font-size:11px;color:var(--muted);font-weight:400}
+  .expand .icon{width:15px;height:15px;color:var(--muted)}
+  .expand[aria-expanded=true] .icon{color:var(--accent);transform:rotate(90deg)}
+  .expand em{color:var(--lilac);font-size:11px;font-style:normal;font-weight:500}
+  .edit{color:var(--accent);font-weight:500;padding:6px}
+  .edit:hover{text-decoration:underline}
+  #companies .detail td{text-align:left;background:var(--inset);white-space:normal;padding-block:16px;overflow-wrap:anywhere}
+  .breakdown{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-block:12px}
+  .breakdown div{border-left:2px solid var(--border);padding-left:11px}
+  .breakdown b{display:block;font-size:16px;color:var(--text)}
+  .breakdown small{color:var(--muted);font-size:12px;font-weight:400}
+  .notes{margin-top:6px;white-space:pre-wrap}
+  #no-match{text-align:center;padding:28px;border-top:1px solid var(--rule)}
+  dialog#snapshot-dialog{width:min(660px,94vw)}
+  #snapshot-dialog label{margin-top:11px;min-width:0}
+  #snapshot-dialog input,#snapshot-dialog select,#snapshot-dialog textarea{padding:7px 10px;margin-top:3px}
+  .fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+  #restore{margin-right:auto}
+  @media(max-width:1150px){
+    .trend-layout{grid-template-columns:1.8fr 1fr}
+    .trend .panel-head{flex-direction:column;gap:6px}
+    th,td{padding-inline:8px}
+  }
+  @media(max-width:940px){
+    .trend-layout{grid-template-columns:1fr}
+    .method dl{display:grid;grid-template-columns:repeat(2,1fr);column-gap:22px}
+    .method dt:nth-of-type(odd){grid-column:1}.method dt:nth-of-type(even){grid-column:2}
+    .method dt:nth-of-type(-n+2){grid-row:1}.method dt:nth-of-type(n+3){grid-row:3}
+    .directory .panel-head{align-items:flex-start;flex-direction:column}
+    #companies,#companies tbody{display:block}
+    #companies thead{display:none}
+    .company{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;border-top:1px solid var(--border);align-items:center;padding:14px}
+    #companies .company td{border:0;padding:0;white-space:normal;overflow-wrap:anywhere;text-align:left}
+    .company td[data-label]::before{content:attr(data-label);display:block;font-size:11px;color:var(--muted);margin-bottom:3px}
+    .company td:first-child{grid-column:span 2}
+    #companies .company td:last-child{grid-column:4;grid-row:1;text-align:right}
+    #companies .company td:nth-child(8){grid-column:3;grid-row:1}
+    .detail,.detail td{display:block}
+  }
+  @media(max-width:740px){
+    .trend,.method,.directory .panel-head,dialog#snapshot-dialog{padding:15px}
+    .window{gap:8px}.window .secondary{margin-left:auto}
+    .filters{display:grid;width:100%;grid-template-columns:1fr 1fr}
+    .filters select{min-width:0}
+    .figure strong{font-size:11px;margin-left:5px}
+    .company{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+    .company td{grid-column:span 2}
+    .company td:first-child{grid-column:span 3}
+    #companies .company td:last-child{grid-column:6}
+    #companies .company td:nth-child(8){grid-column:4 / 6;text-align:right}
+    .method dl{display:block}
+    .breakdown{grid-template-columns:1fr 1fr}
+    .fields{column-gap:9px}
+    #snapshot-dialog label{font-size:12px}
+    .form-actions{gap:5px}
+    .form-actions button{padding-inline:7px;font-size:12px}
+  }
+  @media(max-width:385px){
+    .window{flex-wrap:wrap}
+    .fields{grid-template-columns:1fr}
+    .kpi-label{font-size:11px}
+    .window .icon{display:none}
+  }
+}

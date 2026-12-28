@@ -1,0 +1,66 @@
+{
+  "quantum_qec": {
+    "status": "ok",
+    "source_error": null,
+    "source_url": "https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph+AND+%28all%3A%22error+correction%22+OR+all%3A%22logical+qubit%22+OR+all%3A%22fault-tolerant%22%29+AND+submittedDate%3A%5B202607010000+TO+202612282359%5D&sortBy=submittedDate&sortOrder=descending&max_results=500",
+    "fetched_at": "2026-12-28T02:13:55Z",
+    "stale": false,
+    "signal_level": "normal",
+    "query": "cat:quant-ph AND (all:\"error correction\" OR all:\"logical qubit\" OR all:\"fault-tolerant\")",
+    "ym": "2026-12",
+    "months": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ],
+    "trend_series": [
+      165,
+      155,
+      211,
+      208,
+      215,
+      201
+    ],
+    "total_6m": 1155,
+    "latest": [
+      {
+        "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
+        "published": "2026-12-24T18:45:31Z",
+        "url": "https://arxiv.org/abs/2612.41411v1"
+      },
+      {
+        "title": "Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates",
+        "published": "2026-12-24T17:07:56Z",
+        "url": "https://arxiv.org/abs/2612.41267v1"
+      },
+      {
+        "title": "TimeLeap: Towards Real-Time Decoding of Atom Loss Using Revocable Belief Propagation",
+        "published": "2026-12-24T16:05:05Z",
+        "url": "https://arxiv.org/abs/2612.41187v1"
+      },
+      {
+        "title": "Reducing the Cost of Formally Verified Quantum Phase Estimation for FeMoco",
+        "published": "2026-12-24T13:56:37Z",
+        "url": "https://arxiv.org/abs/2612.41007v1"
+      },
+      {
+        "title": "A Lower Bound on the Length of Binary Triorthogonal Codes via Classical Redundancy",
+        "published": "2026-12-24T13:54:57Z",
+        "url": "https://arxiv.org/abs/2612.41005v1"
+      }
+    ],
+    "window_start": "2026-11-29",
+    "window_end": "2026-12-28",
+    "last_30d_count": 215,
+    "previous_30d_count": 213,
+    "change_30d_pct": 0.94,
+    "mom_pct": -6.51,
+    "complete_month_mom_pct": 3.37,
+    "value": "215 篇",
+    "summary_note": "近 30 天量子纠错论文 · 本月未完"
+  },
+  "updated_at": "2026-12-28T02:13:55Z"
+}

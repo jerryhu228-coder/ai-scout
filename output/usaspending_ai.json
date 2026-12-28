@@ -1,0 +1,1104 @@
+{
+  "usaspending_ai": {
+    "status": "unavailable",
+    "source_error": "TimeoutError: The read operation timed out",
+    "source_url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "fetched_at": "2026-12-25T02:51:53Z",
+    "stale": true,
+    "signal_level": "unknown",
+    "ym": "2026-12",
+    "months": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ],
+    "window_start": "2026-01-01",
+    "window_end": "2026-12-25",
+    "trend_series": [
+      130017249.34,
+      174710718.05,
+      239500924.03,
+      321074295.45,
+      14865949.85,
+      142385821.17,
+      192788371.13,
+      287874194.83,
+      269536143.89,
+      0.0,
+      7591121.9,
+      53355859.85
+    ],
+    "count_series": [
+      14,
+      11,
+      14,
+      13,
+      3,
+      15,
+      21,
+      19,
+      30,
+      0,
+      2,
+      3
+    ],
+    "contract_count": 145,
+    "total_usd": 1833700649.49,
+    "vendors": {
+      "PALANTIR": {
+        "contract_count": 69,
+        "amount_cents": 101160576024,
+        "source_url": null,
+        "status": "unavailable",
+        "stale": false,
+        "source_error": "TimeoutError: The read operation timed out"
+      },
+      "SCALE AI": {
+        "contract_count": 2,
+        "amount_cents": 931148100,
+        "source_url": null,
+        "status": "unavailable",
+        "stale": false,
+        "source_error": "TimeoutError: The read operation timed out"
+      },
+      "ANDURIL": {
+        "contract_count": 74,
+        "amount_cents": 81278340825,
+        "source_url": null,
+        "status": "unavailable",
+        "stale": false,
+        "source_error": "TimeoutError: The read operation timed out"
+      }
+    },
+    "awards": [
+      {
+        "id": "CONT_AWD_W9128Z26FA005_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-03-16",
+        "amount_cents": 14203925609
+      },
+      {
+        "id": "CONT_AWD_W56KGY26FA004_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-08-31",
+        "amount_cents": 11588110609
+      },
+      {
+        "id": "CONT_AWD_N0018926FZ079_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-01-30",
+        "amount_cents": 10613168682
+      },
+      {
+        "id": "CONT_AWD_12314426F0126_1205_12314426A0009_1205",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-04-17",
+        "amount_cents": 9468781142
+      },
+      {
+        "id": "CONT_AWD_70CTD026FC0000012_7012_70RTAC26A00000001_7001",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-04-30",
+        "amount_cents": 8627159930
+      },
+      {
+        "id": "CONT_AWD_H9240226FE027_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-04-27",
+        "amount_cents": 8578530000
+      },
+      {
+        "id": "CONT_AWD_M6785426F0051_9700_M6785425D0003_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-02-26",
+        "amount_cents": 8189625568
+      },
+      {
+        "id": "CONT_AWD_W56KGY26FA006_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-08-31",
+        "amount_cents": 6518031600
+      },
+      {
+        "id": "CONT_AWD_70B02C26F00000480_7014_70B02C20D00000019_7014",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-21",
+        "amount_cents": 6169963297
+      },
+      {
+        "id": "CONT_AWD_70CTD026FC0000018_7012_70RTAC26A00000001_7001",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-06-24",
+        "amount_cents": 4584861680
+      },
+      {
+        "id": "CONT_AWD_W519TC26F0042_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-02-09",
+        "amount_cents": 4519377500
+      },
+      {
+        "id": "CONT_AWD_H9240226FE032_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-06",
+        "amount_cents": 4496179700
+      },
+      {
+        "id": "CONT_AWD_H9240226FE039_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-31",
+        "amount_cents": 3690000000
+      },
+      {
+        "id": "CONT_AWD_H9240226FE044_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-09-01",
+        "amount_cents": 3294382800
+      },
+      {
+        "id": "CONT_AWD_70RCSJ26FC0000028_7001_70RTAC26A00000001_7001",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-09-29",
+        "amount_cents": 3210634978
+      },
+      {
+        "id": "CONT_AWD_70SBUR27F00000016_7003_70RTAC26A00000001_7001",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-12-22",
+        "amount_cents": 2875598345
+      },
+      {
+        "id": "CONT_AWD_12314426F0217_1205_12314426A0009_1205",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-06-18",
+        "amount_cents": 2792102400
+      },
+      {
+        "id": "CONT_AWD_80MSFC26F0010_8000_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-02-17",
+        "amount_cents": 2751672265
+      },
+      {
+        "id": "CONT_AWD_FA200426F0001_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-09-11",
+        "amount_cents": 2233991520
+      },
+      {
+        "id": "CONT_AWD_205AE926F00100_2050_2023H225A00002_2050",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-09-23",
+        "amount_cents": 2170768505
+      },
+      {
+        "id": "CONT_AWD_19AQMM26F7166_1900_19AQMM25A1228_1900",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-08-24",
+        "amount_cents": 2043995800
+      },
+      {
+        "id": "CONT_AWD_70US0926F2GSA2328_7009_70RTAC26A00000001_7001",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-03-18",
+        "amount_cents": 1865325180
+      },
+      {
+        "id": "CONT_AWD_W912P526FA091_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-08-11",
+        "amount_cents": 1829016000
+      },
+      {
+        "id": "CONT_AWD_M6785426F0022_9700_M6785425D0003_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-03-03",
+        "amount_cents": 1767626852
+      },
+      {
+        "id": "CONT_AWD_W56KGY26FA012_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-09-02",
+        "amount_cents": 1765890411
+      },
+      {
+        "id": "CONT_AWD_W9128Z26FA022_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-06-15",
+        "amount_cents": 1731121500
+      },
+      {
+        "id": "CONT_AWD_W58RGZ26F0247_9700_W58RGZ26G0057_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-04-01",
+        "amount_cents": 1678800000
+      },
+      {
+        "id": "CONT_AWD_W56KGY26F0031_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-03-13",
+        "amount_cents": 1650000000
+      },
+      {
+        "id": "CONT_AWD_M6785426F0225_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-09-11",
+        "amount_cents": 1571144550
+      },
+      {
+        "id": "CONT_AWD_W9128Z26FA025_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-06-19",
+        "amount_cents": 1570935500
+      },
+      {
+        "id": "CONT_AWD_W9124P26FA817_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-09-23",
+        "amount_cents": 1541992100
+      },
+      {
+        "id": "CONT_AWD_W912CH26FA127_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-08-21",
+        "amount_cents": 1493603696
+      },
+      {
+        "id": "CONT_AWD_H9240226FE045_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-08-29",
+        "amount_cents": 1486382300
+      },
+      {
+        "id": "CONT_AWD_693JJ427F00002N_6953_47QTCA24D004L_4732",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-12-22",
+        "amount_cents": 1459987640
+      },
+      {
+        "id": "CONT_AWD_W519TC26FA537_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-08-25",
+        "amount_cents": 1400000000
+      },
+      {
+        "id": "CONT_AWD_89233126FNA400763_8900_47QTCA24D004L_4732",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-03-26",
+        "amount_cents": 1233750000
+      },
+      {
+        "id": "CONT_AWD_FA862926FB057_9700_FA862926DB002_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-09",
+        "amount_cents": 1183675200
+      },
+      {
+        "id": "CONT_AWD_2023H226F00067_2050_2023H225A00002_2050",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-09-25",
+        "amount_cents": 1138036583
+      },
+      {
+        "id": "CONT_AWD_H9240226FE048_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-09-17",
+        "amount_cents": 1070104011
+      },
+      {
+        "id": "CONT_AWD_86615426F00004_8600_47QTCA24D004L_4732",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-09-16",
+        "amount_cents": 1042724200
+      },
+      {
+        "id": "CONT_AWD_70B02C27F00000035_7014_70B02C20D00000019_7014",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-12-18",
+        "amount_cents": 1000000000
+      },
+      {
+        "id": "CONT_AWD_7571TE26F66007_7571_75P00122A00010_7570",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-09-25",
+        "amount_cents": 973801600
+      },
+      {
+        "id": "CONT_AWD_47QACA26F0278_4732_47QTCA24D004L_4732",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-06-18",
+        "amount_cents": 965556556
+      },
+      {
+        "id": "CONT_AWD_N0002426F4131_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-06-08",
+        "amount_cents": 954382000
+      },
+      {
+        "id": "CONT_AWD_692M1526F00076_6920_47QTCA24D004L_4732",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-07-16",
+        "amount_cents": 948333979
+      },
+      {
+        "id": "CONT_AWD_W912CM26FA032_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-09-10",
+        "amount_cents": 934853742
+      },
+      {
+        "id": "CONT_AWD_89233126FNA400787_8900_89233126DNA000072_8900",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-05-07",
+        "amount_cents": 907314400
+      },
+      {
+        "id": "CONT_AWD_70B02C26F00000661_7014_70B02C20D00000019_7014",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-08-25",
+        "amount_cents": 902308716
+      },
+      {
+        "id": "CONT_AWD_205AE926F00122_2050_205AE926A00004_2050",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-09-29",
+        "amount_cents": 900242314
+      },
+      {
+        "id": "CONT_AWD_HQ085426PE001_9700_-NONE-_-NONE-",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-02-06",
+        "amount_cents": 890484758
+      },
+      {
+        "id": "CONT_AWD_12314426F0158_1205_47QTCA24D004L_4732",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-04-29",
+        "amount_cents": 860899017
+      },
+      {
+        "id": "CONT_AWD_H9240226FE024_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-04-16",
+        "amount_cents": 849558200
+      },
+      {
+        "id": "CONT_AWD_75N99226F00002_7529_47QTCA24D004L_4732",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-06-05",
+        "amount_cents": 845637396
+      },
+      {
+        "id": "CONT_AWD_FA882026FB002_9700_FA882024DB001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-03-23",
+        "amount_cents": 840345269
+      },
+      {
+        "id": "CONT_AWD_W912CH26FA153_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-09-15",
+        "amount_cents": 786046500
+      },
+      {
+        "id": "CONT_AWD_W519TC26FA628_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-09-15",
+        "amount_cents": 760452918
+      },
+      {
+        "id": "CONT_AWD_693JJ426F00058N_6953_47QTCA24D004L_4732",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-09-30",
+        "amount_cents": 729993820
+      },
+      {
+        "id": "CONT_AWD_M6890926F7605_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-04-20",
+        "amount_cents": 707079900
+      },
+      {
+        "id": "CONT_AWD_FA882026FB001_9700_FA882024DB001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-04-01",
+        "amount_cents": 686000000
+      },
+      {
+        "id": "CONT_AWD_H9240226FE012_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-01-08",
+        "amount_cents": 659145000
+      },
+      {
+        "id": "CONT_AWD_2023H226F00063_2050_2023H225A00002_2050",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-09-23",
+        "amount_cents": 611419771
+      },
+      {
+        "id": "CONT_AWD_W91CRB26FA413_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-09-17",
+        "amount_cents": 577584000
+      },
+      {
+        "id": "CONT_AWD_89233126FNA400803_8900_89233126DNA000072_8900",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-28",
+        "amount_cents": 576961900
+      },
+      {
+        "id": "CONT_AWD_19AQMM26F7140_1900_19AQMM25A1228_1900",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-07-10",
+        "amount_cents": 547075800
+      },
+      {
+        "id": "CONT_AWD_19AQMM26F7194_1900_19AQMM25A1228_1900",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-08-31",
+        "amount_cents": 543125000
+      },
+      {
+        "id": "CONT_AWD_FA875126C0001_9700_-NONE-_-NONE-",
+        "vendor": "SCALE AI",
+        "recipient": "SCALE AI, INC.",
+        "base_obligation_date": "2026-02-25",
+        "amount_cents": 506455100
+      },
+      {
+        "id": "CONT_AWD_205AE927F00003_2050_205AE926A00004_2050",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-11-05",
+        "amount_cents": 489952150
+      },
+      {
+        "id": "CONT_AWD_H9240226FE014_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-01-20",
+        "amount_cents": 476828270
+      },
+      {
+        "id": "CONT_AWD_W9124P26FA179_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-03-27",
+        "amount_cents": 451985928
+      },
+      {
+        "id": "CONT_AWD_W911QX26FA121_9700_W911QX25DA011_9700",
+        "vendor": "SCALE AI",
+        "recipient": "SCALE AI, INC.",
+        "base_obligation_date": "2026-09-08",
+        "amount_cents": 424693000
+      },
+      {
+        "id": "CONT_AWD_H9240226FE023_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-04-10",
+        "amount_cents": 423029000
+      },
+      {
+        "id": "CONT_AWD_W9124P26FA095_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-02-11",
+        "amount_cents": 422796099
+      },
+      {
+        "id": "CONT_AWD_W519TC26F0058_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-03-11",
+        "amount_cents": 387885959
+      },
+      {
+        "id": "CONT_AWD_M6785426F0169_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-06-26",
+        "amount_cents": 379850974
+      },
+      {
+        "id": "CONT_AWD_W56KGY26FA001_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-05-21",
+        "amount_cents": 372280585
+      },
+      {
+        "id": "CONT_AWD_N6833526C1069_9700_-NONE-_-NONE-",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-09-02",
+        "amount_cents": 354000000
+      },
+      {
+        "id": "CONT_AWD_M6785426F1033_9700_M6785424D1026_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-03-27",
+        "amount_cents": 315478400
+      },
+      {
+        "id": "CONT_AWD_H9240226FE013_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-01-08",
+        "amount_cents": 310692100
+      },
+      {
+        "id": "CONT_AWD_W900KK26FA052_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-03-11",
+        "amount_cents": 297355640
+      },
+      {
+        "id": "CONT_AWD_FA862926FB046_9700_FA862926DB002_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-09",
+        "amount_cents": 285157500
+      },
+      {
+        "id": "CONT_AWD_W56KGY26F0020_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-03-06",
+        "amount_cents": 274394368
+      },
+      {
+        "id": "CONT_AWD_89233127FNA400832_8900_89233126DNA000072_8900",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-11-19",
+        "amount_cents": 269160040
+      },
+      {
+        "id": "CONT_AWD_H9240226FE021_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-03-31",
+        "amount_cents": 246106471
+      },
+      {
+        "id": "CONT_AWD_W9128Z26FA031_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-07-28",
+        "amount_cents": 231901792
+      },
+      {
+        "id": "CONT_AWD_19AQMM26F0792_1900_47QTCA24D004L_4732",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-06-29",
+        "amount_cents": 229060823
+      },
+      {
+        "id": "CONT_AWD_205AE926F00047_2050_2023H225A00002_2050",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-03-27",
+        "amount_cents": 225036327
+      },
+      {
+        "id": "CONT_AWD_H9240226FE037_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-31",
+        "amount_cents": 221220603
+      },
+      {
+        "id": "CONT_AWD_H9240226FE016_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-01-12",
+        "amount_cents": 217794940
+      },
+      {
+        "id": "CONT_AWD_W912CH26FA104_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-05-29",
+        "amount_cents": 207000000
+      },
+      {
+        "id": "CONT_AWD_W9128Z26FA002_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-03-05",
+        "amount_cents": 190876400
+      },
+      {
+        "id": "CONT_AWD_FA441726F0120_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-09",
+        "amount_cents": 190160931
+      },
+      {
+        "id": "CONT_AWD_H9240226FE033_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-13",
+        "amount_cents": 189031897
+      },
+      {
+        "id": "CONT_AWD_H9240226FE049_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-09-21",
+        "amount_cents": 184311200
+      },
+      {
+        "id": "CONT_AWD_W519TC26FA596_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-09-10",
+        "amount_cents": 179957589
+      },
+      {
+        "id": "CONT_AWD_W519TC26FA526_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-08-21",
+        "amount_cents": 179957589
+      },
+      {
+        "id": "CONT_AWD_HQ003426FE472_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-08-31",
+        "amount_cents": 175899500
+      },
+      {
+        "id": "CONT_AWD_H9240226FE015_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-01-15",
+        "amount_cents": 169733200
+      },
+      {
+        "id": "CONT_AWD_M6785426F1055_9700_M6785424D1026_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-09-14",
+        "amount_cents": 155917500
+      },
+      {
+        "id": "CONT_AWD_HT003826PE002_9700_-NONE-_-NONE-",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-07-24",
+        "amount_cents": 150000000
+      },
+      {
+        "id": "CONT_AWD_W911NF26FA018_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-04-23",
+        "amount_cents": 150000000
+      },
+      {
+        "id": "CONT_AWD_W56KGY26FA007_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-08-24",
+        "amount_cents": 150000000
+      },
+      {
+        "id": "CONT_AWD_19AQMM26F7208_1900_19AQMM25A1228_1900",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-09-08",
+        "amount_cents": 143719220
+      },
+      {
+        "id": "CONT_AWD_FA862926FB077_9700_FA862926DB002_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-08-31",
+        "amount_cents": 138890000
+      },
+      {
+        "id": "CONT_AWD_H9240226FE043_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-08-28",
+        "amount_cents": 130000000
+      },
+      {
+        "id": "CONT_AWD_W56KGY26F0017_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-01-30",
+        "amount_cents": 103204800
+      },
+      {
+        "id": "CONT_AWD_FA862926FB029_9700_FA862926DB002_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-01-30",
+        "amount_cents": 103000000
+      },
+      {
+        "id": "CONT_AWD_FA862926FB071_9700_FA862926DB002_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-08-12",
+        "amount_cents": 100000000
+      },
+      {
+        "id": "CONT_AWD_80GRC026C0009_8000_-NONE-_-NONE-",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-31",
+        "amount_cents": 99775300
+      },
+      {
+        "id": "CONT_AWD_W56KGY26F0019_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-01-30",
+        "amount_cents": 99191600
+      },
+      {
+        "id": "CONT_AWD_W56KGY26F0060_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-17",
+        "amount_cents": 95725000
+      },
+      {
+        "id": "CONT_AWD_W519TC26FA158_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-02-26",
+        "amount_cents": 95438200
+      },
+      {
+        "id": "CONT_AWD_W519TC26F0043_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-01-30",
+        "amount_cents": 87244875
+      },
+      {
+        "id": "CONT_AWD_12314426F0479_1205_47QTCA24D004L_4732",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-09-24",
+        "amount_cents": 85666856
+      },
+      {
+        "id": "CONT_AWD_W912CM26FA008_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-01-30",
+        "amount_cents": 80416667
+      },
+      {
+        "id": "CONT_AWD_W58RGZ26F0329_9700_W58RGZ26G0057_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-06-01",
+        "amount_cents": 67978000
+      },
+      {
+        "id": "CONT_AWD_FA868826FB002_9700_FA868423DB115_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-02-12",
+        "amount_cents": 66463000
+      },
+      {
+        "id": "CONT_AWD_H9240226FE040_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-31",
+        "amount_cents": 65047082
+      },
+      {
+        "id": "CONT_AWD_M6785426F0188_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-09",
+        "amount_cents": 60000000
+      },
+      {
+        "id": "CONT_AWD_FA251726PA021_9700_-NONE-_-NONE-",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-06-09",
+        "amount_cents": 59693400
+      },
+      {
+        "id": "CONT_AWD_H9240226FE035_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-21",
+        "amount_cents": 54944260
+      },
+      {
+        "id": "CONT_AWD_693KA726P00024_6920_-NONE-_-NONE-",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-08-13",
+        "amount_cents": 50000000
+      },
+      {
+        "id": "CONT_AWD_FA930126F0044_9700_FA930124D0003_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-01-16",
+        "amount_cents": 48154800
+      },
+      {
+        "id": "CONT_AWD_70B02C26F00000312_7014_70B02C20D00000019_7014",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-04-30",
+        "amount_cents": 42592356
+      },
+      {
+        "id": "CONT_AWD_W912CH26FA235_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-09-10",
+        "amount_cents": 42525600
+      },
+      {
+        "id": "CONT_AWD_W912CM26FA033_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-09-10",
+        "amount_cents": 33546101
+      },
+      {
+        "id": "CONT_AWD_H9240226FE030_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-06-09",
+        "amount_cents": 32136750
+      },
+      {
+        "id": "CONT_AWD_FA542226F0047_9700_W9128Z26DA001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-08-27",
+        "amount_cents": 30056400
+      },
+      {
+        "id": "CONT_AWD_47QACA26F0050_4732_47QTCA24D004L_4732",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-01-02",
+        "amount_cents": 30000000
+      },
+      {
+        "id": "CONT_AWD_12314426F0120_1205_12314426A0009_1205",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-04-03",
+        "amount_cents": 25000000
+      },
+      {
+        "id": "CONT_AWD_H9240226FE041_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-08-24",
+        "amount_cents": 22126960
+      },
+      {
+        "id": "CONT_AWD_FA862926FB089_9700_FA862926DB002_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-09-21",
+        "amount_cents": 20213000
+      },
+      {
+        "id": "CONT_AWD_W912CM26FA009_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-02-28",
+        "amount_cents": 18809315
+      },
+      {
+        "id": "CONT_AWD_W56KGY26F0064_9700_W519TC25D0039_9700",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR USG INC",
+        "base_obligation_date": "2026-07-23",
+        "amount_cents": 17324000
+      },
+      {
+        "id": "CONT_AWD_H9240226FE025_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-06-24",
+        "amount_cents": 13434512
+      },
+      {
+        "id": "CONT_AWD_H9240226FE053_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-09-24",
+        "amount_cents": 10000000
+      },
+      {
+        "id": "CONT_AWD_FA881926FB020_9700_FA881926DB011_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-04-29",
+        "amount_cents": 10000000
+      },
+      {
+        "id": "CONT_AWD_70SBUR26F00000055_7003_47QTCA24D004L_4732",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-02-13",
+        "amount_cents": 9950000
+      },
+      {
+        "id": "CONT_AWD_M6785426F0236_9700_M6785425D0003_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-08-12",
+        "amount_cents": 5915313
+      },
+      {
+        "id": "CONT_AWD_M6785426F0166_9700_M6785425D0003_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-06-26",
+        "amount_cents": 5915313
+      },
+      {
+        "id": "CONT_AWD_M6785426F0165_9700_M6785425D0003_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-06-26",
+        "amount_cents": 5915313
+      },
+      {
+        "id": "CONT_AWD_FA239126FB020_9700_FA239126DB013_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-09-17",
+        "amount_cents": 5000000
+      },
+      {
+        "id": "CONT_AWD_H9240226FE036_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-30",
+        "amount_cents": 3358872
+      },
+      {
+        "id": "CONT_AWD_FA480026F0007_9700_FA873022DB001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-01-20",
+        "amount_cents": 3150000
+      },
+      {
+        "id": "CONT_AWD_H9240226FE038_9700_H9240222D0001_9700",
+        "vendor": "ANDURIL",
+        "recipient": "ANDURIL INDUSTRIES, INC.",
+        "base_obligation_date": "2026-07-31",
+        "amount_cents": 3000000
+      },
+      {
+        "id": "CONT_AWD_47QPCA26F0006_4732_47QTCA24D004L_4732",
+        "vendor": "PALANTIR",
+        "recipient": "PALANTIR TECHNOLOGIES INC.",
+        "base_obligation_date": "2026-02-06",
+        "amount_cents": 0
+      }
+    ],
+    "basis": "按首次义务日统计新签主合同（含本月），金额为当前累计义务额，含后续修订",
+    "value": "$18.34 亿",
+    "summary_note": "12 个月新签 145 笔 · 累计承诺额"
+  },
+  "updated_at": "2026-12-28T01:07:03Z"
+}

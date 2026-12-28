@@ -1,0 +1,142 @@
+[
+  {
+    "company_id": "chasi-ai",
+    "name": "Chasi AI",
+    "yc_batch": "",
+    "vertical": "Equipment",
+    "website_url": "",
+    "careers_url": "",
+    "core_legacy_sys": "DMS / OEM portals",
+    "role_type": "Vertical_Agent"
+  },
+  {
+    "company_id": "horizontal",
+    "name": "Horizontal",
+    "yc_batch": "YC F26",
+    "vertical": "Manufacturing",
+    "website_url": "",
+    "careers_url": "",
+    "core_legacy_sys": "Factory ERP/MES",
+    "role_type": "Vertical_Agent"
+  },
+  {
+    "company_id": "verno",
+    "name": "Verno",
+    "yc_batch": "YC F26",
+    "vertical": "Manufacturing",
+    "website_url": "",
+    "careers_url": "",
+    "core_legacy_sys": "Native CAD / P&ID",
+    "role_type": "Vertical_Agent"
+  },
+  {
+    "company_id": "organizely",
+    "name": "Organizely",
+    "yc_batch": "YC F26",
+    "vertical": "Manufacturing",
+    "website_url": "",
+    "careers_url": "",
+    "core_legacy_sys": "Manufacturing ERP",
+    "role_type": "Vertical_Agent"
+  },
+  {
+    "company_id": "opera-technologies",
+    "name": "OpEra Technologies",
+    "yc_batch": "YC F26",
+    "vertical": "Logistics",
+    "website_url": "",
+    "careers_url": "",
+    "core_legacy_sys": "Factory/Warehouse/Fleet Ops",
+    "role_type": "Vertical_Agent"
+  },
+  {
+    "company_id": "dualizer",
+    "name": "Dualizer",
+    "yc_batch": "YC F26",
+    "vertical": "Manufacturing",
+    "website_url": "",
+    "careers_url": "",
+    "core_legacy_sys": "Process Industry Simulation",
+    "role_type": "Vertical_Agent"
+  },
+  {
+    "company_id": "odin-robotics",
+    "name": "Odin Robotics",
+    "yc_batch": "YC F26",
+    "vertical": "Manufacturing",
+    "website_url": "",
+    "careers_url": "",
+    "core_legacy_sys": "Factory Robotics OS",
+    "role_type": "Vertical_Agent"
+  },
+  {
+    "company_id": "kanopy",
+    "name": "Kanopy",
+    "yc_batch": "YC F26",
+    "vertical": "Energy",
+    "website_url": "",
+    "careers_url": "",
+    "core_legacy_sys": "Grid/Pipeline/Rail Video",
+    "role_type": "Vertical_Agent"
+  },
+  {
+    "company_id": "taskhorse",
+    "name": "Taskhorse",
+    "yc_batch": "YC W26",
+    "vertical": "Construction",
+    "website_url": "",
+    "careers_url": "",
+    "core_legacy_sys": "Bidding & Compliance Paperwork",
+    "role_type": "Vertical_Agent"
+  },
+  {
+    "company_id": "flowmanual",
+    "name": "FlowManual",
+    "yc_batch": "YC S26",
+    "vertical": "Construction",
+    "website_url": "",
+    "careers_url": "",
+    "core_legacy_sys": "MEP Estimating & Procurement",
+    "role_type": "Vertical_Agent"
+  },
+  {
+    "company_id": "alloovium",
+    "name": "Alloovium",
+    "yc_batch": "YC S26",
+    "vertical": "Construction",
+    "website_url": "",
+    "careers_url": "",
+    "core_legacy_sys": "Docs & Risk Review",
+    "role_type": "Vertical_Agent"
+  },
+  {
+    "company_id": "telamont",
+    "name": "Telamont",
+    "yc_batch": "YC F26",
+    "vertical": "Construction",
+    "website_url": "",
+    "careers_url": "",
+    "core_legacy_sys": "Docs & Risk Review",
+    "role_type": "Vertical_Agent"
+  },
+  {
+    "company_id": "flott",
+    "name": "Flott",
+    "yc_batch": "YC Spring '25",
+    "vertical": "Logistics",
+    "website_url": "",
+    "careers_url": "",
+    "core_legacy_sys": "Autonomous Fleet Dispatch",
+    "role_type": "Vertical_Agent"
+  },
+  {
+    "company_id": "didit",
+    "name": "Didit",
+    "yc_batch": "YC W26",
+    "vertical": "Infra",
+    "website_url": "",
+    "careers_url": "",
+    "core_legacy_sys": "KYC/Fraud & Agent Identity (MCP)",
+    "role_type": "PLG_Benchmark"
+  }
+]

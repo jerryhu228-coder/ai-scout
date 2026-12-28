@@ -1,0 +1,115 @@
+{
+  "tw_interconnect_cluster": {
+    "status": "ok",
+    "source_error": null,
+    "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+    "fetched_at": "2026-12-28T01:06:34Z",
+    "stale": false,
+    "signal_level": "normal",
+    "companies": {
+      "2345": {
+        "name": "智邦",
+        "ym": "2026-11",
+        "revenue_ntd": 46598799000,
+        "yoy_pct": 106.61,
+        "mom_pct": 4.34,
+        "revenues_ntd": {
+          "2026-11": 46598799000,
+          "2026-10": 44662669000,
+          "2025-11": 22554331000
+        },
+        "months": [
+          "2026-10",
+          "2026-11"
+        ],
+        "trend_series": [
+          446.62669,
+          465.98799
+        ],
+        "fetched_at": "2026-12-28T01:06:34Z",
+        "signal_level": "normal",
+        "stale": false,
+        "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+        "error": null
+      },
+      "2368": {
+        "name": "金像电",
+        "ym": "2026-11",
+        "revenue_ntd": 9369261000,
+        "yoy_pct": 71.81,
+        "mom_pct": -5.49,
+        "revenues_ntd": {
+          "2026-11": 9369261000,
+          "2026-10": 9912991000,
+          "2025-11": 5453347000
+        },
+        "months": [
+          "2026-10",
+          "2026-11"
+        ],
+        "trend_series": [
+          99.12991,
+          93.69261
+        ],
+        "fetched_at": "2026-12-28T01:06:34Z",
+        "signal_level": "elevated",
+        "stale": false,
+        "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+        "error": null
+      },
+      "3081": {
+        "name": "联亚",
+        "ym": "2026-11",
+        "revenue_ntd": 635968000,
+        "yoy_pct": 202.44,
+        "mom_pct": 11.55,
+        "revenues_ntd": {
+          "2026-11": 635968000,
+          "2026-10": 570114000,
+          "2025-11": 210280000
+        },
+        "months": [
+          "2026-10",
+          "2026-11"
+        ],
+        "trend_series": [
+          5.70114,
+          6.35968
+        ],
+        "fetched_at": "2026-12-28T01:06:34Z",
+        "signal_level": "normal",
+        "stale": false,
+        "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+        "error": null
+      },
+      "3163": {
+        "name": "波若威",
+        "ym": "2026-11",
+        "revenue_ntd": 311235000,
+        "yoy_pct": 45.83,
+        "mom_pct": 50.2,
+        "revenues_ntd": {
+          "2026-11": 311235000,
+          "2026-10": 207210000,
+          "2025-11": 213422000
+        },
+        "months": [
+          "2026-10",
+          "2026-11"
+        ],
+        "trend_series": [
+          2.0721,
+          3.11235
+        ],
+        "fetched_at": "2026-12-28T01:06:34Z",
+        "signal_level": "normal",
+        "stale": false,
+        "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+        "error": null
+      }
+    },
+    "value": "4/4 家",
+    "summary_note": "当次月报营收同比增长"
+  },
+  "updated_at": "2026-12-28T01:06:34Z"
+}

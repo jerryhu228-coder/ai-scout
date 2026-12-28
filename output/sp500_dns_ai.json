@@ -1,0 +1,200 @@
+{
+  "sp500_dns_ai": {
+    "status": "ok",
+    "source_error": null,
+    "source_url": "https://dns.google/resolve",
+    "fetched_at": "2026-12-28T03:26:16Z",
+    "stale": false,
+    "signal_level": "normal",
+    "sample_size": 50,
+    "queried_domains": [
+      "jpmorganchase.com",
+      "bankofamerica.com",
+      "wellsfargo.com",
+      "goldmansachs.com",
+      "morganstanley.com",
+      "berkshirehathaway.com",
+      "progressive.com",
+      "chubb.com",
+      "unitedhealthgroup.com",
+      "blackrock.com",
+      "walmart.com",
+      "costco.com",
+      "homedepot.com",
+      "tjx.com",
+      "amazon.com",
+      "pg.com",
+      "coca-cola.com",
+      "pepsico.com",
+      "mcdonalds.com",
+      "disney.com",
+      "lilly.com",
+      "jnj.com",
+      "abbvie.com",
+      "merck.com",
+      "pfizer.com",
+      "cat.com",
+      "deere.com",
+      "geaerospace.com",
+      "rtx.com",
+      "tesla.com",
+      "exxonmobil.com",
+      "chevron.com",
+      "conocophillips.com",
+      "nexteraenergy.com",
+      "gevernova.com",
+      "microsoft.com",
+      "google.com",
+      "meta.com",
+      "oracle.com",
+      "ibm.com",
+      "nvidia.com",
+      "amd.com",
+      "intel.com",
+      "qualcomm.com",
+      "broadcom.com",
+      "apple.com",
+      "cisco.com",
+      "arista.com",
+      "paloaltonetworks.com",
+      "crowdstrike.com"
+    ],
+    "queried_count": 50,
+    "matched_count": 15,
+    "matches": [
+      {
+        "ticker": "WFC",
+        "sector": "银行与金融",
+        "domain": "wellsfargo.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "MS",
+        "sector": "银行与金融",
+        "domain": "morganstanley.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "PGR",
+        "sector": "保险与资管",
+        "domain": "progressive.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "BLK",
+        "sector": "保险与资管",
+        "domain": "blackrock.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "WMT",
+        "sector": "零售",
+        "domain": "walmart.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "DIS",
+        "sector": "消费",
+        "domain": "disney.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "PFE",
+        "sector": "医药",
+        "domain": "pfizer.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "NEE",
+        "sector": "能源与公用事业",
+        "domain": "nexteraenergy.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "MSFT",
+        "sector": "平台与软件",
+        "domain": "microsoft.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "META",
+        "sector": "平台与软件",
+        "domain": "meta.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "sector": "半导体",
+        "domain": "nvidia.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "sector": "半导体",
+        "domain": "amd.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "sector": "半导体",
+        "domain": "intel.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "ANET",
+        "sector": "硬件与网络",
+        "domain": "arista.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "CRWD",
+        "sector": "硬件与网络",
+        "domain": "crowdstrike.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      }
+    ],
+    "vendor_counts": {
+      "OpenAI": 15,
+      "Anthropic": 0,
+      "Cursor": 0
+    },
+    "coverage_pct": {
+      "OpenAI": 30.0,
+      "Anthropic": 0.0,
+      "Cursor": 0.0
+    },
+    "value": "15 家",
+    "summary_note": "有效查询 50/50 家 · 厂商覆盖率按有效样本计算"
+  },
+  "updated_at": "2026-12-28T03:26:16Z"
+}

@@ -1,0 +1,115 @@
+{
+  "tw_cowos_asic": {
+    "status": "ok",
+    "source_error": null,
+    "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+    "fetched_at": "2026-12-28T01:07:24Z",
+    "stale": false,
+    "signal_level": "normal",
+    "companies": {
+      "3131": {
+        "name": "弘塑",
+        "ym": "2026-11",
+        "revenue_ntd": 838583000,
+        "yoy_pct": 48.27,
+        "mom_pct": 11.37,
+        "revenues_ntd": {
+          "2026-11": 838583000,
+          "2026-10": 752995000,
+          "2025-11": 565584000
+        },
+        "months": [
+          "2026-10",
+          "2026-11"
+        ],
+        "trend_series": [
+          7.52995,
+          8.38583
+        ],
+        "fetched_at": "2026-12-28T01:07:24Z",
+        "signal_level": "normal",
+        "stale": false,
+        "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+        "error": null
+      },
+      "3583": {
+        "name": "辛耘",
+        "ym": "2026-11",
+        "revenue_ntd": 1083998000,
+        "yoy_pct": 13.17,
+        "mom_pct": -1.56,
+        "revenues_ntd": {
+          "2026-11": 1083998000,
+          "2026-10": 1101175000,
+          "2025-11": 957864000
+        },
+        "months": [
+          "2026-10",
+          "2026-11"
+        ],
+        "trend_series": [
+          11.01175,
+          10.83998
+        ],
+        "fetched_at": "2026-12-28T01:07:24Z",
+        "signal_level": "elevated",
+        "stale": false,
+        "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+        "error": null
+      },
+      "6187": {
+        "name": "万润",
+        "ym": "2026-11",
+        "revenue_ntd": 1018674000,
+        "yoy_pct": 234.67,
+        "mom_pct": 4.16,
+        "revenues_ntd": {
+          "2026-11": 1018674000,
+          "2026-10": 978004000,
+          "2025-11": 304379000
+        },
+        "months": [
+          "2026-10",
+          "2026-11"
+        ],
+        "trend_series": [
+          9.78004,
+          10.18674
+        ],
+        "fetched_at": "2026-12-28T01:07:24Z",
+        "signal_level": "normal",
+        "stale": false,
+        "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+        "error": null
+      },
+      "3661": {
+        "name": "世芯-KY",
+        "ym": "2026-11",
+        "revenue_ntd": 10544618000,
+        "yoy_pct": 520.89,
+        "mom_pct": 2.77,
+        "revenues_ntd": {
+          "2026-11": 10544618000,
+          "2026-10": 10260317000,
+          "2025-11": 1698309000
+        },
+        "months": [
+          "2026-10",
+          "2026-11"
+        ],
+        "trend_series": [
+          102.60317,
+          105.44618
+        ],
+        "fetched_at": "2026-12-28T01:07:24Z",
+        "signal_level": "normal",
+        "stale": false,
+        "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+        "error": null
+      }
+    },
+    "value": "4/4 家",
+    "summary_note": "月营收 · 设备三家与 ASIC 分列"
+  },
+  "updated_at": "2026-12-28T01:07:24Z"
+}

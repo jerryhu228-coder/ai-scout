@@ -1,0 +1,73 @@
+{
+  "hbm_supply": {
+    "status": "partial",
+    "source_error": {
+      "exports": "ValueError: 12 个月 HTTP 400，3 个月 HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+    "fetched_at": "2026-12-28T01:07:19Z",
+    "stale": false,
+    "signal_level": "normal",
+    "exports": {
+      "source_url": "https://comtradeapi.un.org/public/v1/preview/C/M/HS?period=202512%2C202601%2C202602%2C202603%2C202604%2C202605%2C202606%2C202607%2C202608%2C202609%2C202610%2C202611&reporterCode=410&partnerCode=490&cmdCode=8542&flowCode=X&partner2Code=0&customsCode=C00&motCode=0",
+      "status": "unavailable",
+      "stale": false,
+      "source_error": "ValueError: 12 个月 HTTP 400，3 个月 HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    "companies": {
+      "2408": {
+        "name": "南亚科",
+        "ym": "2026-11",
+        "revenue_ntd": 47328491000,
+        "yoy_pct": 365.43,
+        "mom_pct": 1.83,
+        "revenues_ntd": {
+          "2026-11": 47328491000,
+          "2026-10": 46476051000,
+          "2025-11": 10168737000
+        },
+        "months": [
+          "2026-10",
+          "2026-11"
+        ],
+        "trend_series": [
+          464.76051,
+          473.28491
+        ],
+        "fetched_at": "2026-12-28T01:07:19Z",
+        "signal_level": "normal",
+        "stale": false,
+        "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+        "error": null
+      },
+      "6239": {
+        "name": "力成",
+        "ym": "2026-11",
+        "revenue_ntd": 9197987000,
+        "yoy_pct": 28.82,
+        "mom_pct": 5.4,
+        "revenues_ntd": {
+          "2026-11": 9197987000,
+          "2026-10": 8726838000,
+          "2025-11": 7140037000
+        },
+        "months": [
+          "2026-10",
+          "2026-11"
+        ],
+        "trend_series": [
+          87.26838,
+          91.97987
+        ],
+        "fetched_at": "2026-12-28T01:07:19Z",
+        "signal_level": "normal",
+        "stale": false,
+        "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+        "error": null
+      }
+    },
+    "value": "+365.43% / +28.82%",
+    "summary_note": "南亚科 / 力成 营收同比"
+  },
+  "updated_at": "2026-12-28T01:07:19Z"
+}

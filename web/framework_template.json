@@ -1,0 +1,362 @@
+[
+  {
+    "layer": "downstream",
+    "id": "Cybersecurity",
+    "name": "网络安全",
+    "group": "track",
+    "stage": "待定",
+    "core_driver": "自动化攻防能否带动企业增加安全预算？",
+    "consensus_anchor": "待补充市场一致预期基准",
+    "status": "live",
+    "metric_summary": [],
+    "trend_series": []
+  },
+  {
+    "layer": "downstream",
+    "id": "Video_Multimodal",
+    "name": "视频与多模态",
+    "group": "track",
+    "stage": "待定",
+    "core_driver": "生成成本下降能否带动视频制作和多模态应用放量？",
+    "consensus_anchor": "待补充市场一致预期基准",
+    "status": "live",
+    "metric_summary": [],
+    "trend_series": []
+  },
+  {
+    "layer": "downstream",
+    "id": "Coding_DevTools",
+    "name": "编程与开发工具",
+    "group": "track",
+    "stage": "待定",
+    "core_driver": "研发提效能否转化为付费席位扩张？",
+    "consensus_anchor": "待补充市场一致预期基准",
+    "status": "live",
+    "metric_summary": [],
+    "trend_series": []
+  },
+  {
+    "layer": "downstream",
+    "id": "Agents_Workflow",
+    "name": "智能体与工作流",
+    "group": "track",
+    "stage": "待定",
+    "core_driver": "工作流自动化能否带来持续的任务调用？",
+    "consensus_anchor": "待补充市场一致预期基准",
+    "status": "live",
+    "metric_summary": [],
+    "trend_series": []
+  },
+  {
+    "layer": "downstream",
+    "id": "Bio_Healthcare",
+    "name": "生物医疗",
+    "group": "track",
+    "stage": "待定",
+    "core_driver": "临床与研发验证能否推动医疗机构采购？",
+    "consensus_anchor": "待补充市场一致预期基准",
+    "status": "live",
+    "metric_summary": [],
+    "trend_series": []
+  },
+  {
+    "layer": "downstream",
+    "id": "Robotics_Embodied",
+    "name": "机器人与具身智能",
+    "group": "track",
+    "stage": "待定",
+    "core_driver": "部署成本下降能否推动机器人从试点走向批量交付？",
+    "consensus_anchor": "待补充市场一致预期基准",
+    "status": "live",
+    "metric_summary": [],
+    "trend_series": []
+  },
+  {
+    "layer": "downstream",
+    "id": "Legal_Finance_SaaS",
+    "name": "法律金融与 SaaS",
+    "group": "track",
+    "stage": "待定",
+    "core_driver": "垂直场景的效率改善能否带来续费和增购？",
+    "consensus_anchor": "待补充市场一致预期基准",
+    "status": "live",
+    "metric_summary": [],
+    "trend_series": []
+  },
+  {
+    "layer": "downstream",
+    "id": "Quantum",
+    "name": "量子计算",
+    "group": "track",
+    "stage": "极早期观察",
+    "core_driver": "可验证的应用进展能否推动商业试用？",
+    "consensus_anchor": "待补充市场一致预期基准",
+    "status": "live",
+    "metric_summary": [],
+    "trend_series": []
+  },
+  {
+    "layer": "downstream",
+    "id": "cve",
+    "name": "CVE 网安漏洞新增",
+    "group": "alternative",
+    "stage": "待定",
+    "core_driver": "漏洞披露增加是否带动自动化防护需求？",
+    "consensus_anchor": "待补充同口径历史周均披露量",
+    "status": "pending",
+    "metric_summary": [
+      "每周新增 CVE 数"
+    ],
+    "trend_series": [],
+    "icon": "shield"
+  },
+  {
+    "layer": "downstream",
+    "id": "packages",
+    "name": "npm / PyPI 周下载量",
+    "group": "alternative",
+    "stage": "待定",
+    "core_driver": "开发组件的使用增长能否持续？",
+    "consensus_anchor": "待确定跟踪包清单及同期下载基准",
+    "status": "pending",
+    "metric_summary": [
+      "AI 相关包周下载量"
+    ],
+    "trend_series": [],
+    "icon": "code"
+  },
+  {
+    "layer": "downstream",
+    "id": "app_store",
+    "name": "App Store 畅销榜",
+    "group": "alternative",
+    "stage": "待定",
+    "core_driver": "应用排名上升是否伴随持续付费？",
+    "consensus_anchor": "待确定目标市场与榜单排名基准",
+    "status": "pending",
+    "metric_summary": [
+      "AI 应用排名变化"
+    ],
+    "trend_series": [],
+    "icon": "trend"
+  },
+  {
+    "layer": "midstream",
+    "id": "OpenAI",
+    "name": "OpenAI",
+    "group": "status",
+    "stage": "待定",
+    "core_driver": "高负载事件增加是否与模型需求增长有关？",
+    "consensus_anchor": "待补充同口径历史事件频次基准",
+    "status": "live",
+    "metric_summary": [
+      "系统状态",
+      "近 7 天及 30 天事件数",
+      "高负载命中数",
+      "最近事件"
+    ],
+    "trend_series": []
+  },
+  {
+    "layer": "midstream",
+    "id": "Anthropic",
+    "name": "Anthropic",
+    "group": "status",
+    "stage": "待定",
+    "core_driver": "高负载事件增加是否与模型需求增长有关？",
+    "consensus_anchor": "待补充同口径历史事件频次基准",
+    "status": "live",
+    "metric_summary": [
+      "系统状态",
+      "近 7 天及 30 天事件数",
+      "高负载命中数",
+      "最近事件"
+    ],
+    "trend_series": []
+  },
+  {
+    "layer": "midstream",
+    "id": "openrouter",
+    "name": "OpenRouter 调用榜与分类份额",
+    "group": "market",
+    "stage": "待定",
+    "core_driver": "平台调用结构是否向高价值模型集中？",
+    "consensus_anchor": "待补充分平台、分类的调用份额基准",
+    "status": "live",
+    "metric_summary": [
+      "在架模型数",
+      "高价模型占比",
+      "模型周榜",
+      "编程份额"
+    ],
+    "trend_series": []
+  },
+  {
+    "layer": "midstream",
+    "id": "vast_ai",
+    "name": "Vast.ai 现货算力价差",
+    "group": "market",
+    "stage": "待定",
+    "core_driver": "可租卡源变化是否伴随挂牌价上升？",
+    "consensus_anchor": "待补充同型号、同租赁条件下的报价基准",
+    "status": "live",
+    "metric_summary": [
+      "可租卡数",
+      "每卡小时报价",
+      "H100 中位价与地板价之差"
+    ],
+    "trend_series": []
+  },
+  {
+    "layer": "midstream",
+    "id": "arr_sentiment",
+    "name": "模型厂 ARR & 72h 开发者口碑",
+    "group": "fundamentals",
+    "stage": "待定",
+    "core_driver": "开发者反馈改善能否转化为收入增长？",
+    "consensus_anchor": "待核对各厂商 ARR 定义、披露期和口碑基准",
+    "status": "pending",
+    "metric_summary": [
+      "ARR",
+      "近 72 小时开发者口碑"
+    ],
+    "trend_series": [],
+    "icon": "activity"
+  },
+  {
+    "layer": "midstream",
+    "id": "MSFT",
+    "name": "MSFT",
+    "group": "cloud",
+    "stage": "待定",
+    "core_driver": "Azure 与 Copilot 增收能否覆盖新增投入？",
+    "consensus_anchor": "待补充自然年收入和资本开支一致预期，注明租赁口径",
+    "status": "pending",
+    "metric_summary": [
+      "AI 收入增速",
+      "自然年 CapEx",
+      "CapEx/OCF 覆盖率"
+    ],
+    "trend_series": [],
+    "segments": "Microsoft"
+  },
+  {
+    "layer": "midstream",
+    "id": "GOOGL",
+    "name": "GOOGL",
+    "group": "cloud",
+    "stage": "待定",
+    "core_driver": "云端模型使用增长能否带动 AI 服务收入？",
+    "consensus_anchor": "待补充自然年收入和资本开支一致预期，注明租赁口径",
+    "status": "pending",
+    "metric_summary": [
+      "AI 收入增速",
+      "自然年 CapEx",
+      "CapEx/OCF 覆盖率"
+    ],
+    "trend_series": [],
+    "segments": "Alphabet"
+  },
+  {
+    "layer": "midstream",
+    "id": "AMZN",
+    "name": "AMZN",
+    "group": "cloud",
+    "stage": "待定",
+    "core_driver": "AWS 的 AI 服务需求能否支撑扩建投入？",
+    "consensus_anchor": "待补充自然年收入和资本开支一致预期，注明租赁口径",
+    "status": "pending",
+    "metric_summary": [
+      "AI 收入增速",
+      "自然年 CapEx",
+      "CapEx/OCF 覆盖率"
+    ],
+    "trend_series": [],
+    "segments": "Amazon"
+  },
+  {
+    "layer": "midstream",
+    "id": "META",
+    "name": "META",
+    "group": "cloud",
+    "stage": "待定",
+    "core_driver": "AI 推荐带来的广告增收能否支撑资本开支？",
+    "consensus_anchor": "待补充自然年收入和资本开支一致预期，注明租赁口径",
+    "status": "pending",
+    "metric_summary": [
+      "AI 收入增速",
+      "自然年 CapEx",
+      "CapEx/OCF 覆盖率"
+    ],
+    "trend_series": [],
+    "segments": "Meta"
+  },
+  {
+    "layer": "upstream",
+    "id": "chips_packaging",
+    "name": "算力芯片与先进封装",
+    "group": "hardware",
+    "stage": "待定",
+    "core_driver": "架构代际切换与 ASP 跃升",
+    "consensus_anchor": "待补充新架构出货与封装产能预期",
+    "status": "live",
+    "metric_summary": [
+      "月度营收 (NT$B)",
+      "同比增速 (YoY)"
+    ],
+    "trend_series": [],
+    "segments": "GPU / ASIC / CoWoS",
+    "icon": "chip"
+  },
+  {
+    "layer": "upstream",
+    "id": "hbm",
+    "name": "高带宽存储",
+    "group": "hardware",
+    "stage": "待定",
+    "core_driver": "代际升级壁垒与年度锁价权（单卡容量翻倍 + 良率爬坡难）",
+    "consensus_anchor": "待补充新一代 HBM 渗透率和年度合约价预期",
+    "status": "benchmark",
+    "metric_summary": [
+      "新一代 HBM 占比（如 HBM4）",
+      "次年产能锁定/售罄进度"
+    ],
+    "trend_series": [],
+    "segments": "HBM",
+    "icon": "layers"
+  },
+  {
+    "layer": "upstream",
+    "id": "interconnect",
+    "name": "高速互连",
+    "group": "hardware",
+    "stage": "待定",
+    "core_driver": "集群规模扩大带来的非线性配比提升（800G → 1.6T/3.2T）",
+    "consensus_anchor": "待补充各类集群的互连配比预期",
+    "status": "benchmark",
+    "metric_summary": [
+      "单卡互连配比趋势",
+      "高纯度台厂月度营收环比"
+    ],
+    "trend_series": [],
+    "segments": "光模块 / 铜缆 / 交换机",
+    "icon": "flow"
+  },
+  {
+    "layer": "upstream",
+    "id": "physical_infra",
+    "name": "数据中心物理基建",
+    "group": "hardware",
+    "stage": "待定",
+    "core_driver": "极长物理交期（3–5 年）构成的硬供给刚性",
+    "consensus_anchor": "待补充设备交付周期和液冷渗透率预期",
+    "status": "benchmark",
+    "metric_summary": [
+      "大型变压器/燃气轮机交期",
+      "单机柜液冷渗透率"
+    ],
+    "trend_series": [],
+    "segments": "电力 / 液冷 / 变压器",
+    "icon": "activity"
+  }
+]

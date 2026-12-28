@@ -1,0 +1,459 @@
+{
+  "sec_capex_ocf": {
+    "status": "ok",
+    "source_error": null,
+    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/",
+    "fetched_at": "2026-12-28T02:06:17Z",
+    "stale": false,
+    "signal_level": "normal",
+    "vendors": {
+      "MSFT": {
+        "status": "ok",
+        "source_error": null,
+        "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+        "cik": "0000789019",
+        "name": "MICROSOFT CORP",
+        "report_date": "2026-09-30",
+        "ttm_start": "2025-10-01",
+        "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "ocf_tag": "NetCashProvidedByUsedInOperatingActivities",
+        "quarters": [
+          {
+            "start": "2024-10-01",
+            "end": "2024-12-31",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 15804000000,
+            "ocf_usd": 22291000000,
+            "fcf_usd": 6487000000,
+            "accessions": [
+              "0001193125-26-027207"
+            ]
+          },
+          {
+            "start": "2025-01-01",
+            "end": "2025-03-31",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 16745000000,
+            "ocf_usd": 37044000000,
+            "fcf_usd": 20299000000,
+            "accessions": [
+              "0001193125-26-191507"
+            ]
+          },
+          {
+            "start": "2025-04-01",
+            "end": "2025-06-30",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 17079000000,
+            "ocf_usd": 42647000000,
+            "fcf_usd": 25568000000,
+            "accessions": [
+              "0001193125-26-191507",
+              "0001193125-26-323660"
+            ]
+          },
+          {
+            "start": "2025-07-01",
+            "end": "2025-09-30",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 19394000000,
+            "ocf_usd": 45057000000,
+            "fcf_usd": 25663000000,
+            "accessions": [
+              "0001193125-26-436133"
+            ]
+          },
+          {
+            "start": "2025-10-01",
+            "end": "2025-12-31",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 29876000000,
+            "ocf_usd": 35758000000,
+            "fcf_usd": 5882000000,
+            "accessions": [
+              "0001193125-26-027207"
+            ]
+          },
+          {
+            "start": "2026-01-01",
+            "end": "2026-03-31",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 30876000000,
+            "ocf_usd": 46679000000,
+            "fcf_usd": 15803000000,
+            "accessions": [
+              "0001193125-26-191507"
+            ]
+          },
+          {
+            "start": "2026-04-01",
+            "end": "2026-06-30",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 35802000000,
+            "ocf_usd": 55441000000,
+            "fcf_usd": 19639000000,
+            "accessions": [
+              "0001193125-26-191507",
+              "0001193125-26-323660"
+            ]
+          },
+          {
+            "start": "2026-07-01",
+            "end": "2026-09-30",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 39367000000,
+            "ocf_usd": 58000000000,
+            "fcf_usd": 18633000000,
+            "accessions": [
+              "0001193125-26-436133"
+            ]
+          }
+        ],
+        "ttm_capex_usd": 135921000000,
+        "ttm_ocf_usd": 195878000000,
+        "capex_ocf_pct": 69.39,
+        "ttm_fcf_usd": 59957000000,
+        "stale": false,
+        "fetched_at": "2026-12-28T02:06:18Z"
+      },
+      "GOOGL": {
+        "status": "ok",
+        "source_error": null,
+        "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+        "cik": "0001652044",
+        "name": "Alphabet Inc.",
+        "report_date": "2026-09-30",
+        "ttm_start": "2025-10-01",
+        "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "ocf_tag": "NetCashProvidedByUsedInOperatingActivities",
+        "quarters": [
+          {
+            "start": "2024-10-01",
+            "end": "2024-12-31",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 14276000000,
+            "ocf_usd": 39113000000,
+            "fcf_usd": 24837000000,
+            "accessions": [
+              "0001652044-25-000091",
+              "0001652044-26-000018"
+            ]
+          },
+          {
+            "start": "2025-01-01",
+            "end": "2025-03-31",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 17197000000,
+            "ocf_usd": 36150000000,
+            "fcf_usd": 18953000000,
+            "accessions": [
+              "0001652044-26-000048"
+            ]
+          },
+          {
+            "start": "2025-04-01",
+            "end": "2025-06-30",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 22446000000,
+            "ocf_usd": 27747000000,
+            "fcf_usd": 5301000000,
+            "accessions": [
+              "0001652044-26-000048",
+              "0001652044-26-000071"
+            ]
+          },
+          {
+            "start": "2025-07-01",
+            "end": "2025-09-30",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 23953000000,
+            "ocf_usd": 48414000000,
+            "fcf_usd": 24461000000,
+            "accessions": [
+              "0001652044-26-000071",
+              "0001652044-26-000084"
+            ]
+          },
+          {
+            "start": "2025-10-01",
+            "end": "2025-12-31",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 27851000000,
+            "ocf_usd": 52402000000,
+            "fcf_usd": 24551000000,
+            "accessions": [
+              "0001652044-26-000018",
+              "0001652044-26-000084"
+            ]
+          },
+          {
+            "start": "2026-01-01",
+            "end": "2026-03-31",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 35674000000,
+            "ocf_usd": 45790000000,
+            "fcf_usd": 10116000000,
+            "accessions": [
+              "0001652044-26-000048"
+            ]
+          },
+          {
+            "start": "2026-04-01",
+            "end": "2026-06-30",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 44924000000,
+            "ocf_usd": 39069000000,
+            "fcf_usd": -5855000000,
+            "accessions": [
+              "0001652044-26-000048",
+              "0001652044-26-000071"
+            ]
+          },
+          {
+            "start": "2026-07-01",
+            "end": "2026-09-30",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 51355000000,
+            "ocf_usd": 42290000000,
+            "fcf_usd": -9065000000,
+            "accessions": [
+              "0001652044-26-000071",
+              "0001652044-26-000084"
+            ]
+          }
+        ],
+        "ttm_capex_usd": 159804000000,
+        "ttm_ocf_usd": 179551000000,
+        "capex_ocf_pct": 89.0,
+        "ttm_fcf_usd": 19747000000,
+        "stale": false,
+        "fetched_at": "2026-12-28T02:06:20Z"
+      },
+      "META": {
+        "status": "ok",
+        "source_error": null,
+        "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+        "cik": "0001326801",
+        "name": "Meta Platforms, Inc.",
+        "report_date": "2026-09-30",
+        "ttm_start": "2025-10-01",
+        "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "ocf_tag": "NetCashProvidedByUsedInOperatingActivities",
+        "quarters": [
+          {
+            "start": "2024-10-01",
+            "end": "2024-12-31",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 14425000000,
+            "ocf_usd": 27988000000,
+            "fcf_usd": 13563000000,
+            "accessions": [
+              "0001628280-25-047240",
+              "0001628280-26-003942"
+            ]
+          },
+          {
+            "start": "2025-01-01",
+            "end": "2025-03-31",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 12941000000,
+            "ocf_usd": 24026000000,
+            "fcf_usd": 11085000000,
+            "accessions": [
+              "0001628280-26-028526"
+            ]
+          },
+          {
+            "start": "2025-04-01",
+            "end": "2025-06-30",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 16538000000,
+            "ocf_usd": 25561000000,
+            "fcf_usd": 9023000000,
+            "accessions": [
+              "0001628280-26-028526",
+              "0001628280-26-050705"
+            ]
+          },
+          {
+            "start": "2025-07-01",
+            "end": "2025-09-30",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 18829000000,
+            "ocf_usd": 29999000000,
+            "fcf_usd": 11170000000,
+            "accessions": [
+              "0001628280-26-050705",
+              "0001628280-26-066773"
+            ]
+          },
+          {
+            "start": "2025-10-01",
+            "end": "2025-12-31",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 21383000000,
+            "ocf_usd": 36214000000,
+            "fcf_usd": 14831000000,
+            "accessions": [
+              "0001628280-26-003942",
+              "0001628280-26-066773"
+            ]
+          },
+          {
+            "start": "2026-01-01",
+            "end": "2026-03-31",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 18997000000,
+            "ocf_usd": 32226000000,
+            "fcf_usd": 13229000000,
+            "accessions": [
+              "0001628280-26-028526"
+            ]
+          },
+          {
+            "start": "2026-04-01",
+            "end": "2026-06-30",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 30116000000,
+            "ocf_usd": 31862000000,
+            "fcf_usd": 1746000000,
+            "accessions": [
+              "0001628280-26-028526",
+              "0001628280-26-050705"
+            ]
+          },
+          {
+            "start": "2026-07-01",
+            "end": "2026-09-30",
+            "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "capex_usd": 33942000000,
+            "ocf_usd": 32785000000,
+            "fcf_usd": -1157000000,
+            "accessions": [
+              "0001628280-26-050705",
+              "0001628280-26-066773"
+            ]
+          }
+        ],
+        "ttm_capex_usd": 104438000000,
+        "ttm_ocf_usd": 133087000000,
+        "capex_ocf_pct": 78.47,
+        "ttm_fcf_usd": 28649000000,
+        "stale": false,
+        "fetched_at": "2026-12-28T02:06:23Z"
+      },
+      "AMZN": {
+        "status": "ok",
+        "source_error": null,
+        "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+        "cik": "0001018724",
+        "name": "AMAZON.COM, INC.",
+        "report_date": "2026-09-30",
+        "ttm_start": "2025-10-01",
+        "capex_tag": "PaymentsToAcquireProductiveAssets",
+        "ocf_tag": "NetCashProvidedByUsedInOperatingActivities",
+        "quarters": [
+          {
+            "start": "2024-10-01",
+            "end": "2024-12-31",
+            "capex_tag": "PaymentsToAcquireProductiveAssets",
+            "capex_usd": 27834000000,
+            "ocf_usd": 45636000000,
+            "fcf_usd": 17802000000,
+            "accessions": [
+              "0001018724-25-000123",
+              "0001018724-26-000004"
+            ]
+          },
+          {
+            "start": "2025-01-01",
+            "end": "2025-03-31",
+            "capex_tag": "PaymentsToAcquireProductiveAssets",
+            "capex_usd": 25019000000,
+            "ocf_usd": 17015000000,
+            "fcf_usd": -8004000000,
+            "accessions": [
+              "0001018724-26-000014"
+            ]
+          },
+          {
+            "start": "2025-04-01",
+            "end": "2025-06-30",
+            "capex_tag": "PaymentsToAcquireProductiveAssets",
+            "capex_usd": 32183000000,
+            "ocf_usd": 32515000000,
+            "fcf_usd": 332000000,
+            "accessions": [
+              "0001018724-26-000026"
+            ]
+          },
+          {
+            "start": "2025-07-01",
+            "end": "2025-09-30",
+            "capex_tag": "PaymentsToAcquireProductiveAssets",
+            "capex_usd": 35095000000,
+            "ocf_usd": 35525000000,
+            "fcf_usd": 430000000,
+            "accessions": [
+              "0001018724-26-000040"
+            ]
+          },
+          {
+            "start": "2025-10-01",
+            "end": "2025-12-31",
+            "capex_tag": "PaymentsToAcquireProductiveAssets",
+            "capex_usd": 39522000000,
+            "ocf_usd": 54459000000,
+            "fcf_usd": 14937000000,
+            "accessions": [
+              "0001018724-26-000004",
+              "0001018724-26-000040"
+            ]
+          },
+          {
+            "start": "2026-01-01",
+            "end": "2026-03-31",
+            "capex_tag": "PaymentsToAcquireProductiveAssets",
+            "capex_usd": 44203000000,
+            "ocf_usd": 26032000000,
+            "fcf_usd": -18171000000,
+            "accessions": [
+              "0001018724-26-000014"
+            ]
+          },
+          {
+            "start": "2026-04-01",
+            "end": "2026-06-30",
+            "capex_tag": "PaymentsToAcquireProductiveAssets",
+            "capex_usd": 54208000000,
+            "ocf_usd": 45387000000,
+            "fcf_usd": -8821000000,
+            "accessions": [
+              "0001018724-26-000026"
+            ]
+          },
+          {
+            "start": "2026-07-01",
+            "end": "2026-09-30",
+            "capex_tag": "PaymentsToAcquireProductiveAssets",
+            "capex_usd": 77259000000,
+            "ocf_usd": 42422000000,
+            "fcf_usd": -34837000000,
+            "accessions": [
+              "0001018724-26-000040"
+            ]
+          }
+        ],
+        "ttm_capex_usd": 215192000000,
+        "ttm_ocf_usd": 168300000000,
+        "capex_ocf_pct": 127.86,
+        "ttm_fcf_usd": -46892000000,
+        "stale": false,
+        "fetched_at": "2026-12-28T02:06:25Z"
+      }
+    },
+    "value": "4/4 家",
+    "summary_note": "TTM 资本开支与经营现金流 · 美元"
+  },
+  "updated_at": "2026-12-28T02:06:17Z"
+}

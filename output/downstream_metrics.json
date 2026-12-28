@@ -1,0 +1,240 @@
+{
+  "updated_at": "2026-12-28T01:49:26Z",
+  "sdk_downloads": {
+    "error": null,
+    "source": "npm",
+    "start_date": "2026-11-01",
+    "end_date": "2026-12-26",
+    "week_ends": [
+      "2026-11-07",
+      "2026-11-14",
+      "2026-11-21",
+      "2026-11-28",
+      "2026-12-05",
+      "2026-12-12",
+      "2026-12-19",
+      "2026-12-26"
+    ],
+    "total_weekly_downloads": 247310112,
+    "wow_pct": -3.58,
+    "packages": {
+      "openai": {
+        "weekly_downloads": 61635150,
+        "wow_pct": -8.42,
+        "trend_series": [
+          57196916,
+          58529228,
+          62298513,
+          57770093,
+          67820570,
+          69558126,
+          67305144,
+          61635150
+        ],
+        "source_url": "https://api.npmjs.org/downloads/range/2026-11-01:2026-12-26/openai"
+      },
+      "@anthropic-ai/sdk": {
+        "weekly_downloads": 82084997,
+        "wow_pct": -1.15,
+        "trend_series": [
+          67619600,
+          70071282,
+          74854208,
+          69047636,
+          80456174,
+          84500315,
+          83038011,
+          82084997
+        ],
+        "source_url": "https://api.npmjs.org/downloads/range/2026-11-01:2026-12-26/@anthropic-ai%2Fsdk"
+      },
+      "@modelcontextprotocol/sdk": {
+        "weekly_downloads": 99900057,
+        "wow_pct": -1.86,
+        "trend_series": [
+          88418428,
+          89111562,
+          93827551,
+          84583256,
+          98176054,
+          101703496,
+          101792941,
+          99900057
+        ],
+        "source_url": "https://api.npmjs.org/downloads/range/2026-11-01:2026-12-26/@modelcontextprotocol%2Fsdk"
+      },
+      "langchain": {
+        "weekly_downloads": 3689908,
+        "wow_pct": -15.04,
+        "trend_series": [
+          4038154,
+          4036749,
+          4199737,
+          3627127,
+          4285204,
+          4563877,
+          4343202,
+          3689908
+        ],
+        "source_url": "https://api.npmjs.org/downloads/range/2026-11-01:2026-12-26/langchain"
+      }
+    },
+    "trend_series": [
+      217273098,
+      221748821,
+      235180009,
+      215028112,
+      250738002,
+      260325814,
+      256479298,
+      247310112
+    ],
+    "signal_level": "elevated",
+    "fetched_at": "2026-12-28T01:17:34Z",
+    "stale": false
+  },
+  "ai_cves": {
+    "error": "NVD · The read operation timed out",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-24",
+    "week_ends": [
+      "2026-12-03",
+      "2026-12-10",
+      "2026-12-17",
+      "2026-12-24"
+    ],
+    "last_7d_count": 197,
+    "last_30d_count": 848,
+    "high_critical_7d_count": 81,
+    "high_critical_count": 328,
+    "high_critical_pct": 38.68,
+    "unrated_count": 153,
+    "previous_3w_avg": 202.33,
+    "growth_pct": -2.64,
+    "acceleration_threshold_pct": 30,
+    "latest": [
+      {
+        "id": "CVE-2026-159285",
+        "published": "2026-12-24T21:18:03.320",
+        "severity": "MEDIUM",
+        "summary": "A weakness has been identified in Canner WrenAI GenBI Classic 0.29.2."
+      },
+      {
+        "id": "CVE-2026-159399",
+        "published": "2026-12-24T17:18:06.337",
+        "severity": "MEDIUM",
+        "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows Stored XSS.This issue affects AI Text to Speech…"
+      },
+      {
+        "id": "CVE-2026-159269",
+        "published": "2026-12-24T17:18:05.483",
+        "severity": "MEDIUM",
+        "summary": "A vulnerability was identified in SepineTam mcp-for-stata up to 1.22.0."
+      }
+    ],
+    "trend_series": [
+      208,
+      213,
+      186,
+      197
+    ],
+    "signal_level": "normal",
+    "source": "NVD",
+    "source_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-11-25T00%3A00%3A00.000Z&pubEndDate=2026-12-24T23%3A59%3A59.999Z&resultsPerPage=2000&noRejected",
+    "fetched_at": "2026-12-25T03:11:02Z",
+    "stale": true
+  },
+  "app_store": {
+    "error": null,
+    "source": "Apple iTunes RSS",
+    "source_url": "https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/json",
+    "feed_updated_at": "2026-12-27T17:16:19-07:00",
+    "end_date": "2026-12-27",
+    "sample": {
+      "6448311069": "ChatGPT",
+      "6473753684": "Claude",
+      "1668000334": "Perplexity",
+      "6670324846": "Grok",
+      "6446376937": "niji・journey (Midjourney)",
+      "1671705818": "Character.AI",
+      "1640745955": "Poe",
+      "6480136315": "Suno",
+      "1500855883": "CapCut",
+      "6477489729": "Google Gemini"
+    },
+    "apps": [
+      {
+        "rank": 1,
+        "app_id": "6448311069",
+        "name": "ChatGPT",
+        "title": "ChatGPT"
+      },
+      {
+        "rank": 12,
+        "app_id": "6473753684",
+        "name": "Claude",
+        "title": "Claude by Anthropic"
+      },
+      {
+        "rank": 19,
+        "app_id": "1500855883",
+        "name": "CapCut",
+        "title": "CapCut: Video & Photo Editor"
+      },
+      {
+        "rank": 36,
+        "app_id": "6670324846",
+        "name": "Grok",
+        "title": "Grok"
+      },
+      {
+        "rank": 62,
+        "app_id": "1668000334",
+        "name": "Perplexity",
+        "title": "Perplexity: AI Agent & Search"
+      }
+    ],
+    "seats": 5,
+    "best_rank": 1,
+    "signal_level": "normal",
+    "fetched_at": "2026-12-28T01:17:09Z",
+    "stale": false
+  },
+  "vscode": {
+    "error": null,
+    "source": "VS Code Marketplace",
+    "source_url": "https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery",
+    "plugins": {
+      "GitHub.copilot": {
+        "name": "GitHub Copilot",
+        "installs": 75088217,
+        "rating": 4.0772857666015625
+      },
+      "saoudrizwan.claude-dev": {
+        "name": "Cline",
+        "installs": 6345233,
+        "rating": 3.9315476417541504
+      },
+      "RooVeterinaryInc.roo-cline": {
+        "name": "Roo Code",
+        "installs": 2120774,
+        "rating": 4.666666507720947
+      },
+      "Continue.continue": {
+        "name": "Continue",
+        "installs": 4757264,
+        "rating": 3.130000114440918
+      },
+      "Codeium.codeium": {
+        "name": "Windsurf (Codeium)",
+        "installs": 3977616,
+        "rating": 4.726222991943359
+      }
+    },
+    "end_date": "2026-12-28",
+    "total_installs": 92289104,
+    "signal_level": "normal",
+    "fetched_at": "2026-12-28T01:17:10Z",
+    "stale": false
+  }
+}

@@ -1,0 +1,43 @@
+# Track the dashboard, collectors and generated JSON snapshots only.
+/*
+!/.gitignore
+!/.gitattributes
+!/web/
+!/scripts/
+!/output/
+/output/*
+!/output/*.json
+
+# Raw corpus and archives, even when copied into a tracked directory.
+*.md
+*.xlsx
+*.xls
+*.csv
+*.zip
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.rar
+*.7z
+
+# Local configuration, credentials and runtime artifacts.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*_api_key
+credentials*.json
+secrets*.json
+*.local.json
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+*.tmp
+*.log
+*.lock

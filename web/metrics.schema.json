@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI Scout 高频另类指标",
+  "oneOf": [
+    { "$ref": "#/$defs/snapshot" },
+    { "$ref": "#/$defs/metric" }
+  ],
+  "$defs": {
+    "snapshot": {
+      "type": "object",
+      "required": ["updated_at", "status_pages"],
+      "properties": {
+        "updated_at": { "type": "string", "format": "date-time" },
+        "status_pages_updated_at": { "type": ["string", "null"], "format": "date-time" },
+        "openrouter": { "$ref": "#/$defs/openrouter" },
+        "vast_ai": { "$ref": "#/$defs/vast" },
+        "status_pages": { "type": "array", "items": { "$ref": "#/$defs/statusPage" } },
+        "placeholders": { "type": "array", "items": { "$ref": "#/$defs/metric" } }
+      }
+    },
+    "count": { "type": ["integer", "null"], "minimum": 0 },
+    "percent": { "type": ["number", "null"], "minimum": 0, "maximum": 100 },
+    "market": {
+      "type": "object",
+      "required": ["updated_at", "signal_level", "summary_note", "error"],
+      "properties": {
+        "updated_at": { "type": "string", "format": "date-time" },
+        "signal_level": { "enum": ["normal", "elevated", "high", "unknown"] },
+        "summary_note": { "type": "string" },
+        "error": { "type": ["string", "null"] }
+      }
+    },
+    "openrouter": {
+      "allOf": [{ "$ref": "#/$defs/market" }],
+      "properties": {
+        "total_models": { "$ref": "#/$defs/count" },
+        "free_models": { "$ref": "#/$defs/count" },
+        "high_price_models": { "$ref": "#/$defs/count" },
+        "high_price_pct": { "$ref": "#/$defs/percent" },
+        "unknown_prompt_prices": { "$ref": "#/$defs/count" },
+        "vendor_counts": { "type": "object", "additionalProperties": { "$ref": "#/$defs/count" } },
+        "top_models": { "type": "array", "items": { "type": "string" } },
+        "ranking_as_of": { "type": ["string", "null"], "format": "date" },
+        "programming_share_pct": { "$ref": "#/$defs/percent" }
+      }
+    },
+    "gpu": {
+      "type": "object",
+      "required": ["available_count", "min_dph_usd", "median_dph_usd", "spread_dph_usd"],
+      "properties": {
+        "available_count": { "$ref": "#/$defs/count" },
+        "min_dph_usd": { "type": ["number", "null"], "minimum": 0 },
+        "median_dph_usd": { "type": ["number", "null"], "minimum": 0 },
+        "spread_dph_usd": { "type": ["number", "null"], "minimum": 0 },
+        "idle_rate_pct": { "$ref": "#/$defs/percent" }
+      }
+    },
+    "vast": {
+      "allOf": [{ "$ref": "#/$defs/market" }],
+      "properties": {
+        "gpus": { "type": "object", "additionalProperties": { "$ref": "#/$defs/gpu" } },
+        "h100": { "$ref": "#/$defs/gpu" },
+        "available_count": { "$ref": "#/$defs/count" },
+        "idle_rate_pct": { "$ref": "#/$defs/percent" }
+      }
+    },
+    "statusPage": {
+      "type": "object",
+      "required": ["vendor", "current_status", "incidents_7d", "incidents_30d", "api_load_hits_7d", "api_load_hits_30d", "latest_incident", "signal_level", "error"],
+      "properties": {
+        "vendor": { "enum": ["OpenAI", "Anthropic"] },
+        "current_status": {
+          "type": ["object", "null"],
+          "required": ["indicator", "description"],
+          "properties": { "indicator": { "type": "string" }, "description": { "type": "string" } }
+        },
+        "incidents_7d": { "$ref": "#/$defs/count" },
+        "incidents_30d": { "$ref": "#/$defs/count" },
+        "api_load_hits_7d": { "$ref": "#/$defs/count" },
+        "api_load_hits_30d": { "$ref": "#/$defs/count" },
+        "latest_incident": {
+          "type": ["object", "null"],
+          "required": ["title", "date"],
+          "properties": {
+            "title": { "type": "string" },
+            "date": { "type": "string", "format": "date" }
+          }
+        },
+        "signal_level": { "enum": ["normal", "elevated", "high", "unknown"] },
+        "oldest_fetched_at": { "type": ["string", "null"], "format": "date-time" },
+        "history_added_30d": { "$ref": "#/$defs/count" },
+        "coverage_warning": { "type": ["string", "null"] },
+        "error": { "type": ["string", "null"] }
+      }
+    },
+    "metric": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["metric_name", "value", "wow_change", "signal_level"],
+      "properties": {
+        "metric_name": {
+          "type": "string",
+          "enum": ["OpenRouter 分类份额", "模型厂 Status Page 限流频次", "Vast.ai 现货算力价差"]
+        },
+        "value": { "type": ["number", "null"], "description": "分类份额用百分数，限流频次用次/周，现货算力价差用美元/GPU小时。" },
+        "wow_change": { "type": ["number", "null"], "description": "相对上周变化的百分数。上周为零或任一期缺失时为 null。" },
+        "signal_level": { "enum": ["low", "normal", "elevated", "high", "unknown"] },
+        "status": { "type": "string" }
+      }
+    }
+  }
+}

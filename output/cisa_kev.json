@@ -1,0 +1,140 @@
+{
+  "cisa_kev": {
+    "status": "ok",
+    "source_error": null,
+    "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "fetched_at": "2026-12-28T01:07:32Z",
+    "stale": false,
+    "signal_level": "normal",
+    "ym": "2026-12",
+    "months": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ],
+    "trend_series": [
+      17,
+      28,
+      26,
+      31,
+      21,
+      23,
+      26,
+      31,
+      43,
+      36,
+      44,
+      57
+    ],
+    "catalog_version": "2026.12.23",
+    "date_released": "2026-12-23T17:48:01.4745Z",
+    "catalog_count": 1867,
+    "window_start": "2026-11-29",
+    "window_end": "2026-12-28",
+    "last_30d_count": 59,
+    "latest": [
+      {
+        "cveID": "CVE-2026-156442",
+        "dateAdded": "2026-12-23",
+        "vendorProject": "Quantum",
+        "product": "CatDV",
+        "vulnerabilityName": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+        "dueDate": "2026-12-26",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-156441",
+        "dateAdded": "2026-12-23",
+        "vendorProject": "Quantum",
+        "product": "CatDV",
+        "vulnerabilityName": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+        "dueDate": "2026-12-26",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-144980",
+        "dateAdded": "2026-12-23",
+        "vendorProject": "Six Apart",
+        "product": "Movable Type",
+        "vulnerabilityName": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+        "dueDate": "2026-12-26",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-125615",
+        "dateAdded": "2026-12-23",
+        "vendorProject": "Six Apart",
+        "product": "Movable Type",
+        "vulnerabilityName": "Six Apart Movable Type OS Command Injection Vulnerability",
+        "dueDate": "2026-12-26",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-145459",
+        "dateAdded": "2026-12-22",
+        "vendorProject": "Apple",
+        "product": "iOS and iPadOS",
+        "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+        "dueDate": "2026-12-25",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-138442",
+        "dateAdded": "2026-12-22",
+        "vendorProject": "ServiceNow",
+        "product": "ServiceNow AI Platform",
+        "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+        "dueDate": "2026-12-25",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-155117",
+        "dateAdded": "2026-12-18",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab Untrusted Search Path Vulnerability",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-155112",
+        "dateAdded": "2026-12-18",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-155111",
+        "dateAdded": "2026-12-18",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-152079",
+        "dateAdded": "2026-12-18",
+        "vendorProject": "Acronis",
+        "product": "Acronis Backup",
+        "vulnerabilityName": "Acronis Backup OS Command Injection Vulnerability",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    ],
+    "value": "59 条",
+    "summary_note": "近 30 天新增 · 本月尚未结束"
+  },
+  "updated_at": "2026-12-28T01:07:32Z"
+}

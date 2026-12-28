@@ -1,0 +1,62 @@
+[
+  {
+    "id": "hbm",
+    "name": "高带宽存储",
+    "status": "benchmark",
+    "status_label": "基准追踪",
+    "cadence": "季度更新（财报电话会）",
+    "proxy_source": "SK 海力士 / 美光季报电话会与合约价纪要",
+    "core_driver": "代际升级壁垒与年度锁价权（单卡容量翻倍 + 良率爬坡难）",
+    "key_metrics": [
+      "新一代 HBM 占比（如 HBM4）",
+      "次年产能锁定/售罄进度"
+    ],
+    "watch_points": [
+      "关注 SK 海力士与美光电话会关于次年 HBM 产能是否提前 12 个月售罄；",
+      "跟踪新一代产品（HBM4）议价权与提价幅度；",
+      "对比 DRAM 现货与年度合约价差。"
+    ],
+    "kill_switch": "三家大厂良率同时突破导致产能过剩，客户要求重新谈判降价或砍单。",
+    "trend_series": []
+  },
+  {
+    "id": "interconnect",
+    "name": "高速互连",
+    "status": "benchmark",
+    "status_label": "基准追踪",
+    "cadence": "月度代理（每月 10 号前后）",
+    "proxy_source": "高纯度台厂月度营收（如高速高频覆铜板/PCB 台光电）+ 大厂网络架构白皮书",
+    "core_driver": "集群规模扩大带来的非线性配比提升（800G → 1.6T/3.2T）",
+    "key_metrics": [
+      "单卡互连配比趋势",
+      "高纯度台厂月度营收环比"
+    ],
+    "watch_points": [
+      "避开混杂消费电子的大盘数据，优先跟踪高速高频覆铜板/光通信核心代工厂月度环比斜率；",
+      "关注 1.6T 光模块及 CPO（光电共封装）批量导入节奏；",
+      "跟踪大厂数据中心网络架构白皮书对铜/光路线的最新表态。"
+    ],
+    "kill_switch": "架构路线变更（如铜进光退或 CPO 加速替代传统可插拔模块）引发旧龙头杀估值，或高纯度台厂环比先于大盘失速。",
+    "trend_series": []
+  },
+  {
+    "id": "physical_infra",
+    "name": "数据中心物理基建",
+    "status": "benchmark",
+    "status_label": "基准追踪",
+    "cadence": "月度代理 + 季度核验",
+    "proxy_source": "台湾液冷双雄（奇鋐 / 双鸿）月度营收 + 四大云厂商基建岗招聘脉冲",
+    "core_driver": "极长物理交期（3–5 年）构成的硬供给刚性",
+    "key_metrics": [
+      "大型变压器/燃气轮机交期",
+      "单机柜液冷渗透率"
+    ],
+    "watch_points": [
+      "跟踪 AI 服务器液冷散热核心台厂（奇鋐、双鸿）月度营收环比；",
+      "监控 AWS/MSFT/META/GOOGL 官网 Data Center Electrical / Cooling / Site Construction 岗位新增脉冲；",
+      "关注大型变压器与燃气轮机交付周期变化。"
+    ],
+    "kill_switch": "关键设备物理交期开始明显缩短，或大厂出现数据中心租赁退单/延迟开工。",
+    "trend_series": []
+  }
+]
