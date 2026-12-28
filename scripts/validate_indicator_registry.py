@@ -87,7 +87,7 @@ def validate():
     expected = set(LIVE) | set(BENCHMARK) | {"D5", "D6", "M4"}
     degraded = []
     if not isinstance(rows, list) or len(rows) != len(expected) or {r["id"] for r in rows} != expected:
-        raise ValueError("编号必须为 D1–D15、M1–M10、U1–U13，且各出现一次")
+        raise ValueError("编号必须为 D1–D17、M1–M11、U1–U14，且各出现一次")
 
     # data_ref 是相对注册表的文件名加 JSON Pointer。按基准 ID 核对数组位置，防止重排后错引。
     benchmarks = read("upstream_benchmarks.json")

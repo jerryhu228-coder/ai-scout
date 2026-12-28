@@ -3,19 +3,19 @@
 // 只在视图层定义行业归属。编号、状态和计数来自指标注册表。
 const layers = [
   {key:'downstream', title:'第一层｜下游·应用需求', icon:'layers', items:[
-    {key:'Cybersecurity', ids:['D2','D8']},
+    {key:'Cybersecurity', ids:['D2','D8','D17']},
     {key:'Coding_DevTools', ids:['D1','D4','D7']},
     {key:'Agents_Workflow', ids:['D5','D6','D12'], watch:true},
     {key:'Video_Multimodal', ids:['D3'],
       driver:'观察 AI 应用在美区畅销榜的覆盖面与排名变化。样本横跨多模态创作和对话助手。'},
     {key:'Bio_Healthcare', ids:['D9','D14']},
     {key:'Robotics_Embodied', ids:['D11']},
-    {key:'Legal_Finance_SaaS', ids:['D10','D15']},
+    {key:'Legal_Finance_SaaS', ids:['D10','D15','D16']},
     {key:'early', title:'极早期观察池', ids:['D13'], watch:true,
       driver:'关注量子计算等低频赛道的技术验证和商业试用，等待可重复的客户证据。'}
   ]},
   {key:'midstream', title:'第二层｜中游·模型与云', icon:'flow', items:[
-    {key:'models', title:'大模型厂商', ids:['M1','M2','M4','M9'], nodes:['arr_sentiment'],
+    {key:'models', title:'大模型厂商', ids:['M1','M2','M4','M9','M11'], nodes:['arr_sentiment'],
       driver:'对照 OpenAI、Anthropic 的负载事件与 OpenRouter 的高价模型占比，判断调用增长能否转化为付费需求。'},
     {key:'vast_ai', title:'二级算力云', ids:['M3'],
       driver:'结合 Vast.ai 的 H100、B200 现货报价与可租库存，观察短期算力供需。'},
@@ -27,7 +27,7 @@ const layers = [
       driver:'以台积电（TSMC）月度营收和同比斜率观察芯片出货与先进封装需求，结合非 AI 业务波动判断。'},
     {key:'hbm', ids:['U6','U10'], driver:'跟踪 HBM 代际切换、产能锁定与合约价差，验证高带宽存储的供给约束。'},
     {key:'interconnect', ids:['U3','U11'], driver:'观察光模块、PCB 与高速互连材料订单，判断集群扩建能否带动单卡互连用量上升。'},
-    {key:'physical_infra', ids:['U2','U4','U5','U9'], driver:'跟踪液冷交付、电网接入与电力设备交期，判断数据中心项目何时能实际投运。'}
+    {key:'physical_infra', ids:['U2','U4','U5','U9','U14'], driver:'跟踪液冷交付、电网接入与电力设备交期，判断数据中心项目何时能实际投运。'}
   ]}
 ];
 const sectors = layers.flatMap(layer => layer.items.map(item => ({...item, layer:layer.key})));

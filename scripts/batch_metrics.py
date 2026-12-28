@@ -10,6 +10,7 @@ else:
     from fetch_supply_chain import month
 
 SOURCES = {
+    "D16":"sec_ai_8k", "D17":"sec_cyber_105", "M11":"hf_open_models", "U14":"us_power_imports",
     "U12":"va_deq_permits", "U13":"grid_lmp_spread", "M10":"sec_offbalance_leases",
     "D15":"sp500_dns_ai", "M8":"peeringdb_bandwidth", "M9":"reddit_ai_sentiment",
     "D12":"agent_mcp_velocity", "D13":"quantum_qec", "U11":"tw_interconnect_cluster",
@@ -25,7 +26,12 @@ AGENTS = ("@modelcontextprotocol/sdk","mcp","langgraph","crewai","openai-agents"
 PAIRED = {"D11": ("lerobot", {"2049":"上银", "1597":"直得"}),
           "U10": ("exports", {"2408":"南亚科", "6239":"力成"})}
 SEARCHES = ("copilot_pr", "devin_pr", "claude_commits")
+SEC_WINDOWS = ("window_start","window_end","count_30d","count_90d","lower_bound","document_hits","documents_read")
 PROBES = {
+    "D16":SEC_WINDOWS, "D17":SEC_WINDOWS,
+    "M11":("top25_downloads","family_downloads","base_downloads","recent_finetunes","likes","likes_change",
+           "prior_day","comparable_models","model_likes","families"),
+    "U14":("ym","total_usd","year_ago_usd","yoy_pct","by_hs"),
     "U12": ("as_of","project_count","permit_count","latest_issue_date","window_start","recent_project_count",
             "recent_permit_count","months","trend_series"),
     "U13": ("market_date","region","benchmark","hours","lmp_spread_usd_mwh","congestion_spread_usd_mwh"),
@@ -326,7 +332,41 @@ def agent_point(item):
 
 def validate_probe(key, item):
     check(all(k in item for k in PROBES[key]) and item["value"] and item["summary_note"], key+" 缺少读数")
-    if key == "U12":
+    if key in ("D16","D17"):
+        start, end = (date.fromisoformat(item[k]) for k in ("window_start","window_end"))
+        days = {date.fromisoformat(d):n for d,n in item["daily_counts"].items()}
+        check(end-start==timedelta(days=89) and all(start<=d<=end and count(n) for d,n in days.items())
+              and sum(days.values())==item["count_90d"]<=item["unique_filings_read"]<=item["documents_read"]
+              and sum(n for d,n in days.items() if (end-d).days<30)==item["count_30d"]
+              and len({r["accession"] for r in item["latest"]})==len(item["latest"])==min(10,item["count_90d"])
+              and all(date.fromisoformat(r["date"]) in days and r["company"] and
+                      r["url"].startswith("https://www.sec.gov/Archives/edgar/data/") for r in item["latest"])
+              and (item["status"]=="unavailable" or item["lower_bound"]==(item["status"]=="partial"))
+              and (item["lower_bound"] or item["document_hits"]==item["documents_read"]),key+" 披露计数或覆盖范围异常")
+    elif key == "M11":
+        rows, groups, likes = item["models"], item["families"], item["model_likes"]
+        check(len(item["top25"])==25 and all(count(n) for n in item["top25"].values())
+              and sum(item["top25"].values())==item["top25_downloads"]
+              and 0<len(rows)==len(likes)<=item["ranked_size"]<=1000
+              and {r["id"]:r["likes"] for r in rows}==likes
+              and all(count(r["downloads"]) and count(r["likes"]) for r in rows)
+              and set(groups)=={r["family"] for r in rows} <= {"DeepSeek","Qwen","Llama"}
+              and item["family_downloads"]==sum(r["downloads"] for r in rows)
+              and item["base_downloads"]==sum(r["downloads"] for r in rows if r["kind"]=="base")
+              and item["recent_finetunes"]==sum(r["recent"] for r in rows)
+              and item["likes"]==sum(likes.values()),"M11 模型覆盖或汇总异常")
+        n = item["comparable_models"]
+        check(count(n) and n<=len(rows) and (item["likes_change"] is None if not n else
+              type(item["likes_change"]) is int and item["prior_day"] is not None),"M11 点赞变化缺少同模型基准")
+    elif key == "U14":
+        date.fromisoformat(item["ym"]+"-01")
+        codes = item["by_hs"]
+        check(set(codes)=={"850422","850423"} and all(item[k]==sum(r[k] for r in codes.values())
+              for k in ("total_usd","year_ago_usd")),"U14 税号或合计异常")
+        for r in [item,*codes.values()]:
+            check(count(r["total_usd"]) and count(r["year_ago_usd"])
+                  and r["yoy_pct"]==change(r["total_usd"],r["year_ago_usd"]),"U14 进口金额或同比异常")
+    elif key == "U12":
         latest, recent = item["latest"], item["recent_permits"]
         end = date.fromisoformat(item["as_of"])
         check(0 < item["project_count"] <= item["permit_count"] and

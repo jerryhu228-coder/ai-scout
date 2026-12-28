@@ -1,0 +1,47 @@
+{
+  "sec_cyber_105": {
+    "status": "ok",
+    "source_error": null,
+    "source_url": "https://efts.sec.gov/LATEST/search-index?q=%22Item+1.05%22+OR+%22material+cybersecurity+incident%22&forms=8-K&dateRange=custom&startdt=2026-09-30&enddt=2026-12-28&size=10000",
+    "fetched_at": "2026-12-28T07:08:39Z",
+    "stale": false,
+    "signal_level": "normal",
+    "query": "\"Item 1.05\" OR \"material cybersecurity incident\"",
+    "window_start": "2026-09-30",
+    "window_end": "2026-12-28",
+    "document_hits": 15,
+    "documents_read": 15,
+    "unique_filings_read": 15,
+    "count_30d": 2,
+    "count_90d": 3,
+    "lower_bound": false,
+    "daily_counts": {
+      "2026-10-13": 1,
+      "2026-12-07": 1,
+      "2026-12-08": 1
+    },
+    "latest": [
+      {
+        "company": "INTERNATIONAL BANCSHARES CORP  (IBOC)  (CIK 0000315709)",
+        "date": "2026-12-08",
+        "accession": "0001104659-26-135614",
+        "url": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/0001104659-26-135614-index.html"
+      },
+      {
+        "company": "AGCO CORP /DE  (AGCO)  (CIK 0000880266)",
+        "date": "2026-12-07",
+        "accession": "0001104659-26-135257",
+        "url": "https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/0001104659-26-135257-index.html"
+      },
+      {
+        "company": "Park Dental Partners, Inc.  (PARK)  (CIK 0002069604)",
+        "date": "2026-10-13",
+        "accession": "0001104659-26-115541",
+        "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926115541/0001104659-26-115541-index.html"
+      }
+    ],
+    "value": "2 份",
+    "summary_note": "近 30 天 · 近 90 天 3 份"
+  },
+  "updated_at": "2026-12-28T07:08:39Z"
+}

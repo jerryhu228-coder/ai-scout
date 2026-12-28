@@ -1,0 +1,125 @@
+{
+  "sec_ai_8k": {
+    "status": "partial",
+    "source_error": "EFTS 返回 100/1821 份命中文档，未确认全量",
+    "source_url": "https://efts.sec.gov/LATEST/search-index?q=%22AI+agent%22+OR+%22artificial+intelligence%22&forms=8-K&dateRange=custom&startdt=2026-09-30&enddt=2026-12-28&size=10000",
+    "fetched_at": "2026-12-28T07:08:39Z",
+    "stale": false,
+    "signal_level": "normal",
+    "query": "\"AI agent\" OR \"artificial intelligence\"",
+    "window_start": "2026-09-30",
+    "window_end": "2026-12-28",
+    "document_hits": 1821,
+    "documents_read": 100,
+    "unique_filings_read": 76,
+    "count_30d": 20,
+    "count_90d": 76,
+    "lower_bound": true,
+    "daily_counts": {
+      "2026-09-30": 3,
+      "2026-10-05": 2,
+      "2026-10-06": 2,
+      "2026-10-07": 1,
+      "2026-10-09": 1,
+      "2026-10-13": 1,
+      "2026-10-14": 2,
+      "2026-10-19": 1,
+      "2026-10-20": 2,
+      "2026-10-21": 1,
+      "2026-10-22": 3,
+      "2026-10-26": 2,
+      "2026-10-28": 2,
+      "2026-10-29": 2,
+      "2026-10-30": 1,
+      "2026-11-02": 2,
+      "2026-11-03": 3,
+      "2026-11-05": 5,
+      "2026-11-06": 2,
+      "2026-11-09": 2,
+      "2026-11-10": 1,
+      "2026-11-12": 4,
+      "2026-11-13": 3,
+      "2026-11-16": 2,
+      "2026-11-18": 1,
+      "2026-11-19": 2,
+      "2026-11-23": 1,
+      "2026-11-24": 2,
+      "2026-11-30": 1,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-03": 1,
+      "2026-12-07": 1,
+      "2026-12-08": 4,
+      "2026-12-11": 1,
+      "2026-12-16": 1,
+      "2026-12-17": 2,
+      "2026-12-21": 3,
+      "2026-12-22": 2
+    },
+    "latest": [
+      {
+        "company": "Change Agents Corporation.  (CHGA)  (CIK 0001630212)",
+        "date": "2026-12-22",
+        "accession": "0001213900-26-131670",
+        "url": "https://www.sec.gov/Archives/edgar/data/1630212/000121390026131670/0001213900-26-131670-index.html"
+      },
+      {
+        "company": "HIVE Digital Technologies Ltd.  (HIVE)  (CIK 0001720424)",
+        "date": "2026-12-22",
+        "accession": "0001062993-26-006660",
+        "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326006660/0001062993-26-006660-index.html"
+      },
+      {
+        "company": "CHAMPIONS ONCOLOGY, INC.  (CSBR)  (CIK 0000771856)",
+        "date": "2026-12-21",
+        "accession": "0001628280-26-080560",
+        "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026080560/0001628280-26-080560-index.html"
+      },
+      {
+        "company": "Powerfleet, Inc.  (AIOT)  (CIK 0001774170)",
+        "date": "2026-12-21",
+        "accession": "0001493152-26-057664",
+        "url": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226057664/0001493152-26-057664-index.html"
+      },
+      {
+        "company": "Silo Pharma, Inc.  (SILO)  (CIK 0001514183)",
+        "date": "2026-12-21",
+        "accession": "0001213900-26-131394",
+        "url": "https://www.sec.gov/Archives/edgar/data/1514183/000121390026131394/0001213900-26-131394-index.html"
+      },
+      {
+        "company": "Artificial Intelligence Technology Solutions Inc.  (AITX)  (CIK 0001498148)",
+        "date": "2026-12-17",
+        "accession": "0001493152-26-057106",
+        "url": "https://www.sec.gov/Archives/edgar/data/1498148/000149315226057106/0001493152-26-057106-index.html"
+      },
+      {
+        "company": "Ridgepost Capital, Inc.  (RPC)  (CIK 0001841968)",
+        "date": "2026-12-17",
+        "accession": "0001193125-26-500294",
+        "url": "https://www.sec.gov/Archives/edgar/data/1841968/000119312526500294/0001193125-26-500294-index.html"
+      },
+      {
+        "company": "Glow Holdings, Inc.  (GLOH)  (CIK 0001114859)",
+        "date": "2026-12-16",
+        "accession": "0001683168-26-009584",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/0001683168-26-009584-index.html"
+      },
+      {
+        "company": "Artificial Intelligence Technology Solutions Inc.  (AITX)  (CIK 0001498148)",
+        "date": "2026-12-11",
+        "accession": "0001493152-26-056278",
+        "url": "https://www.sec.gov/Archives/edgar/data/1498148/000149315226056278/0001493152-26-056278-index.html"
+      },
+      {
+        "company": "Eightco Holdings Inc.  (ORBS)  (CIK 0001892492)",
+        "date": "2026-12-08",
+        "accession": "0001493152-26-055777",
+        "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226055777/0001493152-26-055777-index.html"
+      }
+    ],
+    "value": "≥20 份",
+    "summary_note": "近 30 天 · 近 90 天 ≥76 份"
+  },
+  "updated_at": "2026-12-28T07:08:39Z"
+}

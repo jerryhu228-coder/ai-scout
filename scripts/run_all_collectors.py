@@ -1,4 +1,4 @@
-"""串行采集、按本机日历日归档有效读数，并校验注册表。"""
+"""串行采集、按本机日历日归档有效读数，校验注册表并同步 JSON 到 GitHub。"""
 
 import fcntl
 import json
@@ -257,8 +257,10 @@ def collect_batch(script, path, key, timeout, points):
         staged = Path(work) / path.name
         if path.exists():
             shutil.copyfile(path, staged)
-        if metric == "D7" and (OUTPUT / "history_snapshots.json").exists():
-            shutil.copyfile(OUTPUT / "history_snapshots.json", staged.parent / "history_snapshots.json")
+        # 只移入当前指标需要的历史基准或同源限流标记。
+        context = {"D7":"history_snapshots.json","M11":"history_snapshots.json","D17":"sec_ai_8k.json"}.get(metric)
+        if context and (OUTPUT / context).exists():
+            shutil.copyfile(OUTPUT / context, staged.parent / context)
         try:
             execute(script, timeout, work)
             data = read(staged)
@@ -392,6 +394,27 @@ def validate():
     LOG.info("%s", execute("validate_indicator_registry.py", 30).strip().replace("\n", " | "))
 
 
+def sync_output():
+    """用钥匙串无交互推送，仅提交 output 直属的 JSON，保留其他暂存内容。"""
+    env = dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_ASKPASS="/usr/bin/false",
+               SSH_ASKPASS="/usr/bin/false", GCM_INTERACTIVE="Never")
+
+    def git(*args):
+        return subprocess.run(["/usr/bin/git", *args], cwd=ROOT, env=env, stdin=subprocess.DEVNULL,
+                              stdout=subprocess.PIPE, text=True, timeout=90, check=True).stdout.strip()
+
+    if git("branch", "--show-current") != "main":
+        raise RuntimeError("当前分支不是 main，跳过自动提交和推送")
+    files = ":(glob)output/*.json"
+    git("add", "--", files)
+    if not git("diff", "--cached", "--name-only", "--", files):
+        LOG.info("output/*.json 无变动，跳过提交和推送")
+        return
+    message = f"chore: daily data update {date.today().isoformat()}"
+    LOG.info("%s", git("commit", "--only", "-m", message, "--", files))
+    git("push", "origin", "main")
+
+
 def main():
     setup_logging()
     OUTPUT.mkdir(exist_ok=True)
@@ -418,6 +441,7 @@ def main():
                 del os.environ["AI_SCOUT_TW_CACHE"]
         results.append(step("history_snapshots.json", archive, points))
         results.append(step("validate_indicator_registry.py", validate))
+        results.append(step("GitHub 同步 output/*.json", sync_output))
         LOG.info("END %s 成功 %d/%d 耗时 %.2fs", "OK" if all(results) else "FAILED",
                  sum(results), len(results), time.monotonic() - start)
         return 0 if all(results) else 1
