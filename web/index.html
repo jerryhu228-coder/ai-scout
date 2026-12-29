@@ -6,20 +6,21 @@
   <meta name="color-scheme" content="dark light">
   <title>AI Scout · AI 产业链全景地图</title>
   <link rel="icon" href="mark.svg">
-  <link rel="stylesheet" href="style.css?v=21">
+  <link rel="stylesheet" href="style.css?v=22">
   <script>
     try { if (localStorage.getItem('ai-scout.theme') === 'light') document.documentElement.dataset.theme = 'light' } catch {}
   </script>
   <link rel="stylesheet" href="watchlist.css">
-  <link rel="stylesheet" href="map.css?v=21">
+  <link rel="stylesheet" href="map.css?v=22">
   <script async id="chart-lib" src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.js"></script>
-  <script defer src="charts.js?v=21"></script>
-  <script defer src="map.js?v=21"></script>
-  <script defer src="indicators.js?v=20"></script>
+  <script defer src="charts.js?v=22"></script>
+  <script defer src="map.js?v=22"></script>
+  <script defer src="indicators.js?v=22"></script>
   <script type="module" src="watchlist.js"></script>
-  <script defer src="zoom.js?v=21"></script>
-  <script defer src="alerts.js?v=16"></script>
-  <script defer src="app.js?v=21"></script>
+  <script defer src="zoom.js?v=22"></script>
+  <script defer src="alerts.js?v=22"></script>
+  <script defer src="explore.js?v=22"></script>
+  <script defer src="app.js?v=22"></script>
 </head>
 <body>
   <header class="top">
@@ -28,8 +29,10 @@
       <nav class="flex items-center" aria-label="主导航">
         <a class="active" href="#overview">全景地图</a>
         <a href="#signals">信号中心</a>
+        <a href="#favorites">我的关注 <span id="star-count"></span></a>
       </nav>
       <div class="actions">
+        <button id="find" aria-haspopup="dialog" aria-keyshortcuts="Meta+k Control+k" disabled>搜索 <kbd>⌘ K</kbd></button>
         <button id="theme" class="icon-btn" title="切换主题" aria-label="切换明暗主题">
           <svg class="icon"><use href="icons.svg#sun"/></svg>
         </button>
@@ -63,15 +66,21 @@
         <div class="panel-head">
           <div>
             <div class="alert-heading">
-              <h2 id="alert-title"><svg class="icon" aria-hidden="true"><use href="icons.svg#radio"/></svg>全站红/黄灯异动监控</h2>
+              <h2 id="alert-title"><svg class="icon" aria-hidden="true"><use href="icons.svg#radio"/></svg>业务异动与数据质量</h2>
               <span id="alert-scope"></span>
             </div>
             <div id="alert-counts" role="status"></div>
           </div>
           <div class="segments" id="alert-filter" role="group" aria-label="按状态筛选 Live 指标">
-            <button data-mode="alerts" aria-pressed="true" aria-controls="alert-list">仅看红/黄灯异动</button>
+            <button data-mode="alerts" aria-pressed="true" aria-controls="alert-list">异动与采集异常</button>
             <button data-mode="all" aria-pressed="false" aria-controls="alert-list">全部 Live 指标一览</button>
           </div>
+        </div>
+        <div class="refine" id="signal-controls">
+          <select aria-label="产业链层级" id="signal-layer"><option value="">全部层级</option><option>下游</option><option>中游</option><option>上游</option></select>
+          <select aria-label="异常等级" id="signal-level"><option value="">全部等级</option><option value="business">红黄灯异动</option><option value="high">红灯预警</option><option value="elevated">黄灯关注</option><option value="unknown">采集异常</option></select>
+          <select aria-label="信号时序" id="signal-timing"><option value="">全部时序</option><option value="leading">前瞻</option><option value="coincident">同步</option></select>
+          <span id="signal-total" role="status"></span><button id="reset-signals">重置</button>
         </div>
         <ul id="alert-list" aria-label="Live 指标列表"></ul>
       </section>
@@ -106,6 +115,11 @@
               <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h2m4 0h12M3 12h2m4 0h12M3 19h2m4 0h12"/></svg>紧凑列表
             </button>
           </div>
+        </div>
+        <div class="refine" id="refine" role="group" aria-label="组合筛选">
+          <button data-filter="leading">前瞻</button><button data-filter="coincident">同步</button>
+          <button data-filter="issues" title="业务异动或采集异常">仅异常</button><button data-filter="stars">仅收藏</button>
+          <span role="status" id="match-count"></span><button id="clear-filters">清空筛选</button>
         </div>
         <div id="metric-matrix" data-view="grid"></div>
         <div id="metrics-empty" role="status" hidden>
@@ -244,9 +258,20 @@
             <p id="drawer-context"></p>
             <h2 id="drawer-title"></h2>
           </div>
+          <div class="drawer-tools">
+            <button id="previous" title="上一项（←）" aria-label="上一项">←</button>
+            <span id="position"></span>
+            <button id="next" title="下一项（→）" aria-label="下一项">→</button>
+            <button id="drawer-star" class="star"></button>
+            <button id="copy-link">复制链接</button>
+          </div>
           <button class="icon-btn" id="drawer-close" aria-label="关闭指标详情" autofocus>
             <svg class="icon" aria-hidden="true"><use href="icons.svg#close"/></svg>
           </button>
+        </div>
+        <div class="drawer-meta"><span class="timing-reason" id="timing-note"></span><p id="data-note"></p>
+          <p id="history-warning" class="status-warning" role="status" hidden></p>
+          <input id="manual-link" readonly aria-label="复制指标链接" hidden>
         </div>
         <div id="market-detail" hidden>
           <div class="panel metric-panel midstream" id="market">
@@ -257,7 +282,6 @@
                 <time id="metrics-updated">正在读取快照…</time>
               </div>
             </div>
-            <p id="history-warning" class="status-warning" role="status" hidden></p>
             <div class="metrics-layout">
               <div id="status-cards" aria-label="模型厂商限流与高负载监控" aria-live="polite"></div>
               <div class="slots grid gap-4" id="slots" aria-label="模型需求与算力供给" aria-live="polite"></div>
@@ -282,6 +306,16 @@
           </div>
         </div>
         <div id="detail-grid">
+          <article class="panel node-card downstream-metrics" id="alt-D15" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-D16" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-D17" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-M8" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-M9" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-M10" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-M11" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-U12" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-U13" hidden></article>
+          <article class="panel node-card downstream-metrics" id="alt-U14" hidden></article>
           <article class="panel node-card downstream-metrics" id="alt-D1" hidden></article>
           <article class="panel node-card downstream-metrics" id="alt-D2" hidden></article>
           <article class="panel node-card downstream-metrics" id="alt-D3" hidden></article>
@@ -311,6 +345,13 @@
       </dialog>
     </section>
   </main>
+  <div id="sector-hint" role="tooltip" hidden></div>
+  <dialog id="finder" aria-label="全局搜索">
+    <div class="search-bar"><input id="query" type="search" autocomplete="off" placeholder="搜索指标、行业、公司或编号…" aria-label="搜索指标" role="combobox" aria-expanded="true" aria-controls="results" autofocus>
+      <button id="exit-search">Esc</button></div>
+    <div id="results" role="listbox" aria-label="匹配指标"></div>
+    <footer><span id="hits" role="status"></span>↑ ↓ 选择　Enter 打开</footer>
+  </dialog>
   <dialog id="feed" aria-labelledby="feed-title">
     <form id="feed-form">
       <div class="section-head"><h2 id="feed-title">手动投喂新信号</h2><button type="button" class="icon-btn" data-close aria-label="关闭"><svg class="icon"><use href="icons.svg#close"/></svg></button></div>

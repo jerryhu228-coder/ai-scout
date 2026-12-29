@@ -8,6 +8,10 @@
 /output/*
 !/output/*.json
 
+# Keep the corpus index and machine-specific launchd job local.
+/output/tagged_corpus_v1.json
+/scripts/com.aiscout.collector.plist
+
 # Raw corpus and archives, even when copied into a tracked directory.
 *.md
 *.xlsx

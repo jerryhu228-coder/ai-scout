@@ -94,12 +94,16 @@ const lastMarkup = new WeakMap();
 function replaceCards(container, markup) {
   if (lastMarkup.get(container) === markup) return;
   lastMarkup.set(container,markup);
-  const expanded = [...container.querySelectorAll('details[open]')].map(el => el.id);
+  const expanded = [...container.querySelectorAll('details[open]')].map(el => el.id || el.querySelector('summary')?.textContent);
+  const focused = document.activeElement?.dataset?.history;
+  const drawer = $('#metric-drawer');
+  const scroll = drawer.open ? drawer.scrollTop : null;
   container.innerHTML = markup;
-  for (const id of expanded) {
-    const panel = document.getElementById(id);
-    if (panel) panel.open = true;
+  for (const panel of container.querySelectorAll('details')) {
+    if (expanded.includes(panel.id || panel.querySelector('summary')?.textContent)) panel.open = true;
   }
+  if (focused) container.querySelector('select[data-history="'+focused+'"]')?.focus({preventScroll:true});
+  if (scroll !== null && drawer.scrollTop !== scroll) drawer.scrollTop = scroll;
 }
 
 const downstream = new Map();
@@ -393,6 +397,7 @@ function renderManualSignals() {
 
 function toast(text) {
   clearTimeout(toastTimeout);
+  ($('dialog[open]') || document.body).append($('#toast'));
   $('#toast').textContent = text;
   $('#toast').hidden = false;
   toastTimeout = setTimeout(() => $('#toast').hidden = true, 3200);
@@ -487,6 +492,7 @@ const statusSites = {OpenAI:'https://status.openai.com', Anthropic:'https://stat
 
 // 同一指标的多个数值沿用同一组日期。不同单位在卡片内切换，避免共用纵轴。
 const marketTrends = {
+  sec_cyber_105: {id:'D17', fields:[['count_30d','近 30 天重大网络安全事件披露 · 份',num]]},
   agent_mcp_velocity: {id:'D12', fields:[['total_weekly_downloads','五个框架周下载量',num]]},
   github_ai_commits: {id:'D7', fields:[['total_pr','Copilot 和 Devin 近 7 天新建 PR',num]]},
   hiring: {id:'M5', fields:[['total_jobs','同口径在招基建岗',num]]},
@@ -513,6 +519,7 @@ const marketTrends = {
 
 // 按指标比较成功时间。主文件回退时采用同一次采集的整张卡。
 const archivedReadings = new Map();
+let archive = {};
 function newerObservation(id, stamp) {
   const last = archivedReadings.get(id);
   return last && Date.parse(last.observed_at) > (Date.parse(stamp) || 0) ? last : null;
@@ -538,8 +545,10 @@ async function loadMarketHistory() {
         fields.every(([key]) => Number.isFinite(days[day]?.[id]?.[key])))
         .map(day => ({...days[day][id], date:day}));
     }
+    archive = days;
     warning.hidden = true;
   } catch (error) {
+    archive = {};
     warning.textContent = `历史快照暂时无法更新 · ${error.message}`;
     warning.hidden = false;
   }
@@ -548,6 +557,15 @@ async function loadMarketHistory() {
 function trendRows(key) {
   const {id} = marketTrends[key];
   const series = indicators.get(id)?.trend_series || [];
+  if (id === 'D17') {
+    // 每个 SEC 统计截止日保留最后一次完整读数。
+    const unique = new Map();
+    for (const r of series) {
+      if (r.status === 'ok' && r.lower_bound === false && /^\d{4}-\d{2}-\d{2}$/.test(r.window_end))
+        unique.set(r.window_end,{...r,date:r.window_end});
+    }
+    return [...unique.values()].sort((a,b) => a.date.localeCompare(b.date));
+  }
   if (id !== 'M5') return series;
   const firms = r => Object.keys(r?.counts || {}).sort().join(',');
   const sample = firms(readings.get(id)) || firms(series.at(-1));
@@ -558,7 +576,9 @@ function historyPanel(key) {
   const {id, fields, selected = 0} = marketTrends[key];
   const series = trendRows(key);
   if (series.length < 2) {
-    const text = series.length ? `已记录 1 天快照（${series[0].date}），满 2 天自动成图` : '等待首次有效快照';
+    const filtered = (indicators.get(id)?.trend_series?.length || 0) > series.length;
+    const text = id === 'D17' && series.length ? '仅有一个统计截止日（'+series[0].date+'），不绘制重复采集趋势' :
+      id === 'M5' && filtered ? '已排除不同厂商组合，同口径历史不足' : series.length ? `已记录 1 天快照（${series[0].date}），满 2 天自动成图` : '等待首次有效快照';
     return `<div class="history-note" data-series="trend_series">${icon('chart')}${text}</div>`;
   }
   const selector = fields.length === 1 ? fields[0][1] :
@@ -591,10 +611,11 @@ function statusHistory(vendor) {
 function statusCard(vendor, item) {
   const node = liveNode(vendor);
   const system = item.current_status;
-  const current = {none:'normal', minor:'elevated', maintenance:'elevated',
+  const saved = marketData.stale || item.stale;
+  const current = saved ? 'unknown' : {none:'normal', minor:'elevated', maintenance:'elevated',
     major:'high', critical:'high'}[system?.indicator] || 'unknown';
   const labels = {normal:'正常', elevated:'负载升高', high:'高负荷预警', unknown:'缺少数据'};
-  const level = Object.hasOwn(labels, item.signal_level) ? item.signal_level : 'unknown';
+  const level = !saved && Object.hasOwn(labels, item.signal_level) ? item.signal_level : 'unknown';
   const latest = item.latest_incident;
   const site = statusSites[vendor];
   const extra = item.history_added_30d;
@@ -605,10 +626,10 @@ function statusCard(vendor, item) {
   return `<article class="status-card" aria-label="${vendor} 状态页">
     <div class="status-head">
       <h3 title="${html(node?.core_driver)}"><a href="${site}" target="_blank" rel="noopener noreferrer">${html(node?.name || vendor)} <small>↗</small></a></h3>
-      <span class="load-flag ${level}"><i></i>7 天${labels[level]}</span>
+      <span class="load-flag ${level}"><i></i>${saved ? '历史快照' : '7 天'+labels[level]}</span>
     </div>
     <div class="system-line" title="${html(system?.indicator || 'unknown')}">
-      <i class="${current}"></i>当前系统 · ${html(system?.description || '状态未知')}
+      <i class="${current}"></i>${saved ? '快照状态' : '当前系统'} · ${html(system?.description || '状态未知')}
     </div>
     <dl class="status-counts">${counts.map(([name,value],i) =>
       `<div><dt>${name}</dt><dd class="${i===2 ? level : ''}">${Number.isInteger(value) ? num(value) : '—'}</dd></div>`).join('')}
@@ -637,14 +658,16 @@ const countText = n => Number.isInteger(n) ? num(n) : '—';
 function marketCard(key, item = {}) {
   const router = key === 'openrouter';
   const node = liveNode(key);
-  const title = html(node?.name || (router ? 'OpenRouter 调用榜与分类份额' : 'Vast.ai 现货算力价差'));
+  const title = html(router ? 'OpenRouter 在架模型与用量周榜' : node?.name || 'Vast.ai 现货算力价差');
   const site = router ? 'https://openrouter.ai/rankings?view=week' : 'https://vast.ai/pricing';
-  const level = ['high','elevated','normal'].includes(item?.signal_level) ? item.signal_level : 'unknown';
+  const saved = marketData.stale || item?.stale;
+  const limited = !router && !Number.isFinite(item?.h100?.rented_count);
+  const level = !saved && !limited && ['high','elevated','normal'].includes(item?.signal_level) ? item.signal_level : 'unknown';
   const labels = router ? {normal:'价格已更新'} : {high:'过剩 / 降价', elevated:'偏松', normal:'紧缺坚挺'};
   const h100 = item?.h100 || {};
   const stats = router ? [
     ['在架模型', countText(item?.total_models)], ['免费模型', countText(item?.free_models)],
-    ['高价占比', share(item?.high_price_pct)], ['编程份额', share(item?.programming_share_pct)]
+    ['高价在架占比', share(item?.high_price_pct)], ['编程份额', share(item?.programming_share_pct)]
   ] : [
     ['可租卡总数', countText(item?.available_count)], ['H100 中位价', quote(h100.median_dph_usd)],
     ['H100 价差', quote(h100.spread_dph_usd)], ['空闲率', share(item?.idle_rate_pct)]
@@ -668,12 +691,13 @@ function marketCard(key, item = {}) {
   return `<article class="status-card market-card" id="${key}" aria-label="${title}">
     <div class="status-head">
       <h3 title="${html(node?.core_driver)}"><a href="${site}" target="_blank" rel="noopener noreferrer">${title} <small>↗</small></a></h3>
-      <span class="load-flag ${level}"><i></i>${labels[level] || '缺少数据'}</span>
+      <span class="load-flag ${level}"><i></i>${saved ? '历史快照' : limited ? '样本不足' : labels[level] || '缺少数据'}</span>
     </div>
     <div class="system-line">${router ? '模型目录与周榜' : '按需挂牌价 · USD/GPU 小时'} · ${snapshotTime(item?.updated_at)}</div>
     <dl class="status-counts">${stats.map(([name,value],i) =>
       `<div><dt>${name}</dt><dd class="${i === (router ? 2 : 1) ? level : ''}">${value}</dd></div>`).join('')}</dl>
-    ${level !== 'unknown' || models.length ? details : ''}
+    <p class="alt-source">${router ? '高价占比按在架模型数计算，不代表调用量占比。' : limited ? 'Vast.ai 挂牌样本 · 缺少已租卡数据，无法判断整体供需。' : 'Vast.ai 挂牌样本'}</p>
+    ${Number.isFinite(h100.median_dph_usd) || Number.isFinite(item?.high_price_pct) || models.length ? details : ''}
     ${item?.error || !item?.updated_at ? `<p class="status-warning">${html(item?.error || '暂无快照，请运行市场指标抓取脚本')}</p>` : ''}
     ${indicatorLogic(router ? 'M2' : 'M3')}
     ${historyPanel(key)}
@@ -744,7 +768,7 @@ async function refreshMetrics() {
   if (!$('main').hidden) {
     updatePulses();
     if (activeSector) renderMatrix(sectorItems(activeSector));
-    if ($('#metric-drawer').open) drawCharts();
+    if ($('#metric-drawer').open) { updateQualityNote(); drawCharts(); }
   }
 }
 
@@ -762,7 +786,14 @@ async function initialize() {
       drawMarketTrends();
     });
     await refreshMetrics();
-    setInterval(refreshMetrics, 60_000);
+    let refreshing = false;
+    setInterval(async () => {
+      if (refreshing) return;
+      refreshing = true;
+      try { await refreshMetrics(); }
+      catch { toast('部分读数刷新失败，请核对快照时间'); }
+      finally { refreshing = false; }
+    },60_000);
     renderMap();
     bindControls();
     $('main').hidden = false;

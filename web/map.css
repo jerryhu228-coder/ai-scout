@@ -34,17 +34,9 @@
 .pulse{grid-column:1/-1;gap:8px;align-items:baseline;color:var(--muted);font-size:12px;line-height:1.2;overflow-wrap:anywhere}
 .pulse strong{font-size:clamp(22px,1.76vw,29px);font-weight:630;letter-spacing:-.5px;color:var(--text)}
 .tile:is([data-sector="Agents_Workflow"],[data-sector="Coding_DevTools"]) .pulse strong{white-space:nowrap}
-.tile::after{
-  content:"点击放大查看详情";position:absolute;z-index:3;right:9px;bottom:calc(100% - 3px);
-  padding:5px 10px;border-radius:6px;border:1px solid var(--border);box-shadow:0 5px 16px #02091630;
-  color:var(--text);background:var(--bar);font-size:12px;pointer-events:none;
-  opacity:0;visibility:hidden;transform:translateY(4px);transition:.16s
-}
 @media(hover:hover){
   .tile:hover{border-color:var(--tone);background:var(--hover);transform:translateY(-2px);box-shadow:0 6px 16px #06122520;z-index:2}
-  .tile:hover::after{opacity:1;visibility:visible;transform:none;transition-delay:.28s}
 }
-.tile:focus-visible::after{opacity:1;visibility:visible;transform:none}
 .tile:active{transform:scale(.98)}
 #overview,#zoom,#signals{padding-bottom:var(--gap)}
 
@@ -312,4 +304,123 @@ html:has(#metric-drawer[open]){overflow:hidden}
   #metric-filters button{font-size:11px}
   .metric-spark{width:74px}
   #sector-summary{font-size:11px}
+}
+
+/* 全局导航和地图提示 */
+body :where(button,a,summary,select,.panel,.top,.alert-row){
+  transition:background-color .18s,color .18s,border-color .18s,box-shadow .18s
+}
+body :where(a,summary):hover{color:var(--accent)}
+body button:enabled:active{opacity:.78}
+body select{cursor:pointer}
+body,html body{transition:background-color .2s,color .2s}
+#star-count{font:12px ui-monospace,monospace;margin-left:6px;color:var(--secondary)}
+#find,.refine :is(button,select),.drawer-tools button,.range-bar button,#exit-search{
+  font-weight:500;font-size:13px;color:var(--secondary);border:1px solid var(--border);border-radius:7px;
+  padding:6px 11px;background:var(--panel);line-height:1.4;white-space:nowrap
+}
+#find{display:flex;align-items:center;gap:26px}
+#find kbd,#exit-search{font:12px ui-monospace,monospace;background:var(--inset);padding:3px 6px;border-radius:4px}
+#find:hover,.refine :is(button,select):hover,.drawer-tools button:enabled:hover,.range-bar button:enabled:hover,
+#exit-search:hover,.star:hover{color:var(--text);background:var(--hover);border-color:var(--axis)}
+.lamp.saved{color:var(--muted)}
+#sector-hint{
+  z-index:40;position:fixed;pointer-events:none;width:min(346px,94vw);padding:15px 17px;
+  background:var(--panel);border:1px solid var(--axis);border-radius:10px;color:var(--accent);
+  box-shadow:0 8px 24px #060d2030;font-size:12px
+}
+#sector-hint b{color:var(--text);font-size:14px}
+#sector-hint p{color:var(--secondary);font-size:13px;margin:6px 0 10px}
+.tile-title,.pulse strong,.metric-value,.drawer-head>div:first-child,.alert-row>*{min-width:0;overflow-wrap:anywhere}
+
+/* 搜索 */
+html:has(#finder[open]){overflow:hidden}
+#finder{
+  margin:11vh auto auto;width:min(650px,94vw);color:var(--text);background:var(--panel);padding:0;
+  border:1px solid var(--axis);border-radius:14px;box-shadow:0 24px 80px #04081255;overflow:hidden
+}
+#finder::backdrop{background:#02071599;backdrop-filter:blur(3px)}
+.search-bar,#finder footer{display:flex;align-items:center;padding:13px 18px;gap:14px}
+.search-bar{border-bottom:1px solid var(--border)}
+#query{flex:1;min-width:0;line-height:32px;font-size:16px;outline:none}
+#results{max-height:54vh;overflow-y:auto;overscroll-behavior:contain;padding:6px;scrollbar-gutter:stable}
+#results:empty::after{content:"没有找到相关指标，请尝试编号或其他关键词";display:block;text-align:center;padding:30px;color:var(--muted)}
+#results button{display:grid;grid-template-columns:46px minmax(0,1fr) auto;width:100%;padding:11px;gap:9px;text-align:left;align-items:center;border-radius:7px}
+#results button:hover,.alert-row:hover{background:var(--hover)}
+#results button[aria-selected=true]{background:var(--tint);box-shadow:inset 3px 0 var(--accent)}
+#results b{color:var(--accent);font:600 13px ui-monospace,monospace}
+#results small,#finder footer{color:var(--muted);font-size:12px}
+#finder footer{justify-content:space-between;border-top:1px solid var(--border)}
+
+/* 矩阵与信号 */
+.favorites{--tone:var(--accent)}
+.refine,.range-bar,.drawer-tools{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.refine{margin:0 0 17px;color:var(--muted);font-size:12px}
+.refine span{margin-left:6px}
+.refine :is(#clear-filters,#reset-signals){border-color:transparent;background:none;color:var(--muted)}
+.refine :is(#clear-filters,#reset-signals):hover{color:var(--accent)}
+.refine [aria-pressed=true],.range-bar [aria-pressed=true]{background:var(--tint);border-color:var(--accent);color:var(--accent)}
+.metric-entry{min-width:0;position:relative}
+.metric-entry .metric-tile{width:100%;height:100%}
+[data-view=grid] .metric-freq{padding-right:29px}
+[data-view=list] .metric-entry .metric-tile{padding-right:49px}
+.star,.drawer-tools .star{font-size:20px;line-height:1;color:var(--muted);height:32px;width:32px;padding:0;border-radius:6px}
+.metric-entry .star{position:absolute;right:10px;top:11px}
+[data-view=list] .star{top:calc(50% - 16px)}
+.star[aria-pressed=true],.drawer-tools .star[aria-pressed=true]:enabled:hover{color:var(--gold)}
+.metric-note{white-space:normal;overflow-wrap:anywhere}
+[data-view=list] .metric-name{white-space:normal;overflow-wrap:anywhere}
+.metric-state{white-space:normal;line-height:1.35}
+.signal-heading{padding:13px 0;color:var(--muted);font-weight:600;font-size:12px;letter-spacing:.04em;border-bottom:1px solid var(--border)}
+.alert-row{cursor:pointer}
+.alert-reading small{display:block;color:var(--muted);font-size:12px}
+.alert-row:focus-within{background:var(--hover)}
+
+/* 详情和趋势图 */
+#metric-drawer{scrollbar-gutter:stable;scroll-padding-top:150px}
+.drawer-head{padding-block:16px}
+.drawer-tools{flex:none;flex-wrap:nowrap;gap:5px;margin-left:auto}
+.drawer-tools button{padding:6px 9px}
+#position{color:var(--muted);font-size:12px;padding:0 3px;white-space:nowrap}
+#drawer-title .metric-code{flex:none}
+.drawer-meta{padding:10px 26px 0;overflow-wrap:anywhere}
+#data-note{color:var(--gold);font-size:13px;margin-top:7px}
+#manual-link{padding:8px;background:var(--inset);margin-top:7px;width:100%}
+#metric-drawer :is(.alt-stats dd,.alt-source,.status-warning,.node-info,.status-counts dd){overflow-wrap:anywhere}
+.range-bar{margin:9px 0;gap:4px}
+.range-bar span{font-size:11px;color:var(--muted);margin-right:auto}
+.range-bar button{font-size:11px;padding:4px 7px}
+#metric-drawer .trend-plot .backup svg{height:calc(100% - 55px);cursor:crosshair}
+.trend-plot .backup span{overflow-wrap:anywhere}
+@media(prefers-reduced-motion:no-preference){
+  #sector-hint,#finder[open],#toast{animation:shade-in .16s ease}
+  #metric-drawer[open].leaving{animation:drawer-out .18s ease-in forwards}
+  #metric-drawer[open].leaving::backdrop{animation:shade-in .18s reverse forwards}
+}
+@keyframes drawer-out{to{transform:translateX(100%)}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+@media(max-width:950px){
+  #find kbd{display:none}
+  .actions{gap:6px}
+  .top nav{gap:12px;margin-left:14px}
+}
+@media(max-width:760px){
+  .drawer-head{flex-wrap:wrap;gap:8px}
+  .drawer-head>div:first-child{flex:1}
+  .drawer-tools{order:3;width:100%;margin:0}
+  #drawer-star{margin-left:auto}
+  .drawer-meta{padding-inline:16px}
+  .top nav{margin-left:0}
+  #find{padding:6px}
+  #results button{grid-template-columns:36px 1fr}
+  #results small{grid-column:2}
+}
+@media(max-width:420px){
+  .top .brand{font-size:16px}
+  .top .brand img,.actions .primary svg{display:none}
+  .actions .primary{padding:5px 8px;font-size:12px}
+  .top nav a{font-size:13px}
+  .refine button{padding-inline:7px}
 }

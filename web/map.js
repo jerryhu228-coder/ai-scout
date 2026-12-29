@@ -16,10 +16,10 @@ const layers = [
   ]},
   {key:'midstream', title:'第二层｜中游·模型与云', icon:'flow', items:[
     {key:'models', title:'大模型厂商', ids:['M1','M2','M4','M9','M11'], nodes:['arr_sentiment'],
-      driver:'对照 OpenAI、Anthropic 的负载事件与 OpenRouter 的高价模型占比，判断调用增长能否转化为付费需求。'},
+      driver:'对照 OpenAI、Anthropic 的负载事件与 OpenRouter 的高价在架模型占比，判断调用增长能否转化为付费需求。'},
     {key:'vast_ai', title:'二级算力云', ids:['M3'],
       driver:'结合 Vast.ai 的 H100、B200 现货报价与可租库存，观察短期算力供需。'},
-    {key:'cloud', title:'超大规模云厂商', ids:['M5','M6','M7','M8'], nodes:['MSFT','GOOGL','AMZN','META'],
+    {key:'cloud', title:'超大规模云厂商', ids:['M5','M6','M7','M8','M10'], nodes:['MSFT','GOOGL','AMZN','META'],
       driver:'跟踪 MSFT、GOOGL、AMZN、META 的机房扩建、云业务收入与模型降价，核对投入能否带来持续增收。'}
   ]},
   {key:'upstream', title:'第三层｜上游·硬件与基建', icon:'chip', items:[
@@ -27,13 +27,16 @@ const layers = [
       driver:'以台积电（TSMC）月度营收和同比斜率观察芯片出货与先进封装需求，结合非 AI 业务波动判断。'},
     {key:'hbm', ids:['U6','U10'], driver:'跟踪 HBM 代际切换、产能锁定与合约价差，验证高带宽存储的供给约束。'},
     {key:'interconnect', ids:['U3','U11'], driver:'观察光模块、PCB 与高速互连材料订单，判断集群扩建能否带动单卡互连用量上升。'},
-    {key:'physical_infra', ids:['U2','U4','U5','U9','U14'], driver:'跟踪液冷交付、电网接入与电力设备交期，判断数据中心项目何时能实际投运。'}
+    {key:'physical_infra', ids:['U2','U4','U5','U9','U12','U13','U14'], driver:'跟踪液冷交付、电网接入与电力设备交期，判断数据中心项目何时能实际投运。'}
   ]}
 ];
 const sectors = layers.flatMap(layer => layer.items.map(item => ({...item, layer:layer.key})));
 let activeSector = null;
 let marketData;
 let mapScroll = 0;
+let lastTile;
+const favorites = {key:'favorites',title:'我的关注',layer:'favorites',ids:[],
+  driver:'跨行业收藏 · 用星标管理本机关注列表，打开详情后可用方向键切换。'};
 
 function sectorName(sector) {
   return sector.title || framework.get(sector.key)?.name || label(sector.key);
@@ -50,12 +53,13 @@ function pulse(s) {
   const store = readings.get('D3'), extensions = readings.get('D4');
   const compact = n => n >= 1e8 ? (n / 1e8).toFixed(2)+' 亿' :
     n >= 1e4 ? (n / 1e4).toFixed(2)+' 万' : num(n);
-  const result = (value, unit, source) => ({
-    value, unit, level:['normal','high','elevated'].includes(source.signal_level) ? source.signal_level : 'unknown',
+  const result = (value, unit, source, id) => ({
+    value, unit, level:!source.stale && source.status !== 'partial' &&
+      !alertRows.some(r => r.id === id && r.level === 'unknown') && ['normal','high','elevated'].includes(source.signal_level) ? source.signal_level : 'unknown',
     saved:!!source.stale
   });
   if (s.key === 'Cybersecurity' && Number.isInteger(cve?.last_30d_count))
-    return result(num(cve.last_30d_count),'条 AI 高危漏洞 / 30 天',cve);
+    return result(num(cve.last_30d_count),'条 AI 相关漏洞 / 30 天',cve);
   if (s.key === 'Video_Multimodal' && Number.isInteger(store?.seats))
     return result(store.seats,'席 · 美区畅销榜 Top 100',store);
   if (s.key === 'Coding_DevTools') {
@@ -70,15 +74,16 @@ function pulse(s) {
     if (Number.isInteger(jobs?.total_jobs) && (!jobs.stale || !hasPrice || price.stale)) {
       const firms = Object.keys(jobs.counts);
       const scope = firms.length === 1 ? firms[0] : firms.length+' 家';
-      return result(num(jobs.total_jobs),'个基建岗 · '+scope,jobs);
+      return result(num(jobs.total_jobs),'个基建岗 · '+scope,jobs,'M5');
     }
     if (hasPrice) return result(quote(price.input_mean_usd),'旗舰输入均价 / 百万 tokens',price);
-    return result('—','招聘与报价暂不可用',{signal_level:'elevated'});
+    return result('—','招聘与报价暂不可用',{});
   }
   if (s.key === 'physical_infra') {
-    const grid = readings.get('U4')?.grids?.ERCOT;
+    const queue = readings.get('U4');
+    const grid = queue?.grids?.ERCOT;
     if (!supplyRows('U2').some(([,r]) => !r.stale) && Number.isFinite(grid?.eligible_gw))
-      return result(grid.eligible_gw+' GW','ERCOT 资格通过',{...grid,signal_level:grid.stale ? 'elevated' : 'normal'});
+      return result(grid.eligible_gw+' GW','ERCOT 资格通过',{...queue,stale:queue.stale || grid.stale});
   }
   for (const id of s.ids.filter(id => supplyCodes[id])) {
     const companies = supplyRows(id).map(([,r]) => r);
@@ -94,7 +99,7 @@ function pulse(s) {
   if (s.key === 'chips_packaging' && tsmc?.monthly.length)
     return result(yoyText(tsmc.monthly.at(-1).yoy_pct),'TSMC 营收同比',{...tsmc,stale:!!tsmc.error});
   if (s.key === 'vast_ai' && Number.isFinite(gpu?.h100?.median_dph_usd))
-    return result('$'+gpu.h100.median_dph_usd.toFixed(2)+'/hr','H100 中位价',{...gpu,stale:marketData.stale || gpu.stale});
+    return result('$'+gpu.h100.median_dph_usd.toFixed(2)+'/hr','H100 中位价',{...gpu,stale:marketData.stale || gpu.stale},'M3');
   if (s.key === 'models') {
     const sites = Object.keys(statusSites).map(v => marketData?.status_pages?.find(r => r?.vendor === v))
       .filter(site => Number.isInteger(site?.api_load_hits_7d));
@@ -131,12 +136,12 @@ function tileContent(s) {
   const n = status => items.filter(row => row.status === status).length;
   const count = [(n('live') || !n('benchmark')) ? n('live')+' Live' : '', n('benchmark') && n('benchmark')+' 基准',
     n('pending') && n('pending')+' 待接入'].filter(Boolean).join(' / ');
-  const state = lampNames[p.level] || '暂无数据';
+  const state = p.saved ? '历史快照' : lampNames[p.level] || '暂无数据';
   const badge = s.key === 'early' ? '<em>潜伏观察</em>' : '';
   return `<span class="tile-title"><i class="lamp ${p.level} ${p.saved ? 'saved' : ''}" role="img"
-      aria-label="${p.saved ? '历史快照 · ' : ''}${state}"></i>${html(sectorName(s))}${badge}</span>
+      aria-label="${state}"></i>${html(sectorName(s))}${badge}</span>
     <span class="metric-count">${count}</span>
-    <span class="pulse"><strong>${html(p.value)}</strong>${html(p.unit)}</span>`;
+    <span class="pulse"><strong>${html(p.value)}</strong>${html(p.unit)}${p.saved ? ' · 快照' : ''}</span>`;
 }
 
 function renderMap() {
@@ -148,7 +153,7 @@ function renderMap() {
     return `<section id="${layer.key}" class="map-layer panel ${layer.key}" aria-labelledby="${layer.key}-title">
       <h2 id="${layer.key}-title">${icon(layer.icon)}<small>${number}</small><span>｜</span>${title}</h2>
       <div class="tiles">${sectors.filter(s => s.layer === layer.key).map(s => `<button class="tile" data-sector="${s.key}"
-        aria-description="点击放大查看详情">${tileContent(s)}</button>`).join('')}</div>
+        aria-description="点击放大查看详情" aria-describedby="sector-hint">${tileContent(s)}</button>`).join('')}</div>
     </section>`;
   }).join('');
 }
@@ -156,7 +161,7 @@ function renderMap() {
 function updatePulses() {
   for (const s of sectors) {
     const tile = $(`.tile[data-sector="${s.key}"]`);
-    if (tile) tile.innerHTML = tileContent(s);
+    if (tile) replaceCards(tile,tileContent(s));
   }
 }
 
@@ -164,15 +169,15 @@ function showSector(s, openWatch) {
   const group = layers.find(layer => layer.key === s.layer);
   const node = framework.get(s.key);
   $('#zoom').className = s.layer;
-  $('#crumb').textContent = group.title;
+  $('#crumb').textContent = group?.title || '跨行业 / 我的关注';
   $('#sector-title').textContent = sectorName(s);
   $('#driver').textContent = s.driver || node?.core_driver || '';
   const items = sectorItems(s);
   $('#sector-summary').textContent = items.length+' 项指标';
-  setMetricView('grid');
+  setMetricView(preferences.view);
   $('#metric-matrix').replaceChildren();
   renderMatrix(items);
-  filterMatrix('all');
+
 
   // 模板中的研究节点和高速互连行业口径不在注册表内，单独保留，不计入指标数。
   const nodes = (s.nodes || []).map(id => framework.get(id)).filter(Boolean);
@@ -189,15 +194,20 @@ function showSector(s, openWatch) {
 }
 
 function showView(hash, origin) {
-  if ($('#metric-drawer').open) closeMetric();
+  $('#sector-hint').hidden = true;
+  if ($('#finder').open) $('#finder').close();
+  if ($('#metric-drawer').open) closeMetric(true);
+  const deep = hash.startsWith('#metric/') ? hash.slice(8) : '';
+  favorites.ids = [...stars].filter(id => indicators.has(id));
   const openWatch = hash === '#watchlist';
-  const sector = sectors.find(s => hash === '#sector/'+s.key || (openWatch && s.key === 'Agents_Workflow'));
-  const previous = activeSector;
+  const sector = hash === '#favorites' ? favorites : alertSectors.get(deep) || sectors.find(s => hash === '#sector/'+s.key || (openWatch && s.key === 'Agents_Workflow'));
   const view = sector ? '#zoom' : hash === '#signals' ? '#signals' : '#overview';
+  if (!$('#overview').hidden && view !== '#overview') mapScroll = window.scrollY;
+  const backToMap = $('#overview').hidden && view === '#overview';
   activeSector = sector || null;
   for (const id of ['#overview','#signals','#zoom']) $(id).hidden = view !== id;
   for (const link of document.querySelectorAll('.top nav a')) {
-    const selected = link.hash === (sector ? '#overview' : view);
+    const selected = link.hash === (sector === favorites ? '#favorites' : sector ? '#overview' : view);
     link.classList.toggle('active',selected);
     if (selected) link.setAttribute('aria-current','page');
     else link.removeAttribute('aria-current');
@@ -205,23 +215,21 @@ function showView(hash, origin) {
   clearCharts();
   if (sector) showSector(sector, openWatch);
   document.title = (sector ? sectorName(sector) : $('.top nav .active').textContent)+' · AI Scout';
-  const returning = previous && view === '#overview';
+  const returning = backToMap && !['#downstream','#midstream','#upstream'].includes(hash);
   window.scrollTo({top:returning ? mapScroll : 0, behavior:'instant'});
   const motion = !matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (sector) {
     $('#back-map').focus({preventScroll:true});
-    if (openWatch) $('#watchlist').scrollIntoView({behavior:'instant'});
+    if (deep) openMetric(deep);
+    else if (openWatch) $('#watchlist').scrollIntoView({behavior:'instant'});
     else if (origin && motion) {
       const pivot = `${origin.x + origin.width/2}px ${origin.y + origin.height/2}px`;
-      $('main').animate([{transform:'scale(.83)',transformOrigin:pivot,opacity:.15},
-        {transform:'scale(1)',transformOrigin:pivot,opacity:1}],{duration:300,easing:'cubic-bezier(.18,.82,.25,1)'});
+      $('main').animate([{transform:'scale(.97)',transformOrigin:pivot,opacity:.55},
+        {transform:'scale(1)',transformOrigin:pivot,opacity:1}],{duration:220,easing:'cubic-bezier(.18,.82,.25,1)'});
     }
   } else if (returning) {
-    const tile = $(`.tile[data-sector="${previous.key}"]`);
-    tile.focus({preventScroll:true});
-    const rect = tile.getBoundingClientRect();
-    if (rect.top < $('.top').offsetHeight || rect.bottom > innerHeight) tile.scrollIntoView({block:'center',behavior:'instant'});
-    if (motion) $('#overview').animate([{transform:'scale(1.04)',opacity:.5},{transform:'scale(1)',opacity:1}],{duration:210});
+    lastTile?.focus({preventScroll:true});
+    if (motion) $('#overview').animate([{transform:'scale(1.015)',opacity:.5},{transform:'scale(1)',opacity:1}],{duration:210});
   } else if (['#downstream','#midstream','#upstream'].includes(hash)) {
     $(hash).scrollIntoView({behavior:'instant'});
   }
@@ -229,7 +237,7 @@ function showView(hash, origin) {
 
 function navigate(hash, tile) {
   const origin = tile?.getBoundingClientRect();
-  if (tile && !$('#overview').hidden) mapScroll = window.scrollY;
+  if (tile) lastTile = tile;
   if (hash !== location.hash) history.pushState(null,'',hash);
   showView(hash,origin);
 }
@@ -248,9 +256,10 @@ function bindNavigation() {
   };
   $('#back-map').onclick = () => navigate('#overview');
   bindZoom();
+  bindExplore();
   window.addEventListener('popstate',() => showView(location.hash));
   document.addEventListener('keydown',event => {
-    if (event.key === 'Escape' && activeSector && !$('dialog[open]') &&
+    if (!event.defaultPrevented && event.key === 'Escape' && activeSector && !$('dialog[open]') &&
         !event.target.closest('input,textarea,select')) navigate('#overview');
   });
 }

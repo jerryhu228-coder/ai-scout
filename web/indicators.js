@@ -5,7 +5,12 @@ const readings = new Map();
 const supplyCodes = {U2:['3017','3324'], U3:['2383']};
 const revenueCodes = {...supplyCodes, U8:['3131','3583','6187','3661'], D11:['2049','1597'], U10:['2408','6239'],
   U11:['2345','2368','3081','3163']};
-const batchKeys = {U7:'us_server_imports', U9:'fred_transformer_ppi', D7:'github_ai_commits', D8:'cisa_kev',
+const probeKeys = {
+  D15:'sp500_dns_ai', D16:'sec_ai_8k', D17:'sec_cyber_105', M8:'peeringdb_bandwidth',
+  M9:'reddit_ai_sentiment', M10:'sec_offbalance_leases', M11:'hf_open_models',
+  U12:'va_deq_permits', U13:'grid_lmp_spread', U14:'us_power_imports'
+};
+const batchKeys = {...probeKeys, U7:'us_server_imports', U9:'fred_transformer_ppi', D7:'github_ai_commits', D8:'cisa_kev',
   D9:'fda_ai_devices', D10:'usaspending_ai', D12:'agent_mcp_velocity', D13:'quantum_qec', D14:'clinicaltrials_ai', M7:'sec_capex_ocf'};
 const monthlyLabels = {U7:'两地进口合计 · 美元', U9:'变压器制造业 PPI', D8:'KEV 每月新增 · 条',
   D9:'按月新增 · 项', D10:'新签主合同累计承诺额 · 美元', D13:'纠错论文首次提交 · 篇', D14:'临床试验首次公示 · 项'};
@@ -59,7 +64,7 @@ function readingHeading(id, level, text) {
 function appCard(id, item) {
   const store = id === 'D3';
   const ready = !!item.fetched_at;
-  const level = !ready || item.stale ? 'unknown' : item.signal_level === 'elevated' ? 'elevated' : 'normal';
+  const level = !ready || item.stale ? 'unknown' : item.signal_level || 'unknown';
   const head = readingHeading(id,level,!ready ? '暂无数据' : item.stale ? '历史快照' :
     level === 'elevated' ? '无上榜应用' : '已更新');
   const warning = snapshotWarning(id,ready ? '沿用上次快照' : '抓取失败',item.error);
@@ -100,7 +105,7 @@ function supplyCard(id, item) {
   const warning = snapshotWarning(id,partial ? '部分月报未更新' : '数据源切换与补充说明',
     errors.map(([code,r]) => code+' · '+r.error).join(' / '));
   const extra = item.lerobot || item.exports;
-  const head = readingHeading(id,level,state) + (extra ? `<p class="alt-source">${html(extra.stale ? '上次快照 · ' : '')}${html(extra.summary_note || extra.source_error)}</p>` : '');
+  const head = readingHeading(id,partial ? 'unknown' : level,state) + (extra ? `<p class="alt-source">${html(extra.stale ? '上次快照 · ' : '')}${html(extra.summary_note || extra.source_error)}</p>` : '');
   if (!rows.length) return head + warning + indicatorLogic(id);
   const amounts = rows.map(([code,r]) => `<tr>
     <td>${html(r.name)} ${code}${r.stale ? '（快照）' : ''}</td><td>${r.ym}</td>
@@ -136,12 +141,6 @@ async function loadPulseFile(file, ids) {
   for (const id of ids) {
     const ref = indicators.get(id)?.data_ref?.split('#/')[1] || pulseKeys[id];
     const row = data?.[ref], last = readings.get(id);
-    if (id === 'D14' && row?.trend_series?.includes(null)) {
-      const start = row.trend_series.findIndex(Number.isFinite);
-      readings.set(id,{...row,months:start < 0 ? [] : row.months.slice(start),
-        trend_series:row.trend_series.filter(Number.isFinite)});
-      continue;
-    }
     const valid = row?.fetched_at && (id === 'M5' ? row.vendors && row.counts && Number.isInteger(row.total_jobs) :
       id === 'M6' ? row.prices && [row.input_mean_usd,row.output_mean_usd,row.free_pct].every(Number.isFinite) :
       id === 'U4' ? row.grids?.ERCOT && row.grids?.PJM : row.value && row.summary_note);
@@ -174,7 +173,7 @@ function hiringPage(name, vendor, term = Object.keys(vendor.searches || {})[0]) 
 
 function hiringBody(item) {
   const firms = Object.keys(item.counts);
-  const delta = item.change == null ? item.coverage_changed ? '覆盖变化，暂停比较' : '待比较' :
+  const delta = item.coverage_changed ? '覆盖变化，暂停比较' : item.change == null ? '待比较' :
     signedValue(item.change)+(item.change_pct == null ? '' : ' · '+pct(item.change_pct));
   const stats = pulseStats([['在招基建岗 · 覆盖 '+firms.length+'/4 家',num(item.total_jobs)],
     [item.previous_day ? '较 '+item.previous_day : '较上次日快照',delta]]);
@@ -222,7 +221,31 @@ function gridBody(item) {
   return source(e,'ERCOT · Batch Zero')+stats+source(p,'PJM · 预测调整')+context;
 }
 
+function probeStats(r,id) {
+  let detail = '';
+  if (id === 'D15') {
+    detail = pulseStats([['有效查询',r.queried_count+'/'+r.sample_size],['命中企业',r.value]])+
+      (r.matches || []).map(m => `<p>${html(m.ticker)} · ${html(m.domain)} · ${html(m.vendors?.join(' / '))}</p>`).join('');
+  } else if (id === 'D16' || id === 'D17') {
+    detail = `<p class="alt-source">统计截至 ${html(r.window_end)}</p>`+pulseStats([['近 30 天',r.value],['已读 / 命中文档',r.documents_read+'/'+r.document_hits]])+
+      (r.lower_bound ? '<p class="status-warning">仅为已读文档下限，不能外推至全部命中。</p>' : '')+
+      (r.latest || []).map(f => `<p class="alt-source">${html(f.date)} · ${pulseLink(f.url,f.company)}</p>`).join('');
+  } else if (id === 'M8') {
+    detail = pulseStats([['公开互联带宽',r.value],['在用互联',countText(r.port_count)]])+
+      (r.networks || []).map(n => `<p>${html(n.vendor)} · AS${html(n.asn)} · ${Number.isFinite(n.speed_mbps) ? num(n.speed_mbps)+' Mbps' : '无有效样本'}</p>`).join('');
+  } else if (id === 'M10') {
+    detail = Object.entries(r.vendors || {}).map(([ticker,v]) => `<p class="alt-source">
+      ${pulseLink(v.excerpt_url || v.source_url,ticker)} · ${html(v.report_date)} · ${Number.isFinite(v.amount_usd_100m) ? num(v.amount_usd_100m) : '—'} 亿美元
+      ${v.stale ? '（历史快照）' : ''}<br>${html(v.scope)} · 披露于 ${html(v.filed)}</p>`).join('');
+  } else if (id === 'M11') {
+    detail = pulseStats([['基座下载',r.value],['新微调模型',countText(r.recent_finetunes)],
+      ['可比模型',countText(r.comparable_models)],['点赞变化',r.likes_change == null ? '不可比' : signedValue(r.likes_change)]]);
+  } else detail = pulseStats([['最新读数',r.value]]);
+  return `<p class="alt-caption">${html(r.summary_note)}</p>${detail}`;
+}
+
 function batchStats(r,id) {
+  if (probeKeys[id]) return probeStats(r,id);
   if (id === 'D12') return pulseStats(Object.entries(r.packages).map(([name,p]) =>
     [name+' · 周下载'+(p.stale ? '（快照）' : ''),countText(p.weekly_downloads)+' / '+pct(p.wow_pct)]));
   if (id === 'D13') return pulseStats([['近 30 天',r.value],['较前 30 天',pct(r.change_30d_pct)]])+
@@ -243,7 +266,7 @@ function pulseCard(id,item) {
   const saved = item.stale, ready = !!item.fetched_at;
   const text = !ready ? '暂无数据' : saved ? '历史快照' : item.status === 'partial' ? '部分更新' :
     item.direction || (id === 'M5' && item.change < 0 ? '岗位减少' : '已更新');
-  const head = readingHeading(id,saved || !ready || item.signal_level === 'elevated' ? 'elevated' : 'normal',text);
+  const head = readingHeading(id,saved || !ready || item.status === 'partial' ? 'unknown' : item.signal_level || 'unknown',text);
   const error = item.source_error;
   const warning = snapshotWarning(id,saved ? '沿用上次快照 · 查看原因' : '数据源状态与异常说明',
     !error || typeof error === 'string' ? error : Object.entries(error).map(([k,v]) => k+' · '+v).join(' / '));
@@ -254,9 +277,10 @@ function pulseCard(id,item) {
       <p>${snapshotTime(item.partial_quotes.fetched_at)} · 输入 / 输出（USD / 百万 tokens）</p>
       ${Object.values(item.partial_quotes.prices).map(p =>
         `<p>${html(p.name)} · ${quote(p.input_usd)} / ${quote(p.output_usd)}</p>`).join('')}</details>` : '';
-  const trend = id === 'M7' ? '' : monthlyLabels[id] ? (ready ? `<div class="alt-caption">${monthlyLabels[id]}</div>
-    <div class="trend-plot"><canvas id="monthly-${id}" role="img"></canvas><div class="backup"></div></div>` : '') : historyPanel(pulseKeys[id]);
-  return head+body+warning+partial+indicatorLogic(id)+trend;
+  const trend = monthlyLabels[id] ? (ready ? `<div class="alt-caption">${monthlyLabels[id]}</div>
+    <div class="trend-plot"><canvas id="monthly-${id}" role="img"></canvas><div class="backup"></div></div>` : '') : marketTrends[pulseKeys[id]] ? historyPanel(pulseKeys[id]) : '';
+  const source = probeKeys[id] && typeof item.source_url === 'string' ? '<p class="alt-source">'+pulseLink(item.source_url,'数据源')+'</p>' : '';
+  return head+body+source+warning+partial+indicatorLogic(id)+trend;
 }
 
 function renderIndicators() {
