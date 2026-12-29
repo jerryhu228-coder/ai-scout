@@ -1,11 +1,11 @@
 {
   "cisa_kev": {
-    "status": "ok",
-    "source_error": null,
+    "status": "unavailable",
+    "source_error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
     "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
     "fetched_at": "2026-12-28T01:07:32Z",
-    "stale": false,
-    "signal_level": "normal",
+    "stale": true,
+    "signal_level": "unknown",
     "ym": "2026-12",
     "months": [
       "2026-01",
@@ -136,5 +136,5 @@
     "value": "59 条",
     "summary_note": "近 30 天新增 · 本月尚未结束"
   },
-  "updated_at": "2026-12-28T01:07:32Z"
+  "updated_at": "2026-12-29T01:44:59Z"
 }

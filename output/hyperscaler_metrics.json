@@ -3,7 +3,7 @@
     "vendors": {
       "AWS": {
         "status": "unavailable",
-        "source_error": "TimeoutError: The read operation timed out",
+        "source_error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
         "source_url": "https://www.amazon.jobs/en/search.json",
         "count": 123,
         "keyword_hits": {
@@ -151,11 +151,11 @@
         "source_url": "https://gcsservices.careers.microsoft.com/search/api/v1/search",
         "status": "unavailable",
         "stale": false,
-        "source_error": "ValueError: 原接口 URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gcsservices.careers.microsoft.com'. (_ssl.c:1082)> / 微软招聘站 HTTPError: HTTP Error 429: Too Many Requests"
+        "source_error": "ValueError: 原接口 URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / 微软招聘站 URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
       },
       "Google": {
-        "status": "ok",
-        "source_error": null,
+        "status": "unavailable",
+        "source_error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
         "source_url": "https://www.google.com/about/careers/applications/jobs/results/",
         "count": 13,
         "keyword_hits": {
@@ -186,25 +186,25 @@
           "72435308817195718": "program manager data center construction"
         },
         "method": "按招聘编号去重并筛选基建岗标题",
-        "stale": false,
+        "stale": true,
         "fetched_at": "2026-12-28T01:07:47Z"
       },
       "Meta": {
         "source_url": "https://www.metacareers.com/jobs",
         "status": "unavailable",
         "stale": false,
-        "source_error": "ValueError: https://www.metacareers.com/jobs?q=%22Data+Center+Electrical%22&page=1 职位与编号匹配 0 条，结果总数未披露，无法核验完整列表"
+        "source_error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
       },
       "CoreWeave": {
-        "status": "ok",
-        "source_error": null,
+        "status": "unavailable",
+        "source_error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
         "source_url": "https://boards-api.greenhouse.io/v1/boards/coreweave/jobs",
         "count": 1,
         "positions": {
           "4714715006": "Senior Construction Manager - Data Center Construction"
         },
         "method": "Greenhouse 全量标题筛选",
-        "stale": false,
+        "stale": true,
         "fetched_at": "2026-12-28T01:07:36Z"
       }
     },
@@ -216,20 +216,22 @@
     "change": null,
     "change_pct": null,
     "coverage_changed": true,
-    "status": "partial",
+    "status": "unavailable",
     "fetched_at": "2026-12-28T01:17:05Z",
-    "stale": false,
+    "stale": true,
     "source_error": {
-      "AWS": "TimeoutError: The read operation timed out",
-      "Microsoft": "ValueError: 原接口 URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gcsservices.careers.microsoft.com'. (_ssl.c:1082)> / 微软招聘站 HTTPError: HTTP Error 429: Too Many Requests",
-      "Meta": "ValueError: https://www.metacareers.com/jobs?q=%22Data+Center+Electrical%22&page=1 职位与编号匹配 0 条，结果总数未披露，无法核验完整列表"
+      "AWS": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "Microsoft": "ValueError: 原接口 URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / 微软招聘站 URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "Google": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "Meta": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "CoreWeave": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
     },
     "signal_level": "elevated",
     "source_url": null
   },
   "api_pricing": {
-    "status": "ok",
-    "source_error": null,
+    "status": "unavailable",
+    "source_error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
     "source_url": "https://openrouter.ai/api/v1/models",
     "prices": {
       "openai/gpt-6.3-astra": {
@@ -285,8 +287,8 @@
     "price_cuts": 0,
     "price_hikes": 0,
     "signal_level": "normal",
-    "stale": false,
+    "stale": true,
     "fetched_at": "2026-12-28T01:07:36Z"
   },
-  "updated_at": "2026-12-28T01:17:05Z"
+  "updated_at": "2026-12-29T01:45:00Z"
 }

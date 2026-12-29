@@ -1,11 +1,11 @@
 {
   "quantum_qec": {
-    "status": "ok",
-    "source_error": null,
+    "status": "unavailable",
+    "source_error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
     "source_url": "https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph+AND+%28all%3A%22error+correction%22+OR+all%3A%22logical+qubit%22+OR+all%3A%22fault-tolerant%22%29+AND+submittedDate%3A%5B202607010000+TO+202612282359%5D&sortBy=submittedDate&sortOrder=descending&max_results=500",
     "fetched_at": "2026-12-28T02:13:55Z",
-    "stale": false,
-    "signal_level": "normal",
+    "stale": true,
+    "signal_level": "unknown",
     "query": "cat:quant-ph AND (all:\"error correction\" OR all:\"logical qubit\" OR all:\"fault-tolerant\")",
     "ym": "2026-12",
     "months": [
@@ -62,5 +62,5 @@
     "value": "215 篇",
     "summary_note": "近 30 天量子纠错论文 · 本月未完"
   },
-  "updated_at": "2026-12-28T02:13:55Z"
+  "updated_at": "2026-12-29T01:28:58Z"
 }

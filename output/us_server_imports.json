@@ -3,8 +3,8 @@
     "source_url": "https://api.census.gov/data/timeseries/intltrade/imports/hs",
     "status": "unavailable",
     "stale": false,
-    "source_error": "ValueError: Census HTTP 403，请核查 API Key 或配额",
+    "source_error": "ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
     "signal_level": "unknown"
   },
-  "updated_at": "2026-12-28T01:07:23Z"
+  "updated_at": "2026-12-29T01:44:58Z"
 }

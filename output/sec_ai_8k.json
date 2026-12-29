@@ -3,7 +3,7 @@
     "status": "partial",
     "source_error": "EFTS 返回 100/1821 份命中文档，未确认全量",
     "source_url": "https://efts.sec.gov/LATEST/search-index?q=%22AI+agent%22+OR+%22artificial+intelligence%22&forms=8-K&dateRange=custom&startdt=2026-09-30&enddt=2026-12-28&size=10000",
-    "fetched_at": "2026-12-28T07:08:39Z",
+    "fetched_at": "2026-12-29T01:00:05Z",
     "stale": false,
     "signal_level": "normal",
     "query": "\"AI agent\" OR \"artificial intelligence\"",
@@ -121,5 +121,5 @@
     "value": "≥20 份",
     "summary_note": "近 30 天 · 近 90 天 ≥76 份"
   },
-  "updated_at": "2026-12-28T07:08:39Z"
+  "updated_at": "2026-12-29T01:00:05Z"
 }

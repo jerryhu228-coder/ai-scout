@@ -1,14 +1,14 @@
 {
   "robotics_alt": {
-    "status": "ok",
-    "source_error": null,
+    "status": "unavailable",
+    "source_error": "ValueError: {'2049': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '1597': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or",
     "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
     "fetched_at": "2026-12-28T01:07:17Z",
-    "stale": false,
-    "signal_level": "normal",
+    "stale": true,
+    "signal_level": "unknown",
     "lerobot": {
-      "status": "ok",
-      "source_error": null,
+      "status": "unavailable",
+      "source_error": "ValueError: {'2049': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '1597': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or",
       "source_url": "https://huggingface.co/api/models?search=lerobot&sort=lastModified&direction=-1&limit=1000&full=true",
       "active_models_30d": 96,
       "sample_size": 1000,
@@ -18,7 +18,7 @@
       "window_end": "2026-12-28T01:07:17Z",
       "value": "96 个",
       "summary_note": "LeRobot 30 天内更新 96 个",
-      "stale": false,
+      "stale": true,
       "fetched_at": "2026-12-28T01:07:19Z"
     },
     "companies": {
@@ -43,9 +43,9 @@
         ],
         "fetched_at": "2026-12-28T01:07:17Z",
         "signal_level": "normal",
-        "stale": false,
+        "stale": true,
         "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-        "error": null
+        "error": "ValueError: {'2049': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '1597': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or"
       },
       "1597": {
         "name": "直得",
@@ -68,13 +68,13 @@
         ],
         "fetched_at": "2026-12-28T01:07:17Z",
         "signal_level": "normal",
-        "stale": false,
+        "stale": true,
         "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-        "error": null
+        "error": "ValueError: {'2049': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '1597': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or"
       }
     },
     "value": "+33.00% / +39.76%",
     "summary_note": "上银 / 直得 营收同比 · LeRobot 30 天内更新 96 个"
   },
-  "updated_at": "2026-12-28T01:07:17Z"
+  "updated_at": "2026-12-29T01:44:58Z"
 }

@@ -1,11 +1,11 @@
 {
   "fda_ai_devices": {
-    "status": "ok",
-    "source_error": null,
+    "status": "unavailable",
+    "source_error": "ValueError: FDA URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / ClinicalTrials.gov URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
     "source_url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
     "fetched_at": "2026-12-28T01:07:02Z",
-    "stale": false,
-    "signal_level": "normal",
+    "stale": true,
+    "signal_level": "unknown",
     "source": "FDA",
     "total_devices": 1709,
     "latest_decision": "2026-09-30",
@@ -92,5 +92,5 @@
     "value": "1,709 项",
     "summary_note": "FDA 清单 · 非放射科 24.22%"
   },
-  "updated_at": "2026-12-28T01:07:02Z"
+  "updated_at": "2026-12-29T01:44:57Z"
 }

@@ -1,13 +1,11 @@
 {
   "github_ai_commits": {
-    "status": "partial",
-    "source_error": {
-      "claude_commits": "ValueError: GitHub 检索结果不完整"
-    },
+    "status": "unavailable",
+    "source_error": "ValueError: {'copilot_pr': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'devin_pr': '停止同源查询 · URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'claude_commits': '停止同源查询 · URLError: <urlop",
     "source_url": "https://api.github.com/search/",
     "fetched_at": "2026-12-28T03:28:11Z",
-    "stale": false,
-    "signal_level": "normal",
+    "stale": true,
+    "signal_level": "unknown",
     "window_start": "2026-12-21T03:28:11Z",
     "window_end": "2026-12-28T03:28:11Z",
     "searches": {
@@ -16,9 +14,9 @@
         "incomplete_results": false,
         "window_start": "2026-12-21T03:28:11Z",
         "window_end": "2026-12-28T03:28:11Z",
-        "status": "ok",
-        "stale": false,
-        "source_error": null,
+        "status": "unavailable",
+        "stale": true,
+        "source_error": "ValueError: {'copilot_pr': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'devin_pr': '停止同源查询 · URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'claude_commits': '停止同源查询 · URLError: <urlop",
         "source_url": "https://api.github.com/search/issues?q=is%3Apr+is%3Apublic+author%3Aapp%2Fcopilot-swe-agent+created%3A2026-12-21T03%3A28%3A11Z..2026-12-28T03%3A28%3A10Z&per_page=1",
         "fetched_at": "2026-12-28T03:28:11Z"
       },
@@ -27,9 +25,9 @@
         "incomplete_results": false,
         "window_start": "2026-12-21T03:28:11Z",
         "window_end": "2026-12-28T03:28:11Z",
-        "status": "ok",
-        "stale": false,
-        "source_error": null,
+        "status": "unavailable",
+        "stale": true,
+        "source_error": "ValueError: {'copilot_pr': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'devin_pr': '停止同源查询 · URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'claude_commits': '停止同源查询 · URLError: <urlop",
         "source_url": "https://api.github.com/search/issues?q=is%3Apr+is%3Apublic+author%3Aapp%2Fdevin-ai-integration+created%3A2026-12-21T03%3A28%3A11Z..2026-12-28T03%3A28%3A10Z&per_page=1",
         "fetched_at": "2026-12-28T03:28:11Z"
       },
@@ -37,7 +35,7 @@
         "source_url": "https://api.github.com/search/commits?q=%22Co-Authored-By%3A+Claude%22+is%3Apublic+committer-date%3A2026-12-18T02%3A24%3A59Z..2026-12-25T02%3A24%3A58Z&per_page=1",
         "status": "unavailable",
         "stale": false,
-        "source_error": "ValueError: GitHub 检索结果不完整"
+        "source_error": "ValueError: {'copilot_pr': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'devin_pr': '停止同源查询 · URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'claude_commits': '停止同源查询 · URLError: <urlop"
       }
     },
     "total_pr": 12435,
@@ -45,5 +43,5 @@
     "value": "12,435 PR",
     "summary_note": "近 7 天 · Copilot + Devin"
   },
-  "updated_at": "2026-12-28T03:28:11Z"
+  "updated_at": "2026-12-29T01:44:59Z"
 }

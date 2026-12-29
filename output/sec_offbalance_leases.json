@@ -3,7 +3,7 @@
     "status": "ok",
     "source_error": null,
     "source_url": "https://data.sec.gov/submissions/",
-    "fetched_at": "2026-12-28T03:50:50Z",
+    "fetched_at": "2026-12-29T01:00:16Z",
     "stale": false,
     "signal_level": "normal",
     "vendors": {
@@ -24,7 +24,7 @@
         "status": "ok",
         "stale": false,
         "source_error": null,
-        "fetched_at": "2026-12-28T03:50:50Z"
+        "fetched_at": "2026-12-29T01:00:16Z"
       },
       "GOOGL": {
         "cik": "0001652044",
@@ -43,7 +43,7 @@
         "status": "ok",
         "stale": false,
         "source_error": null,
-        "fetched_at": "2026-12-28T03:50:50Z"
+        "fetched_at": "2026-12-29T01:00:16Z"
       },
       "META": {
         "cik": "0001326801",
@@ -62,7 +62,7 @@
         "status": "ok",
         "stale": false,
         "source_error": null,
-        "fetched_at": "2026-12-28T03:50:50Z"
+        "fetched_at": "2026-12-29T01:00:16Z"
       },
       "AMZN": {
         "cik": "0001018724",
@@ -81,11 +81,11 @@
         "status": "ok",
         "stale": false,
         "source_error": null,
-        "fetched_at": "2026-12-28T03:50:50Z"
+        "fetched_at": "2026-12-29T01:00:16Z"
       }
     },
     "value": "4/4 家",
     "summary_note": "未起租租赁承诺 · 亿美元 · 按各公司披露范围"
   },
-  "updated_at": "2026-12-28T03:50:50Z"
+  "updated_at": "2026-12-29T01:00:16Z"
 }

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T01:49:26Z",
+  "updated_at": "2026-12-29T01:45:48Z",
   "sdk_downloads": {
-    "error": null,
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
     "source": "npm",
     "start_date": "2026-11-01",
     "end_date": "2026-12-26",
@@ -91,10 +91,10 @@
     ],
     "signal_level": "elevated",
     "fetched_at": "2026-12-28T01:17:34Z",
-    "stale": false
+    "stale": true
   },
   "ai_cves": {
-    "error": "NVD · The read operation timed out",
+    "error": "NVD · <urlopen error [Errno 8] nodename nor servname provided, or not known>",
     "start_date": "2026-11-25",
     "end_date": "2026-12-24",
     "week_ends": [
@@ -145,7 +145,7 @@
     "stale": true
   },
   "app_store": {
-    "error": null,
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
     "source": "Apple iTunes RSS",
     "source_url": "https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/json",
     "feed_updated_at": "2026-12-27T17:16:19-07:00",
@@ -198,10 +198,10 @@
     "best_rank": 1,
     "signal_level": "normal",
     "fetched_at": "2026-12-28T01:17:09Z",
-    "stale": false
+    "stale": true
   },
   "vscode": {
-    "error": null,
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
     "source": "VS Code Marketplace",
     "source_url": "https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery",
     "plugins": {
@@ -235,6 +235,6 @@
     "total_installs": 92289104,
     "signal_level": "normal",
     "fetched_at": "2026-12-28T01:17:10Z",
-    "stale": false
+    "stale": true
   }
 }

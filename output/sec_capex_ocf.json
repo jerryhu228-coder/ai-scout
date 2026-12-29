@@ -1,15 +1,15 @@
 {
   "sec_capex_ocf": {
-    "status": "ok",
-    "source_error": null,
+    "status": "unavailable",
+    "source_error": "ValueError: {'MSFT': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'GOOGL': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'META': 'URLError: <urlopen error [Errno 8] nodename nor servn",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/",
     "fetched_at": "2026-12-28T02:06:17Z",
-    "stale": false,
-    "signal_level": "normal",
+    "stale": true,
+    "signal_level": "unknown",
     "vendors": {
       "MSFT": {
-        "status": "ok",
-        "source_error": null,
+        "status": "unavailable",
+        "source_error": "ValueError: {'MSFT': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'GOOGL': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'META': 'URLError: <urlopen error [Errno 8] nodename nor servn",
         "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
         "cik": "0000789019",
         "name": "MICROSOFT CORP",
@@ -113,12 +113,12 @@
         "ttm_ocf_usd": 195878000000,
         "capex_ocf_pct": 69.39,
         "ttm_fcf_usd": 59957000000,
-        "stale": false,
+        "stale": true,
         "fetched_at": "2026-12-28T02:06:18Z"
       },
       "GOOGL": {
-        "status": "ok",
-        "source_error": null,
+        "status": "unavailable",
+        "source_error": "ValueError: {'MSFT': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'GOOGL': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'META': 'URLError: <urlopen error [Errno 8] nodename nor servn",
         "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
         "cik": "0001652044",
         "name": "Alphabet Inc.",
@@ -226,12 +226,12 @@
         "ttm_ocf_usd": 179551000000,
         "capex_ocf_pct": 89.0,
         "ttm_fcf_usd": 19747000000,
-        "stale": false,
+        "stale": true,
         "fetched_at": "2026-12-28T02:06:20Z"
       },
       "META": {
-        "status": "ok",
-        "source_error": null,
+        "status": "unavailable",
+        "source_error": "ValueError: {'MSFT': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'GOOGL': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'META': 'URLError: <urlopen error [Errno 8] nodename nor servn",
         "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
         "cik": "0001326801",
         "name": "Meta Platforms, Inc.",
@@ -339,12 +339,12 @@
         "ttm_ocf_usd": 133087000000,
         "capex_ocf_pct": 78.47,
         "ttm_fcf_usd": 28649000000,
-        "stale": false,
+        "stale": true,
         "fetched_at": "2026-12-28T02:06:23Z"
       },
       "AMZN": {
-        "status": "ok",
-        "source_error": null,
+        "status": "unavailable",
+        "source_error": "ValueError: {'MSFT': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'GOOGL': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'META': 'URLError: <urlopen error [Errno 8] nodename nor servn",
         "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
         "cik": "0001018724",
         "name": "AMAZON.COM, INC.",
@@ -448,12 +448,12 @@
         "ttm_ocf_usd": 168300000000,
         "capex_ocf_pct": 127.86,
         "ttm_fcf_usd": -46892000000,
-        "stale": false,
+        "stale": true,
         "fetched_at": "2026-12-28T02:06:25Z"
       }
     },
     "value": "4/4 家",
     "summary_note": "TTM 资本开支与经营现金流 · 美元"
   },
-  "updated_at": "2026-12-28T02:06:17Z"
+  "updated_at": "2026-12-29T01:44:56Z"
 }

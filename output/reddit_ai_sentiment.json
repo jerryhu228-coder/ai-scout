@@ -3,8 +3,8 @@
     "source_url": "https://www.reddit.com/r/",
     "status": "unavailable",
     "stale": false,
-    "source_error": "ValueError: {'ClaudeAI': 'JSON: HTTPError: HTTP Error 403: Blocked / HTTPError: HTTP Error 404: Not Found', 'OpenAI': 'JSON: HTTPError: HTTP Error 403: Blocked / HTTPError: HTTP Error 429: Too Many Requests'}",
+    "source_error": "ValueError: {'ClaudeAI': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>'}",
     "signal_level": "unknown"
   },
-  "updated_at": "2026-12-28T03:27:34Z"
+  "updated_at": "2026-12-29T01:28:57Z"
 }

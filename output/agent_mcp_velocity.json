@@ -1,15 +1,10 @@
 {
   "agent_mcp_velocity": {
-    "status": "partial",
-    "source_error": {
-      "mcp": "HTTPError: HTTP Error 429: Too Many Requests",
-      "langgraph": "ValueError: PyPI Stats 已限流，本轮停止请求",
-      "crewai": "ValueError: PyPI Stats 已限流，本轮停止请求",
-      "openai-agents": "ValueError: PyPI Stats 已限流，本轮停止请求"
-    },
+    "status": "unavailable",
+    "source_error": "ValueError: {'@modelcontextprotocol/sdk': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'mcp': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'langgraph': 'URLError: <urlopen error [Err",
     "source_url": "https://api.npmjs.org/downloads/range/last-month/@modelcontextprotocol/sdk",
     "fetched_at": "2026-12-28T01:06:01Z",
-    "stale": false,
+    "stale": true,
     "signal_level": "unknown",
     "packages": {
       "@modelcontextprotocol/sdk": {
@@ -19,11 +14,11 @@
         "month_end": "2026-12-26",
         "downloads_30d": 420814226,
         "wow_pct": -1.86,
-        "status": "ok",
-        "stale": false,
+        "status": "unavailable",
+        "stale": true,
         "fetched_at": "2026-12-28T01:06:01Z",
         "source_url": "https://api.npmjs.org/downloads/range/last-month/@modelcontextprotocol/sdk",
-        "source_error": null
+        "source_error": "ValueError: {'@modelcontextprotocol/sdk': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'mcp': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'langgraph': 'URLError: <urlopen error [Err"
       },
       "mcp": {
         "window_end": "2026-12-23",
@@ -39,7 +34,7 @@
         "stale": true,
         "fetched_at": "2026-12-25T03:06:45Z",
         "source_url": "https://pypistats.org/api/packages/mcp/recent",
-        "source_error": "HTTPError: HTTP Error 429: Too Many Requests"
+        "source_error": "ValueError: {'@modelcontextprotocol/sdk': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'mcp': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'langgraph': 'URLError: <urlopen error [Err"
       },
       "langgraph": {
         "window_end": "2026-12-23",
@@ -55,7 +50,7 @@
         "stale": true,
         "fetched_at": "2026-12-25T03:06:45Z",
         "source_url": "https://pypistats.org/api/packages/langgraph/recent",
-        "source_error": "ValueError: PyPI Stats 已限流，本轮停止请求"
+        "source_error": "ValueError: {'@modelcontextprotocol/sdk': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'mcp': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'langgraph': 'URLError: <urlopen error [Err"
       },
       "crewai": {
         "window_end": "2026-12-23",
@@ -71,7 +66,7 @@
         "stale": true,
         "fetched_at": "2026-12-25T03:06:45Z",
         "source_url": "https://pypistats.org/api/packages/crewai/recent",
-        "source_error": "ValueError: PyPI Stats 已限流，本轮停止请求"
+        "source_error": "ValueError: {'@modelcontextprotocol/sdk': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'mcp': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'langgraph': 'URLError: <urlopen error [Err"
       },
       "openai-agents": {
         "window_end": "2026-12-23",
@@ -87,7 +82,7 @@
         "stale": true,
         "fetched_at": "2026-12-25T03:06:45Z",
         "source_url": "https://pypistats.org/api/packages/openai-agents/recent",
-        "source_error": "ValueError: PyPI Stats 已限流，本轮停止请求"
+        "source_error": "ValueError: {'@modelcontextprotocol/sdk': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'mcp': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'langgraph': 'URLError: <urlopen error [Err"
       }
     },
     "window_end": "2026-12-26",
@@ -98,5 +93,5 @@
     "value": "99,900,057 次",
     "summary_note": "周下载 · 1/5 包"
   },
-  "updated_at": "2026-12-28T01:06:01Z"
+  "updated_at": "2026-12-29T01:28:58Z"
 }

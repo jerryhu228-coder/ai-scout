@@ -7,7 +7,7 @@
       "399358": "未匹配网络"
     },
     "source_url": "https://www.peeringdb.com/api/net",
-    "fetched_at": "2026-12-28T03:27:00Z",
+    "fetched_at": "2026-12-29T01:28:41Z",
     "stale": false,
     "signal_level": "normal",
     "networks": [
@@ -56,5 +56,5 @@
     "value": "4.4 Tbps",
     "summary_note": "32 条在用互联 · 覆盖 2/5 个 ASN"
   },
-  "updated_at": "2026-12-28T03:27:00Z"
+  "updated_at": "2026-12-29T01:28:41Z"
 }

@@ -19,8 +19,8 @@
       "oldest_fetched_at": "2026-09-29T17:49:05.078000+00:00",
       "history_added_30d": 2,
       "coverage_warning": null,
-      "error": null,
-      "stale": false
+      "error": "OpenAI summary: <urlopen error [Errno 8] nodename nor servname provided, or not known> | incidents: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "stale": true
     },
     {
       "vendor": "Anthropic",
@@ -40,8 +40,8 @@
       "oldest_fetched_at": "2026-09-03T12:37:31.766000+00:00",
       "history_added_30d": 0,
       "coverage_warning": null,
-      "error": null,
-      "stale": false
+      "error": "OpenAI summary: <urlopen error [Errno 8] nodename nor servname provided, or not known> | incidents: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "stale": true
     }
   ],
   "placeholders": [],
@@ -74,8 +74,9 @@
       "https://openrouter.ai/rankings?view=week",
       "https://openrouter.ai/api/v1/classifications/task"
     ],
-    "error": "Programming 份额不可用（HTTP 401）",
-    "updated_at": "2026-12-28T01:17:23Z"
+    "error": "模型价格不可用（<urlopen error [Errno 8] nodename nor servname provided, or not known>） / 模型周榜不可用（<urlopen error [Errno 8] nodename nor servname provided, or not known>） / Programming 份额不可用（<urlopen error [Errno 8] nodename nor servname provided, or not known>）",
+    "updated_at": "2026-12-28T01:17:23Z",
+    "stale": true
   },
   "vast_ai": {
     "gpus": {
@@ -122,9 +123,10 @@
     "available_count": 108,
     "idle_rate_pct": null,
     "summary_note": "H100 紧缺坚挺。按需挂牌价按 GPU ID 去重，每张卡采用最低折算时价。",
-    "error": "H100 在架总数及租用率不可用（未返回可核验的 H100 已租样本）",
-    "source_error": "H100 在架总数及租用率不可用（未返回可核验的 H100 已租样本）",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "source_error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
     "source": "https://console.vast.ai/api/v0/bundles/",
-    "updated_at": "2026-12-28T03:29:14Z"
+    "updated_at": "2026-12-28T03:29:14Z",
+    "stale": true
   }
 }
