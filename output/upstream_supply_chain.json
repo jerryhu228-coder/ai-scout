@@ -64,9 +64,9 @@
         "signal_level": "normal",
         "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
         "history_url": "https://api.finmindtrade.com/api/v4/data?dataset=TaiwanStockMonthRevenue&data_id=3017&start_date=2024-11-01",
-        "fetched_at": "2026-12-28T01:17:10Z",
-        "stale": true,
-        "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known> / FinMind <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+        "fetched_at": "2026-12-30T01:38:05Z",
+        "stale": false,
+        "error": null
       },
       "3324": {
         "name": "双鸿",
@@ -131,12 +131,12 @@
         "signal_level": "normal",
         "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
         "history_url": "https://api.finmindtrade.com/api/v4/data?dataset=TaiwanStockMonthRevenue&data_id=3324&start_date=2024-11-01",
-        "fetched_at": "2026-12-28T01:17:10Z",
-        "stale": true,
-        "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known> / FinMind <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+        "fetched_at": "2026-12-30T01:38:05Z",
+        "stale": false,
+        "error": null
       }
     },
-    "error": "3017 <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known> / FinMind <urlopen error [Errno 8] nodename nor servname provided, or not known> / 3324 <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known> / FinMind <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "error": null
   },
   "interconnect": {
     "companies": {
@@ -203,12 +203,12 @@
         "signal_level": "normal",
         "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
         "history_url": "https://api.finmindtrade.com/api/v4/data?dataset=TaiwanStockMonthRevenue&data_id=2383&start_date=2024-11-01",
-        "fetched_at": "2026-12-28T01:17:10Z",
-        "stale": true,
-        "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known> / FinMind <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+        "fetched_at": "2026-12-30T01:38:05Z",
+        "stale": false,
+        "error": null
       }
     },
-    "error": "2383 <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known> / FinMind <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "error": null
   },
-  "updated_at": "2026-12-29T01:45:47Z"
+  "updated_at": "2026-12-30T01:38:05Z"
 }

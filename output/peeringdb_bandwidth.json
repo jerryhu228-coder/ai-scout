@@ -1,15 +1,11 @@
 {
   "peeringdb_bandwidth": {
-    "status": "partial",
-    "source_error": {
-      "232": "无已披露速率的在用 IX 接入记录",
-      "401518": "无已披露速率的在用 IX 接入记录",
-      "399358": "未匹配网络"
-    },
+    "status": "unavailable",
+    "source_error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
     "source_url": "https://www.peeringdb.com/api/net",
     "fetched_at": "2026-12-29T01:28:41Z",
-    "stale": false,
-    "signal_level": "normal",
+    "stale": true,
+    "signal_level": "unknown",
     "networks": [
       {
         "vendor": "OpenAI",
@@ -56,5 +52,5 @@
     "value": "4.4 Tbps",
     "summary_note": "32 条在用互联 · 覆盖 2/5 个 ASN"
   },
-  "updated_at": "2026-12-29T01:28:41Z"
+  "updated_at": "2026-12-30T01:34:03Z"
 }

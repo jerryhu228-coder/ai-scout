@@ -1,11 +1,11 @@
 {
   "cisa_kev": {
-    "status": "unavailable",
-    "source_error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "status": "ok",
+    "source_error": null,
     "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-    "fetched_at": "2026-12-28T01:07:32Z",
-    "stale": true,
-    "signal_level": "unknown",
+    "fetched_at": "2026-12-30T01:37:21Z",
+    "stale": false,
+    "signal_level": "normal",
     "ym": "2026-12",
     "months": [
       "2026-01",
@@ -33,15 +33,78 @@
       43,
       36,
       44,
-      57
+      64
     ],
-    "catalog_version": "2026.12.23",
-    "date_released": "2026-12-23T17:48:01.4745Z",
-    "catalog_count": 1867,
-    "window_start": "2026-11-29",
-    "window_end": "2026-12-28",
-    "last_30d_count": 59,
+    "catalog_version": "2026.12.29",
+    "date_released": "2026-12-29T17:48:43.0698Z",
+    "catalog_count": 1874,
+    "window_start": "2026-12-01",
+    "window_end": "2026-12-30",
+    "last_30d_count": 64,
     "latest": [
+      {
+        "cveID": "CVE-2026-52728",
+        "dateAdded": "2026-12-29",
+        "vendorProject": "pluginsGLPI",
+        "product": "GenericObject",
+        "vulnerabilityName": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-161211",
+        "dateAdded": "2026-12-29",
+        "vendorProject": "Validator",
+        "product": "Nu.Validator",
+        "vulnerabilityName": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-149358",
+        "dateAdded": "2026-12-29",
+        "vendorProject": "CAREL",
+        "product": "boss Supervisors",
+        "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2020-15175",
+        "dateAdded": "2026-12-29",
+        "vendorProject": "GLPI Project / Teclib",
+        "product": "GLPI",
+        "vulnerabilityName": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-155261",
+        "dateAdded": "2026-12-28",
+        "vendorProject": "Rocket Software",
+        "product": "Rocket Terminal Emulator",
+        "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+        "dueDate": "2026-12-31",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-152654",
+        "dateAdded": "2026-12-28",
+        "vendorProject": "SonicWall",
+        "product": "SMA1000 Appliances",
+        "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "dueDate": "2026-12-31",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-139968",
+        "dateAdded": "2026-12-28",
+        "vendorProject": "Six Apart",
+        "product": "Movable Type",
+        "vulnerabilityName": "Six Apart Movable Type Code Injection Vulnerability",
+        "dueDate": "2026-12-31",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
       {
         "cveID": "CVE-2026-156442",
         "dateAdded": "2026-12-23",
@@ -68,73 +131,10 @@
         "vulnerabilityName": "Six Apart Movable Type Observable Discrepancy Vulnerability",
         "dueDate": "2026-12-26",
         "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-125615",
-        "dateAdded": "2026-12-23",
-        "vendorProject": "Six Apart",
-        "product": "Movable Type",
-        "vulnerabilityName": "Six Apart Movable Type OS Command Injection Vulnerability",
-        "dueDate": "2026-12-26",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-145459",
-        "dateAdded": "2026-12-22",
-        "vendorProject": "Apple",
-        "product": "iOS and iPadOS",
-        "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
-        "dueDate": "2026-12-25",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-138442",
-        "dateAdded": "2026-12-22",
-        "vendorProject": "ServiceNow",
-        "product": "ServiceNow AI Platform",
-        "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-        "dueDate": "2026-12-25",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-155117",
-        "dateAdded": "2026-12-18",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab Untrusted Search Path Vulnerability",
-        "dueDate": "2026-12-21",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-155112",
-        "dateAdded": "2026-12-18",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-        "dueDate": "2026-12-21",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-155111",
-        "dateAdded": "2026-12-18",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-        "dueDate": "2026-12-21",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-152079",
-        "dateAdded": "2026-12-18",
-        "vendorProject": "Acronis",
-        "product": "Acronis Backup",
-        "vulnerabilityName": "Acronis Backup OS Command Injection Vulnerability",
-        "dueDate": "2027-01-01",
-        "knownRansomwareCampaignUse": "Unknown"
       }
     ],
-    "value": "59 条",
+    "value": "64 条",
     "summary_note": "近 30 天新增 · 本月尚未结束"
   },
-  "updated_at": "2026-12-29T01:44:59Z"
+  "updated_at": "2026-12-30T01:37:21Z"
 }

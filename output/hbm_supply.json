@@ -1,16 +1,18 @@
 {
   "hbm_supply": {
-    "status": "unavailable",
-    "source_error": "ValueError: {'2408': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '6239': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or",
+    "status": "partial",
+    "source_error": {
+      "exports": "ValueError: 12 个月 HTTP 400，3 个月 HTTPError: HTTP Error 429: Too Many Requests"
+    },
     "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-    "fetched_at": "2026-12-28T01:07:19Z",
-    "stale": true,
-    "signal_level": "unknown",
+    "fetched_at": "2026-12-30T01:35:32Z",
+    "stale": false,
+    "signal_level": "normal",
     "exports": {
       "source_url": "https://comtradeapi.un.org/public/v1/preview/C/M/HS?period=202512%2C202601%2C202602%2C202603%2C202604%2C202605%2C202606%2C202607%2C202608%2C202609%2C202610%2C202611&reporterCode=410&partnerCode=490&cmdCode=8542&flowCode=X&partner2Code=0&customsCode=C00&motCode=0",
       "status": "unavailable",
       "stale": false,
-      "source_error": "ValueError: {'2408': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '6239': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or"
+      "source_error": "ValueError: 12 个月 HTTP 400，3 个月 HTTPError: HTTP Error 429: Too Many Requests"
     },
     "companies": {
       "2408": {
@@ -32,11 +34,11 @@
           464.76051,
           473.28491
         ],
-        "fetched_at": "2026-12-28T01:07:19Z",
+        "fetched_at": "2026-12-30T01:35:32Z",
         "signal_level": "normal",
-        "stale": true,
+        "stale": false,
         "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-        "error": "ValueError: {'2408': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '6239': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or"
+        "error": null
       },
       "6239": {
         "name": "力成",
@@ -57,15 +59,15 @@
           87.26838,
           91.97987
         ],
-        "fetched_at": "2026-12-28T01:07:19Z",
+        "fetched_at": "2026-12-30T01:35:32Z",
         "signal_level": "normal",
-        "stale": true,
+        "stale": false,
         "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-        "error": "ValueError: {'2408': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '6239': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or"
+        "error": null
       }
     },
     "value": "+365.43% / +28.82%",
     "summary_note": "南亚科 / 力成 营收同比"
   },
-  "updated_at": "2026-12-29T01:44:58Z"
+  "updated_at": "2026-12-30T01:35:32Z"
 }

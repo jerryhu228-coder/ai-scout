@@ -2,8 +2,8 @@
   "grid_queue": {
     "grids": {
       "ERCOT": {
-        "status": "unavailable",
-        "source_error": "ValueError: https://www.ercot.com/news/releases URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known> | https://www.ercot.com/news/release/12102026-ercot-publishes-data URLError: <urlopen error [Errno 8] nodename nor servname provide",
+        "status": "ok",
+        "source_error": "未核实同批次获批送电、实际通电容量",
         "source_url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
         "report_date": "2026-12-10",
         "metric": "batch_zero_eligible_gw",
@@ -18,32 +18,30 @@
         "energization_rate_pct": null,
         "eligibility_rate_pct": 93.26,
         "summary_note": "Batch Zero 申请 166.798 GW，资格通过 155.555 GW，实际通电转化率待披露",
-        "stale": true,
-        "fetched_at": "2026-12-28T01:17:08Z"
+        "stale": false,
+        "fetched_at": "2026-12-30T01:38:02Z"
       },
       "PJM": {
-        "status": "unavailable",
-        "source_error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+        "status": "ok",
+        "source_error": null,
         "source_url": "https://insidelines.pjm.com/pjm-kicks-off-annual-process-of-vetting-large-load-requests/",
         "report_date": "2026-09-29",
         "metric": "forecast_submitting_utilities",
         "utilities": 12,
         "forecast_year": 2027,
         "scope": "无独立负荷并网队列，仅列年度预测调整申报单位，不能换算为项目数或容量",
-        "stale": true,
-        "fetched_at": "2026-12-28T01:17:09Z"
+        "stale": false,
+        "fetched_at": "2026-12-30T01:38:04Z"
       }
     },
-    "fetched_at": "2026-12-28T01:17:09Z",
-    "stale": true,
+    "fetched_at": "2026-12-30T01:38:04Z",
+    "stale": false,
     "source_error": {
-      "ERCOT": "ValueError: https://www.ercot.com/news/releases URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known> | https://www.ercot.com/news/release/12102026-ercot-publishes-data URLError: <urlopen error [Errno 8] nodename nor servname provide",
-      "PJM": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "ERCOT": "未核实同批次获批送电、实际通电容量"
     },
     "summary_note": "Batch Zero 申请 166.798 GW，资格通过 155.555 GW，实际通电转化率待披露",
-    "status": "unavailable",
-    "signal_level": "normal",
-    "source_url": null
+    "status": "partial",
+    "signal_level": "normal"
   },
-  "updated_at": "2026-12-29T01:45:47Z"
+  "updated_at": "2026-12-30T01:38:04Z"
 }

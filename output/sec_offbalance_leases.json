@@ -1,11 +1,11 @@
 {
   "sec_offbalance_leases": {
-    "status": "ok",
-    "source_error": null,
+    "status": "unavailable",
+    "source_error": "ValueError: {'MSFT': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'GOOGL': 'ValueError: SEC 限流或连接受限，本轮停止同源请求', 'META': 'ValueError: SEC 限流或连接受限，本轮停止同源请求', 'AMZN': 'ValueError: SEC 限流或连接受限，本轮停止同源请求'}",
     "source_url": "https://data.sec.gov/submissions/",
     "fetched_at": "2026-12-29T01:00:16Z",
-    "stale": false,
-    "signal_level": "normal",
+    "stale": true,
+    "signal_level": "unknown",
     "vendors": {
       "MSFT": {
         "cik": "0000789019",
@@ -21,9 +21,9 @@
         "method": "lease_note",
         "scope": "以数据中心为主，未单列数据中心金额",
         "excerpt_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm#F_00fb2134-bdbe-4376-93cd-1969e7419f79",
-        "status": "ok",
-        "stale": false,
-        "source_error": null,
+        "status": "unavailable",
+        "stale": true,
+        "source_error": "ValueError: {'MSFT': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'GOOGL': 'ValueError: SEC 限流或连接受限，本轮停止同源请求', 'META': 'ValueError: SEC 限流或连接受限，本轮停止同源请求', 'AMZN': 'ValueError: SEC 限流或连接受限，本轮停止同源请求'}",
         "fetched_at": "2026-12-29T01:00:16Z"
       },
       "GOOGL": {
@@ -40,9 +40,9 @@
         "method": "lease_note",
         "scope": "含数据中心及其他基础设施，未单列数据中心金额",
         "excerpt_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm#f-1222",
-        "status": "ok",
-        "stale": false,
-        "source_error": null,
+        "status": "unavailable",
+        "stale": true,
+        "source_error": "ValueError: {'MSFT': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'GOOGL': 'ValueError: SEC 限流或连接受限，本轮停止同源请求', 'META': 'ValueError: SEC 限流或连接受限，本轮停止同源请求', 'AMZN': 'ValueError: SEC 限流或连接受限，本轮停止同源请求'}",
         "fetched_at": "2026-12-29T01:00:16Z"
       },
       "META": {
@@ -59,9 +59,9 @@
         "method": "lease_note",
         "scope": "含数据中心及其他基础设施，未单列数据中心金额",
         "excerpt_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm#f-807",
-        "status": "ok",
-        "stale": false,
-        "source_error": null,
+        "status": "unavailable",
+        "stale": true,
+        "source_error": "ValueError: {'MSFT': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'GOOGL': 'ValueError: SEC 限流或连接受限，本轮停止同源请求', 'META': 'ValueError: SEC 限流或连接受限，本轮停止同源请求', 'AMZN': 'ValueError: SEC 限流或连接受限，本轮停止同源请求'}",
         "fetched_at": "2026-12-29T01:00:16Z"
       },
       "AMZN": {
@@ -78,14 +78,14 @@
         "method": "table_total",
         "scope": "未起租租赁总额，未单列数据中心金额",
         "excerpt_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm#f-832",
-        "status": "ok",
-        "stale": false,
-        "source_error": null,
+        "status": "unavailable",
+        "stale": true,
+        "source_error": "ValueError: {'MSFT': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'GOOGL': 'ValueError: SEC 限流或连接受限，本轮停止同源请求', 'META': 'ValueError: SEC 限流或连接受限，本轮停止同源请求', 'AMZN': 'ValueError: SEC 限流或连接受限，本轮停止同源请求'}",
         "fetched_at": "2026-12-29T01:00:16Z"
       }
     },
     "value": "4/4 家",
     "summary_note": "未起租租赁承诺 · 亿美元 · 按各公司披露范围"
   },
-  "updated_at": "2026-12-29T01:00:16Z"
+  "updated_at": "2026-12-30T01:27:10Z"
 }

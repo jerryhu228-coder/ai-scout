@@ -1,22 +1,21 @@
 {
   "sec_ai_8k": {
     "status": "partial",
-    "source_error": "EFTS 返回 100/1821 份命中文档，未确认全量",
-    "source_url": "https://efts.sec.gov/LATEST/search-index?q=%22AI+agent%22+OR+%22artificial+intelligence%22&forms=8-K&dateRange=custom&startdt=2026-09-30&enddt=2026-12-28&size=10000",
-    "fetched_at": "2026-12-29T01:00:05Z",
+    "source_error": "EFTS 返回 100/1806 份命中文档，未确认全量",
+    "source_url": "https://efts.sec.gov/LATEST/search-index?q=%22AI+agent%22+OR+%22artificial+intelligence%22&forms=8-K&dateRange=custom&startdt=2026-10-01&enddt=2026-12-29&size=10000",
+    "fetched_at": "2026-12-30T01:07:58Z",
     "stale": false,
     "signal_level": "normal",
     "query": "\"AI agent\" OR \"artificial intelligence\"",
-    "window_start": "2026-09-30",
-    "window_end": "2026-12-28",
-    "document_hits": 1821,
+    "window_start": "2026-10-01",
+    "window_end": "2026-12-29",
+    "document_hits": 1806,
     "documents_read": 100,
     "unique_filings_read": 76,
-    "count_30d": 20,
+    "count_30d": 21,
     "count_90d": 76,
     "lower_bound": true,
     "daily_counts": {
-      "2026-09-30": 3,
       "2026-10-05": 2,
       "2026-10-06": 2,
       "2026-10-07": 1,
@@ -37,13 +36,14 @@
       "2026-11-06": 2,
       "2026-11-09": 2,
       "2026-11-10": 1,
-      "2026-11-12": 4,
+      "2026-11-12": 5,
       "2026-11-13": 3,
       "2026-11-16": 2,
       "2026-11-18": 1,
       "2026-11-19": 2,
       "2026-11-23": 1,
       "2026-11-24": 2,
+      "2026-11-27": 1,
       "2026-11-30": 1,
       "2026-12-01": 2,
       "2026-12-02": 2,
@@ -51,6 +51,7 @@
       "2026-12-07": 1,
       "2026-12-08": 4,
       "2026-12-11": 1,
+      "2026-12-15": 1,
       "2026-12-16": 1,
       "2026-12-17": 2,
       "2026-12-21": 3,
@@ -106,20 +107,20 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/0001683168-26-009584-index.html"
       },
       {
+        "company": "BullFrog AI Holdings, Inc.  (BFRG, BFRGW)  (CIK 0001829247)",
+        "date": "2026-12-15",
+        "accession": "0001628280-26-079325",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026079325/0001628280-26-079325-index.html"
+      },
+      {
         "company": "Artificial Intelligence Technology Solutions Inc.  (AITX)  (CIK 0001498148)",
         "date": "2026-12-11",
         "accession": "0001493152-26-056278",
         "url": "https://www.sec.gov/Archives/edgar/data/1498148/000149315226056278/0001493152-26-056278-index.html"
-      },
-      {
-        "company": "Eightco Holdings Inc.  (ORBS)  (CIK 0001892492)",
-        "date": "2026-12-08",
-        "accession": "0001493152-26-055777",
-        "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226055777/0001493152-26-055777-index.html"
       }
     ],
-    "value": "≥20 份",
+    "value": "≥21 份",
     "summary_note": "近 30 天 · 近 90 天 ≥76 份"
   },
-  "updated_at": "2026-12-29T01:00:05Z"
+  "updated_at": "2026-12-30T01:07:58Z"
 }

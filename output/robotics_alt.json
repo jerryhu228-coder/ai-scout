@@ -1,25 +1,25 @@
 {
   "robotics_alt": {
-    "status": "unavailable",
-    "source_error": "ValueError: {'2049': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '1597': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or",
+    "status": "ok",
+    "source_error": null,
     "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-    "fetched_at": "2026-12-28T01:07:17Z",
-    "stale": true,
-    "signal_level": "unknown",
+    "fetched_at": "2026-12-30T01:35:29Z",
+    "stale": false,
+    "signal_level": "normal",
     "lerobot": {
-      "status": "unavailable",
-      "source_error": "ValueError: {'2049': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '1597': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or",
+      "status": "ok",
+      "source_error": null,
       "source_url": "https://huggingface.co/api/models?search=lerobot&sort=lastModified&direction=-1&limit=1000&full=true",
-      "active_models_30d": 96,
+      "active_models_30d": 100,
       "sample_size": 1000,
       "public_models": 994,
       "lower_bound": false,
-      "window_start": "2026-11-28T01:07:17+00:00",
-      "window_end": "2026-12-28T01:07:17Z",
-      "value": "96 个",
-      "summary_note": "LeRobot 30 天内更新 96 个",
-      "stale": true,
-      "fetched_at": "2026-12-28T01:07:19Z"
+      "window_start": "2026-11-30T01:35:29+00:00",
+      "window_end": "2026-12-30T01:35:29Z",
+      "value": "100 个",
+      "summary_note": "LeRobot 30 天内更新 100 个",
+      "stale": false,
+      "fetched_at": "2026-12-30T01:35:32Z"
     },
     "companies": {
       "2049": {
@@ -41,11 +41,11 @@
           28.50292,
           29.02272
         ],
-        "fetched_at": "2026-12-28T01:07:17Z",
+        "fetched_at": "2026-12-30T01:35:29Z",
         "signal_level": "normal",
-        "stale": true,
+        "stale": false,
         "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-        "error": "ValueError: {'2049': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '1597': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or"
+        "error": null
       },
       "1597": {
         "name": "直得",
@@ -66,15 +66,15 @@
           1.48433,
           1.53131
         ],
-        "fetched_at": "2026-12-28T01:07:17Z",
+        "fetched_at": "2026-12-30T01:35:29Z",
         "signal_level": "normal",
-        "stale": true,
+        "stale": false,
         "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-        "error": "ValueError: {'2049': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '1597': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or"
+        "error": null
       }
     },
     "value": "+33.00% / +39.76%",
-    "summary_note": "上银 / 直得 营收同比 · LeRobot 30 天内更新 96 个"
+    "summary_note": "上银 / 直得 营收同比 · LeRobot 30 天内更新 100 个"
   },
-  "updated_at": "2026-12-29T01:44:58Z"
+  "updated_at": "2026-12-30T01:35:29Z"
 }

@@ -1,14 +1,14 @@
 {
   "clinicaltrials_ai": {
-    "status": "unavailable",
-    "source_error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-    "source_url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22artificial+intelligence%22+OR+%22machine+learning%22+OR+%22large+language+model%22&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-01-01%2C+2026-12-28%5D&sort=StudyFirstPostDate%3Adesc&fields=NCTId%2CStudyFirstPostDate&format=json&pageSize=1000&countTotal=true",
-    "fetched_at": "2026-12-28T01:06:59Z",
-    "stale": true,
-    "signal_level": "unknown",
+    "status": "ok",
+    "source_error": null,
+    "source_url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22artificial+intelligence%22+OR+%22machine+learning%22+OR+%22large+language+model%22&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-01-01%2C+2026-12-30%5D&sort=StudyFirstPostDate%3Adesc&fields=NCTId%2CStudyFirstPostDate&format=json&pageSize=1000&countTotal=true",
+    "fetched_at": "2026-12-30T01:35:05Z",
+    "stale": false,
+    "signal_level": "normal",
     "query": "\"artificial intelligence\" OR \"machine learning\" OR \"large language model\"",
     "window_start": "2026-01-01",
-    "window_end": "2026-12-28",
+    "window_end": "2026-12-30",
     "ym": "2026-12",
     "months": [
       "2026-01",
@@ -36,12 +36,12 @@
       159,
       173,
       173,
-      154
+      189
     ],
-    "trials_12m": 1937,
-    "records_read": 1937,
-    "value": "1,937 项",
+    "trials_12m": 1972,
+    "records_read": 1972,
+    "value": "1,972 项",
     "summary_note": "12 个月首次公示 AI 试验 · 含当月"
   },
-  "updated_at": "2026-12-29T01:44:57Z"
+  "updated_at": "2026-12-30T01:35:05Z"
 }

@@ -1,11 +1,11 @@
 {
   "fred_transformer_ppi": {
-    "status": "unavailable",
-    "source_error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "status": "ok",
+    "source_error": null,
     "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCU335311335311",
-    "fetched_at": "2026-12-28T01:07:24Z",
-    "stale": true,
-    "signal_level": "unknown",
+    "fetched_at": "2026-12-30T01:37:14Z",
+    "stale": false,
+    "signal_level": "normal",
     "series_id": "PCU335311335311",
     "ym": "2026-11",
     "months": [
@@ -66,5 +66,5 @@
     "value": "482.724",
     "summary_note": "2026-11 · 同比 +5.91% · 环比 +0.06%"
   },
-  "updated_at": "2026-12-29T01:44:59Z"
+  "updated_at": "2026-12-30T01:37:14Z"
 }

@@ -3,8 +3,8 @@
     "source_url": "https://api.census.gov/data/timeseries/intltrade/imports/hs",
     "status": "unavailable",
     "stale": false,
-    "source_error": "ValueError: Census HTTP 403，请核查配额或 CENSUS_API_KEY / ~/.config/ai_scout/census_api_key",
+    "source_error": "ValueError: Census 请求失败 · TimeoutError",
     "signal_level": "unknown"
   },
-  "updated_at": "2026-12-29T01:00:09Z"
+  "updated_at": "2026-12-30T01:08:04Z"
 }

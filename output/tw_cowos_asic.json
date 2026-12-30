@@ -1,11 +1,11 @@
 {
   "tw_cowos_asic": {
-    "status": "unavailable",
-    "source_error": "ValueError: ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "status": "ok",
+    "source_error": null,
     "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-    "fetched_at": "2026-12-28T01:07:24Z",
-    "stale": true,
-    "signal_level": "unknown",
+    "fetched_at": "2026-12-30T01:37:13Z",
+    "stale": false,
+    "signal_level": "normal",
     "companies": {
       "3131": {
         "name": "弘塑",
@@ -26,11 +26,11 @@
           7.52995,
           8.38583
         ],
-        "fetched_at": "2026-12-28T01:07:24Z",
+        "fetched_at": "2026-12-30T01:37:13Z",
         "signal_level": "normal",
-        "stale": true,
+        "stale": false,
         "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
-        "error": "ValueError: ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+        "error": null
       },
       "3583": {
         "name": "辛耘",
@@ -51,11 +51,11 @@
           11.01175,
           10.83998
         ],
-        "fetched_at": "2026-12-28T01:07:24Z",
+        "fetched_at": "2026-12-30T01:37:13Z",
         "signal_level": "elevated",
-        "stale": true,
+        "stale": false,
         "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-        "error": "ValueError: ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+        "error": null
       },
       "6187": {
         "name": "万润",
@@ -76,11 +76,11 @@
           9.78004,
           10.18674
         ],
-        "fetched_at": "2026-12-28T01:07:24Z",
+        "fetched_at": "2026-12-30T01:37:13Z",
         "signal_level": "normal",
-        "stale": true,
+        "stale": false,
         "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
-        "error": "ValueError: ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+        "error": null
       },
       "3661": {
         "name": "世芯-KY",
@@ -101,15 +101,15 @@
           102.60317,
           105.44618
         ],
-        "fetched_at": "2026-12-28T01:07:24Z",
+        "fetched_at": "2026-12-30T01:37:13Z",
         "signal_level": "normal",
-        "stale": true,
+        "stale": false,
         "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-        "error": "ValueError: ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+        "error": null
       }
     },
     "value": "4/4 家",
     "summary_note": "月营收 · 设备三家与 ASIC 分列"
   },
-  "updated_at": "2026-12-29T01:44:58Z"
+  "updated_at": "2026-12-30T01:37:13Z"
 }

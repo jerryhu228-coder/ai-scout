@@ -1,11 +1,11 @@
 {
   "tw_interconnect_cluster": {
-    "status": "unavailable",
-    "source_error": "ValueError: {'2345': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '2368': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or",
+    "status": "ok",
+    "source_error": null,
     "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-    "fetched_at": "2026-12-28T01:06:34Z",
-    "stale": true,
-    "signal_level": "unknown",
+    "fetched_at": "2026-12-30T01:34:33Z",
+    "stale": false,
+    "signal_level": "normal",
     "companies": {
       "2345": {
         "name": "智邦",
@@ -26,11 +26,11 @@
           446.62669,
           465.98799
         ],
-        "fetched_at": "2026-12-28T01:06:34Z",
+        "fetched_at": "2026-12-30T01:34:33Z",
         "signal_level": "normal",
-        "stale": true,
+        "stale": false,
         "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-        "error": "ValueError: {'2345': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '2368': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or"
+        "error": null
       },
       "2368": {
         "name": "金像电",
@@ -51,11 +51,11 @@
           99.12991,
           93.69261
         ],
-        "fetched_at": "2026-12-28T01:06:34Z",
+        "fetched_at": "2026-12-30T01:34:33Z",
         "signal_level": "elevated",
-        "stale": true,
+        "stale": false,
         "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-        "error": "ValueError: {'2345': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '2368': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or"
+        "error": null
       },
       "3081": {
         "name": "联亚",
@@ -76,11 +76,11 @@
           5.70114,
           6.35968
         ],
-        "fetched_at": "2026-12-28T01:06:34Z",
+        "fetched_at": "2026-12-30T01:34:33Z",
         "signal_level": "normal",
-        "stale": true,
+        "stale": false,
         "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
-        "error": "ValueError: {'2345': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '2368': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or"
+        "error": null
       },
       "3163": {
         "name": "波若威",
@@ -101,15 +101,15 @@
           2.0721,
           3.11235
         ],
-        "fetched_at": "2026-12-28T01:06:34Z",
+        "fetched_at": "2026-12-30T01:34:33Z",
         "signal_level": "normal",
-        "stale": true,
+        "stale": false,
         "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
-        "error": "ValueError: {'2345': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or not known> / <urlopen error [Errno 8] nodename nor servname provided, or not known>', '2368': 'ValueError: <urlopen error [Errno 8] nodename nor servname provided, or"
+        "error": null
       }
     },
     "value": "4/4 家",
     "summary_note": "当次月报营收同比增长"
   },
-  "updated_at": "2026-12-29T01:44:56Z"
+  "updated_at": "2026-12-30T01:34:33Z"
 }
