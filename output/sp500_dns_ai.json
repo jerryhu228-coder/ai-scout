@@ -1,19 +1,39 @@
 {
   "sp500_dns_ai": {
-    "status": "unavailable",
-    "source_error": "ValueError: {'jpmorganchase.com': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'stopped': '本轮停止查询其余域名'}",
+    "status": "partial",
+    "source_error": {
+      "lilly.com": "URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>",
+      "stopped": "本轮停止查询其余域名"
+    },
     "source_url": "https://dns.google/resolve",
-    "fetched_at": "2026-12-29T01:10:44Z",
-    "stale": true,
-    "signal_level": "unknown",
+    "fetched_at": "2027-01-01T01:54:09Z",
+    "stale": false,
+    "signal_level": "normal",
     "sample_size": 50,
     "queried_domains": [
       "jpmorganchase.com",
       "bankofamerica.com",
-      "wellsfargo.com"
+      "wellsfargo.com",
+      "goldmansachs.com",
+      "morganstanley.com",
+      "berkshirehathaway.com",
+      "progressive.com",
+      "chubb.com",
+      "unitedhealthgroup.com",
+      "blackrock.com",
+      "walmart.com",
+      "costco.com",
+      "homedepot.com",
+      "tjx.com",
+      "amazon.com",
+      "pg.com",
+      "coca-cola.com",
+      "pepsico.com",
+      "mcdonalds.com",
+      "disney.com"
     ],
-    "queried_count": 3,
-    "matched_count": 1,
+    "queried_count": 20,
+    "matched_count": 6,
     "matches": [
       {
         "ticker": "WFC",
@@ -22,20 +42,60 @@
         "vendors": [
           "OpenAI"
         ]
+      },
+      {
+        "ticker": "MS",
+        "sector": "银行与金融",
+        "domain": "morganstanley.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "PGR",
+        "sector": "保险与资管",
+        "domain": "progressive.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "BLK",
+        "sector": "保险与资管",
+        "domain": "blackrock.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "WMT",
+        "sector": "零售",
+        "domain": "walmart.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "DIS",
+        "sector": "消费",
+        "domain": "disney.com",
+        "vendors": [
+          "OpenAI"
+        ]
       }
     ],
     "vendor_counts": {
-      "OpenAI": 1,
+      "OpenAI": 6,
       "Anthropic": 0,
       "Cursor": 0
     },
     "coverage_pct": {
-      "OpenAI": 33.33,
+      "OpenAI": 30.0,
       "Anthropic": 0.0,
       "Cursor": 0.0
     },
-    "value": "1 家",
-    "summary_note": "有效查询 3/50 家 · 厂商覆盖率按有效样本计算"
+    "value": "6 家",
+    "summary_note": "有效查询 20/50 家 · 厂商覆盖率按有效样本计算"
   },
-  "updated_at": "2026-12-30T01:34:03Z"
+  "updated_at": "2027-01-01T01:54:09Z"
 }

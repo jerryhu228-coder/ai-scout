@@ -5,7 +5,7 @@
       "exports": "ValueError: 12 个月 HTTP 400，3 个月 HTTPError: HTTP Error 429: Too Many Requests"
     },
     "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-    "fetched_at": "2026-12-30T01:35:32Z",
+    "fetched_at": "2027-01-01T05:59:49Z",
     "stale": false,
     "signal_level": "normal",
     "exports": {
@@ -34,11 +34,11 @@
           464.76051,
           473.28491
         ],
-        "fetched_at": "2026-12-30T01:35:32Z",
+        "fetched_at": "2027-01-01T05:59:49Z",
         "signal_level": "normal",
         "stale": false,
-        "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-        "error": null
+        "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap05_L.csv",
+        "error": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
       },
       "6239": {
         "name": "力成",
@@ -59,15 +59,15 @@
           87.26838,
           91.97987
         ],
-        "fetched_at": "2026-12-30T01:35:32Z",
+        "fetched_at": "2027-01-01T05:59:49Z",
         "signal_level": "normal",
         "stale": false,
-        "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-        "error": null
+        "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap05_L.csv",
+        "error": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
       }
     },
     "value": "+365.43% / +28.82%",
     "summary_note": "南亚科 / 力成 营收同比"
   },
-  "updated_at": "2026-12-30T01:35:32Z"
+  "updated_at": "2027-01-01T05:59:49Z"
 }

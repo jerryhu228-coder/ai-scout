@@ -1,56 +1,59 @@
 {
   "agent_mcp_velocity": {
-    "status": "unavailable",
-    "source_error": "ValueError: {'@modelcontextprotocol/sdk': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'mcp': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'langgraph': 'URLError: <urlopen error [Err",
+    "status": "partial",
+    "source_error": {
+      "crewai": "HTTPError: HTTP Error 429: Too Many Requests",
+      "openai-agents": "ValueError: PyPI Stats 已限流，本轮停止请求"
+    },
     "source_url": "https://api.npmjs.org/downloads/range/last-month/@modelcontextprotocol/sdk",
-    "fetched_at": "2026-12-28T01:06:01Z",
-    "stale": true,
+    "fetched_at": "2027-01-01T02:36:29Z",
+    "stale": false,
     "signal_level": "unknown",
     "packages": {
       "@modelcontextprotocol/sdk": {
-        "window_end": "2026-12-26",
-        "weekly_downloads": 99900057,
-        "previous_week": 101792941,
-        "month_end": "2026-12-26",
-        "downloads_30d": 420814226,
-        "wow_pct": -1.86,
-        "status": "unavailable",
-        "stale": true,
-        "fetched_at": "2026-12-28T01:06:01Z",
+        "window_end": "2026-12-30",
+        "weekly_downloads": 95209133,
+        "previous_week": 103136681,
+        "month_end": "2026-12-30",
+        "downloads_30d": 436128860,
+        "wow_pct": -7.69,
+        "status": "ok",
+        "stale": false,
+        "fetched_at": "2027-01-01T02:36:29Z",
         "source_url": "https://api.npmjs.org/downloads/range/last-month/@modelcontextprotocol/sdk",
-        "source_error": "ValueError: {'@modelcontextprotocol/sdk': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'mcp': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'langgraph': 'URLError: <urlopen error [Err"
+        "source_error": null
       },
       "mcp": {
-        "window_end": "2026-12-23",
-        "weekly_downloads": 102335335,
-        "previous_week": 95162055,
-        "month_end": "2026-12-24",
-        "downloads_30d": 410541511,
-        "wow_pct": 7.54,
-        "recent_week": 102984733,
-        "recent_month": 410541511,
+        "window_end": "2026-12-30",
+        "weekly_downloads": 105078507,
+        "previous_week": 102335335,
+        "month_end": "2026-12-31",
+        "downloads_30d": 430897324,
+        "wow_pct": 2.68,
+        "recent_week": 104300102,
+        "recent_month": 430897324,
         "history_url": "https://pypistats.org/api/packages/mcp/overall?mirrors=false",
-        "status": "unavailable",
-        "stale": true,
-        "fetched_at": "2026-12-25T03:06:45Z",
+        "status": "ok",
+        "stale": false,
+        "fetched_at": "2027-01-01T02:36:29Z",
         "source_url": "https://pypistats.org/api/packages/mcp/recent",
-        "source_error": "ValueError: {'@modelcontextprotocol/sdk': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'mcp': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'langgraph': 'URLError: <urlopen error [Err"
+        "source_error": null
       },
       "langgraph": {
-        "window_end": "2026-12-23",
-        "weekly_downloads": 15023726,
-        "previous_week": 15562250,
-        "month_end": "2026-12-24",
-        "downloads_30d": 63774990,
-        "wow_pct": -3.46,
-        "recent_week": 14509186,
-        "recent_month": 63774990,
+        "window_end": "2026-12-30",
+        "weekly_downloads": 12765145,
+        "previous_week": 15023726,
+        "month_end": "2026-12-31",
+        "downloads_30d": 63001863,
+        "wow_pct": -15.03,
+        "recent_week": 12547617,
+        "recent_month": 63001863,
         "history_url": "https://pypistats.org/api/packages/langgraph/overall?mirrors=false",
-        "status": "unavailable",
-        "stale": true,
-        "fetched_at": "2026-12-25T03:06:45Z",
+        "status": "ok",
+        "stale": false,
+        "fetched_at": "2027-01-01T02:36:29Z",
         "source_url": "https://pypistats.org/api/packages/langgraph/recent",
-        "source_error": "ValueError: {'@modelcontextprotocol/sdk': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'mcp': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'langgraph': 'URLError: <urlopen error [Err"
+        "source_error": null
       },
       "crewai": {
         "window_end": "2026-12-23",
@@ -66,7 +69,7 @@
         "stale": true,
         "fetched_at": "2026-12-25T03:06:45Z",
         "source_url": "https://pypistats.org/api/packages/crewai/recent",
-        "source_error": "ValueError: {'@modelcontextprotocol/sdk': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'mcp': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'langgraph': 'URLError: <urlopen error [Err"
+        "source_error": "HTTPError: HTTP Error 429: Too Many Requests"
       },
       "openai-agents": {
         "window_end": "2026-12-23",
@@ -82,16 +85,16 @@
         "stale": true,
         "fetched_at": "2026-12-25T03:06:45Z",
         "source_url": "https://pypistats.org/api/packages/openai-agents/recent",
-        "source_error": "ValueError: {'@modelcontextprotocol/sdk': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'mcp': 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'langgraph': 'URLError: <urlopen error [Err"
+        "source_error": "ValueError: PyPI Stats 已限流，本轮停止请求"
       }
     },
-    "window_end": "2026-12-26",
-    "weekly_subtotal": 99900057,
+    "window_end": "2026-12-30",
+    "weekly_subtotal": 213052785,
     "total_weekly_downloads": null,
     "previous_week": null,
     "wow_pct": null,
-    "value": "99,900,057 次",
-    "summary_note": "周下载 · 1/5 包"
+    "value": "213,052,785 次",
+    "summary_note": "周下载 · 3/5 包"
   },
-  "updated_at": "2026-12-30T01:34:03Z"
+  "updated_at": "2027-01-01T02:36:29Z"
 }

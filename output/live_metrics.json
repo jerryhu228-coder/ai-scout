@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:38:18Z",
+  "updated_at": "2027-01-01T06:00:56Z",
   "status_pages": [
     {
       "vendor": "OpenAI",
@@ -7,17 +7,17 @@
         "indicator": "none",
         "description": "All Systems Operational"
       },
-      "incidents_7d": 0,
-      "incidents_30d": 27,
-      "api_load_hits_7d": 0,
-      "api_load_hits_30d": 20,
+      "incidents_7d": 1,
+      "incidents_30d": 22,
+      "api_load_hits_7d": 1,
+      "api_load_hits_30d": 16,
       "latest_incident": {
-        "title": "Elevated errors and latency across several APIs",
-        "date": "2026-12-20"
+        "title": "Elevated errors with ChatGPT Work and Projects",
+        "date": "2027-01-01"
       },
-      "signal_level": "normal",
-      "oldest_fetched_at": "2026-09-29T17:49:05.078000+00:00",
-      "history_added_30d": 2,
+      "signal_level": "elevated",
+      "oldest_fetched_at": "2026-12-01T14:43:33+00:00",
+      "history_added_30d": 0,
       "coverage_warning": null,
       "error": null,
       "stale": false
@@ -28,16 +28,16 @@
         "indicator": "none",
         "description": "All Systems Operational"
       },
-      "incidents_7d": 1,
+      "incidents_7d": 2,
       "incidents_30d": 7,
       "api_load_hits_7d": 0,
       "api_load_hits_30d": 3,
       "latest_incident": {
-        "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
-        "date": "2026-12-27"
+        "title": "Some purchases in the Claude iOS app failed or were delayed",
+        "date": "2026-12-31"
       },
       "signal_level": "normal",
-      "oldest_fetched_at": "2026-09-03T12:37:31.766000+00:00",
+      "oldest_fetched_at": "2026-09-03T13:26:04.201000+00:00",
       "history_added_30d": 0,
       "coverage_warning": null,
       "error": null,
@@ -45,12 +45,12 @@
     }
   ],
   "placeholders": [],
-  "status_pages_updated_at": "2026-12-30T01:38:05Z",
+  "status_pages_updated_at": "2027-01-01T06:00:46Z",
   "openrouter": {
-    "total_models": 491,
+    "total_models": 489,
     "free_models": 15,
     "high_price_models": 112,
-    "high_price_pct": 22.81,
+    "high_price_pct": 22.9,
     "unknown_prompt_prices": 9,
     "vendor_counts": {
       "OpenAI": 94,
@@ -64,67 +64,67 @@
       "DeepSeek V4.1 Flash 1017",
       "Hy4.1 flash"
     ],
-    "ranking_as_of": "2026-12-29",
+    "ranking_as_of": "2026-12-31",
     "programming_share_pct": null,
     "programming_as_of": null,
     "signal_level": "normal",
-    "summary_note": "在架 491 个，免费 15 个；输入价 ≥ $2/百万 tokens 的模型 112 个（22.81%）。动态或缺失输入价 9 个。",
+    "summary_note": "在架 489 个，免费 15 个；输入价 ≥ $2/百万 tokens 的模型 112 个（22.90%）。动态或缺失输入价 9 个。",
     "sources": [
       "https://openrouter.ai/api/v1/models",
       "https://openrouter.ai/rankings?view=week",
       "https://openrouter.ai/api/v1/classifications/task"
     ],
     "error": "Programming 份额不可用（HTTP 401）",
-    "updated_at": "2026-12-30T01:38:18Z"
+    "updated_at": "2027-01-01T06:00:56Z"
   },
   "vast_ai": {
     "gpus": {
       "H100_SXM": {
-        "available_count": 4,
-        "min_dph_usd": 3.021,
-        "median_dph_usd": 3.2132,
-        "spread_dph_usd": 0.1922,
+        "available_count": 8,
+        "min_dph_usd": 2.3889,
+        "median_dph_usd": 3.4027,
+        "spread_dph_usd": 1.0138,
         "idle_rate_pct": null
       },
       "H100_PCIE": {
-        "available_count": 2,
-        "min_dph_usd": 2.6711,
-        "median_dph_usd": 2.6907,
-        "spread_dph_usd": 0.0196,
+        "available_count": 1,
+        "min_dph_usd": 2.5356,
+        "median_dph_usd": 2.5356,
+        "spread_dph_usd": 0.0,
         "idle_rate_pct": null
       },
       "H200": {
-        "available_count": 25,
-        "min_dph_usd": 3.8459,
-        "median_dph_usd": 4.0145,
-        "spread_dph_usd": 0.1686,
+        "available_count": 50,
+        "min_dph_usd": 3.732,
+        "median_dph_usd": 3.9281,
+        "spread_dph_usd": 0.196,
         "idle_rate_pct": null
       },
       "B200": {
-        "available_count": 83,
-        "min_dph_usd": 6.2377,
-        "median_dph_usd": 7.5013,
-        "spread_dph_usd": 1.2636,
+        "available_count": 67,
+        "min_dph_usd": 6.2378,
+        "median_dph_usd": 7.5005,
+        "spread_dph_usd": 1.2627,
         "idle_rate_pct": null
       }
     },
     "h100": {
-      "available_count": 6,
-      "min_dph_usd": 2.6711,
-      "median_dph_usd": 3.021,
-      "spread_dph_usd": 0.3499,
+      "available_count": 9,
+      "min_dph_usd": 2.3889,
+      "median_dph_usd": 3.4027,
+      "spread_dph_usd": 1.0138,
       "idle_rate_pct": null,
       "total_count": null,
       "rented_count": null,
       "rental_rate_pct": null
     },
     "signal_level": "normal",
-    "available_count": 114,
+    "available_count": 126,
     "idle_rate_pct": null,
     "summary_note": "H100 紧缺坚挺。按需挂牌价按 GPU ID 去重，每张卡采用最低折算时价。",
     "error": "H100 在架总数及租用率不可用（未返回可核验的 H100 已租样本）",
     "source_error": "H100 在架总数及租用率不可用（未返回可核验的 H100 已租样本）",
     "source": "https://console.vast.ai/api/v0/bundles/",
-    "updated_at": "2026-12-30T01:38:18Z"
+    "updated_at": "2027-01-01T06:00:55Z"
   }
 }

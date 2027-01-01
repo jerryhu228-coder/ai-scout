@@ -3,8 +3,8 @@
     "source_url": "https://api.pjm.com/api/v1/rt_hrl_lmps",
     "status": "unavailable",
     "stale": false,
-    "source_error": "ValueError: PJM 请求失败：URLError",
+    "source_error": "ValueError: PJM HTTP 401，请检查 PJM_API_KEY 或 ~/.config/ai_scout/pjm_api_key",
     "signal_level": "unknown"
   },
-  "updated_at": "2026-12-30T01:27:09Z"
+  "updated_at": "2027-01-01T01:53:59Z"
 }

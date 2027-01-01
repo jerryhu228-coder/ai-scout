@@ -2,13 +2,13 @@
   "sec_cyber_105": {
     "status": "ok",
     "source_error": null,
-    "source_url": "https://efts.sec.gov/LATEST/search-index?q=%22Item+1.05%22+OR+%22material+cybersecurity+incident%22&forms=8-K&dateRange=custom&startdt=2026-10-01&enddt=2026-12-29&size=10000",
-    "fetched_at": "2026-12-30T01:08:00Z",
+    "source_url": "https://efts.sec.gov/LATEST/search-index?q=%22Item+1.05%22+OR+%22material+cybersecurity+incident%22&forms=8-K&dateRange=custom&startdt=2026-10-03&enddt=2026-12-31&size=10000",
+    "fetched_at": "2027-01-01T01:10:37Z",
     "stale": false,
     "signal_level": "normal",
     "query": "\"Item 1.05\" OR \"material cybersecurity incident\"",
-    "window_start": "2026-10-01",
-    "window_end": "2026-12-29",
+    "window_start": "2026-10-03",
+    "window_end": "2026-12-31",
     "document_hits": 16,
     "documents_read": 16,
     "unique_filings_read": 16,
@@ -50,5 +50,5 @@
     "value": "3 份",
     "summary_note": "近 30 天 · 近 90 天 4 份"
   },
-  "updated_at": "2026-12-30T01:08:00Z"
+  "updated_at": "2027-01-01T01:10:37Z"
 }

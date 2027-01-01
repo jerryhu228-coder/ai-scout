@@ -62,11 +62,11 @@
           241.3082
         ],
         "signal_level": "normal",
-        "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+        "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap05_L.csv",
         "history_url": "https://api.finmindtrade.com/api/v4/data?dataset=TaiwanStockMonthRevenue&data_id=3017&start_date=2024-11-01",
-        "fetched_at": "2026-12-30T01:38:05Z",
+        "fetched_at": "2027-01-01T06:00:45Z",
         "stale": false,
-        "error": null
+        "error": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
       },
       "3324": {
         "name": "双鸿",
@@ -129,14 +129,14 @@
           41.86386
         ],
         "signal_level": "normal",
-        "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
-        "history_url": "https://api.finmindtrade.com/api/v4/data?dataset=TaiwanStockMonthRevenue&data_id=3324&start_date=2024-11-01",
-        "fetched_at": "2026-12-30T01:38:05Z",
+        "source_url": "https://api.finmindtrade.com/api/v4/data?dataset=TaiwanStockMonthRevenue&data_id=3324&start_date=2024-12-01",
+        "history_url": "https://api.finmindtrade.com/api/v4/data?dataset=TaiwanStockMonthRevenue&data_id=3324&start_date=2024-12-01",
+        "fetched_at": "2027-01-01T06:00:45Z",
         "stale": false,
-        "error": null
+        "error": "Remote end closed connection without response / The read operation timed out"
       }
     },
-    "error": null
+    "error": "3017 <urlopen error _ssl.c:1064: The handshake operation timed out> / 3324 Remote end closed connection without response / The read operation timed out"
   },
   "interconnect": {
     "companies": {
@@ -201,14 +201,14 @@
           265.12098
         ],
         "signal_level": "normal",
-        "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+        "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap05_L.csv",
         "history_url": "https://api.finmindtrade.com/api/v4/data?dataset=TaiwanStockMonthRevenue&data_id=2383&start_date=2024-11-01",
-        "fetched_at": "2026-12-30T01:38:05Z",
+        "fetched_at": "2027-01-01T06:00:45Z",
         "stale": false,
-        "error": null
+        "error": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
       }
     },
-    "error": null
+    "error": "2383 <urlopen error _ssl.c:1064: The handshake operation timed out>"
   },
-  "updated_at": "2026-12-30T01:38:05Z"
+  "updated_at": "2027-01-01T06:00:45Z"
 }

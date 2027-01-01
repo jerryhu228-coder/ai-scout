@@ -3,12 +3,11 @@
     "status": "ok",
     "source_error": null,
     "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-    "fetched_at": "2026-12-30T01:37:21Z",
+    "fetched_at": "2027-01-01T06:00:00Z",
     "stale": false,
     "signal_level": "normal",
-    "ym": "2026-12",
+    "ym": "2027-01",
     "months": [
-      "2026-01",
       "2026-02",
       "2026-03",
       "2026-04",
@@ -19,10 +18,10 @@
       "2026-09",
       "2026-10",
       "2026-11",
-      "2026-12"
+      "2026-12",
+      "2027-01"
     ],
     "trend_series": [
-      17,
       28,
       26,
       31,
@@ -33,15 +32,97 @@
       43,
       36,
       44,
-      64
+      73,
+      0
     ],
-    "catalog_version": "2026.12.29",
-    "date_released": "2026-12-29T17:48:43.0698Z",
-    "catalog_count": 1874,
-    "window_start": "2026-12-01",
-    "window_end": "2026-12-30",
-    "last_30d_count": 64,
+    "catalog_version": "2026.12.31",
+    "date_released": "2026-12-31T16:00:17.7836Z",
+    "catalog_count": 1883,
+    "window_start": "2026-12-03",
+    "window_end": "2027-01-01",
+    "last_30d_count": 73,
     "latest": [
+      {
+        "cveID": "CVE-2026-160777",
+        "dateAdded": "2026-12-31",
+        "vendorProject": "Halo Service Solutions",
+        "product": "HaloPSA",
+        "vulnerabilityName": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "dueDate": "2027-01-03",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-94182",
+        "dateAdded": "2026-12-30",
+        "vendorProject": "PaperCut",
+        "product": "PaperCut NG/MF",
+        "vulnerabilityName": "PaperCut NG/MF Weak Authentication Vulnerability",
+        "dueDate": "2027-01-02",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-160619",
+        "dateAdded": "2026-12-30",
+        "vendorProject": "PaperCut",
+        "product": "MF",
+        "vulnerabilityName": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+        "dueDate": "2027-01-02",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-160618",
+        "dateAdded": "2026-12-30",
+        "vendorProject": "PaperCut",
+        "product": "NG/MF",
+        "vulnerabilityName": "PaperCut MF External Control of File Name or Path Vulnerability",
+        "dueDate": "2027-01-13",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-160616",
+        "dateAdded": "2026-12-30",
+        "vendorProject": "PaperCut",
+        "product": "PaperCut NG/MF",
+        "vulnerabilityName": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+        "dueDate": "2027-01-13",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-149566",
+        "dateAdded": "2026-12-30",
+        "vendorProject": "Broadcom",
+        "product": "VMware vCenter",
+        "vulnerabilityName": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+        "dueDate": "2027-01-02",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-13403",
+        "dateAdded": "2026-12-30",
+        "vendorProject": "Trellix",
+        "product": "Trellix HX Console",
+        "vulnerabilityName": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+        "dueDate": "2027-01-02",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-107105",
+        "dateAdded": "2026-12-30",
+        "vendorProject": "Trellix",
+        "product": "Trellix HX Console",
+        "vulnerabilityName": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "dueDate": "2027-01-02",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      {
+        "cveID": "CVE-2026-107101",
+        "dateAdded": "2026-12-30",
+        "vendorProject": "Trellix",
+        "product": "Trellix HX Console",
+        "vulnerabilityName": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+        "dueDate": "2027-01-02",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
       {
         "cveID": "CVE-2026-52728",
         "dateAdded": "2026-12-29",
@@ -50,91 +131,10 @@
         "vulnerabilityName": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
         "dueDate": "2027-01-01",
         "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-161211",
-        "dateAdded": "2026-12-29",
-        "vendorProject": "Validator",
-        "product": "Nu.Validator",
-        "vulnerabilityName": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-        "dueDate": "2027-01-01",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-149358",
-        "dateAdded": "2026-12-29",
-        "vendorProject": "CAREL",
-        "product": "boss Supervisors",
-        "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-        "dueDate": "2027-01-01",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2020-15175",
-        "dateAdded": "2026-12-29",
-        "vendorProject": "GLPI Project / Teclib",
-        "product": "GLPI",
-        "vulnerabilityName": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-        "dueDate": "2027-01-01",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-155261",
-        "dateAdded": "2026-12-28",
-        "vendorProject": "Rocket Software",
-        "product": "Rocket Terminal Emulator",
-        "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-        "dueDate": "2026-12-31",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-152654",
-        "dateAdded": "2026-12-28",
-        "vendorProject": "SonicWall",
-        "product": "SMA1000 Appliances",
-        "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-        "dueDate": "2026-12-31",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-139968",
-        "dateAdded": "2026-12-28",
-        "vendorProject": "Six Apart",
-        "product": "Movable Type",
-        "vulnerabilityName": "Six Apart Movable Type Code Injection Vulnerability",
-        "dueDate": "2026-12-31",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-156442",
-        "dateAdded": "2026-12-23",
-        "vendorProject": "Quantum",
-        "product": "CatDV",
-        "vulnerabilityName": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-        "dueDate": "2026-12-26",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-156441",
-        "dateAdded": "2026-12-23",
-        "vendorProject": "Quantum",
-        "product": "CatDV",
-        "vulnerabilityName": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-        "dueDate": "2026-12-26",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      {
-        "cveID": "CVE-2026-144980",
-        "dateAdded": "2026-12-23",
-        "vendorProject": "Six Apart",
-        "product": "Movable Type",
-        "vulnerabilityName": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-        "dueDate": "2026-12-26",
-        "knownRansomwareCampaignUse": "Unknown"
       }
     ],
-    "value": "64 条",
+    "value": "73 条",
     "summary_note": "近 30 天新增 · 本月尚未结束"
   },
-  "updated_at": "2026-12-30T01:37:21Z"
+  "updated_at": "2027-01-01T06:00:00Z"
 }

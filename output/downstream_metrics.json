@@ -1,155 +1,155 @@
 {
-  "updated_at": "2026-12-30T01:40:08Z",
+  "updated_at": "2027-01-01T06:15:50Z",
   "sdk_downloads": {
     "error": null,
     "source": "npm",
-    "start_date": "2026-11-03",
-    "end_date": "2026-12-28",
+    "start_date": "2026-11-05",
+    "end_date": "2026-12-30",
     "week_ends": [
-      "2026-11-09",
-      "2026-11-16",
-      "2026-11-23",
-      "2026-11-30",
-      "2026-12-07",
-      "2026-12-14",
-      "2026-12-21",
-      "2026-12-28"
+      "2026-11-11",
+      "2026-11-18",
+      "2026-11-25",
+      "2026-12-02",
+      "2026-12-09",
+      "2026-12-16",
+      "2026-12-23",
+      "2026-12-30"
     ],
-    "total_weekly_downloads": 250691523,
-    "wow_pct": -1.02,
+    "total_weekly_downloads": 237669809,
+    "wow_pct": -7.65,
     "packages": {
       "openai": {
-        "weekly_downloads": 62008866,
-        "wow_pct": -6.22,
+        "weekly_downloads": 59324153,
+        "wow_pct": -9.92,
         "trend_series": [
-          57512236,
-          59774802,
-          62335801,
-          58495386,
-          69117940,
-          69272689,
-          66119347,
-          62008866
+          57709553,
+          61498968,
+          61512078,
+          61292332,
+          68964379,
+          69179838,
+          65854815,
+          59324153
         ],
-        "source_url": "https://api.npmjs.org/downloads/range/2026-11-03:2026-12-28/openai"
+        "source_url": "https://api.npmjs.org/downloads/range/2026-11-05:2026-12-30/openai"
       },
       "@anthropic-ai/sdk": {
-        "weekly_downloads": 83787995,
-        "wow_pct": 1.99,
+        "weekly_downloads": 79705699,
+        "wow_pct": -5.37,
         "trend_series": [
-          67770336,
-          71932807,
-          74696617,
-          69790388,
-          82086832,
-          84721527,
-          82156336,
-          83787995
+          68101243,
+          74257906,
+          73653379,
+          72981436,
+          82609199,
+          85085365,
+          84225585,
+          79705699
         ],
-        "source_url": "https://api.npmjs.org/downloads/range/2026-11-03:2026-12-28/@anthropic-ai%2Fsdk"
+        "source_url": "https://api.npmjs.org/downloads/range/2026-11-05:2026-12-30/@anthropic-ai%2Fsdk"
       },
       "@modelcontextprotocol/sdk": {
-        "weekly_downloads": 101255907,
-        "wow_pct": 0.49,
+        "weekly_downloads": 95209133,
+        "wow_pct": -7.69,
         "trend_series": [
-          87976922,
-          90522817,
-          93196652,
-          85050533,
-          100347264,
-          102577461,
-          100762859,
-          101255907
+          87494194,
+          93275937,
+          91258233,
+          88752067,
+          100419668,
+          103281417,
+          103136681,
+          95209133
         ],
-        "source_url": "https://api.npmjs.org/downloads/range/2026-11-03:2026-12-28/@modelcontextprotocol%2Fsdk"
+        "source_url": "https://api.npmjs.org/downloads/range/2026-11-05:2026-12-30/@modelcontextprotocol%2Fsdk"
       },
       "langchain": {
-        "weekly_downloads": 3638755,
-        "wow_pct": -14.08,
+        "weekly_downloads": 3430824,
+        "wow_pct": -17.25,
         "trend_series": [
-          4022283,
-          4076570,
-          4108680,
-          3700794,
-          4318223,
-          4590025,
-          4235241,
-          3638755
+          3985795,
+          4216519,
+          3950231,
+          3866538,
+          4335382,
+          4622768,
+          4146152,
+          3430824
         ],
-        "source_url": "https://api.npmjs.org/downloads/range/2026-11-03:2026-12-28/langchain"
+        "source_url": "https://api.npmjs.org/downloads/range/2026-11-05:2026-12-30/langchain"
       }
     },
     "trend_series": [
-      217281777,
-      226306996,
-      234337750,
-      217037101,
-      255870259,
-      261161702,
-      253273783,
-      250691523
+      217290785,
+      233249330,
+      230373921,
+      226892373,
+      256328628,
+      262169388,
+      257363233,
+      237669809
     ],
     "signal_level": "elevated",
-    "fetched_at": "2026-12-30T01:38:28Z",
+    "fetched_at": "2027-01-01T06:01:05Z",
     "stale": false
   },
   "ai_cves": {
     "error": null,
-    "start_date": "2026-11-30",
-    "end_date": "2026-12-29",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-31",
     "week_ends": [
-      "2026-12-08",
-      "2026-12-15",
-      "2026-12-22",
-      "2026-12-29"
+      "2026-12-10",
+      "2026-12-17",
+      "2026-12-24",
+      "2026-12-31"
     ],
-    "last_7d_count": 165,
-    "last_30d_count": 866,
-    "high_critical_7d_count": 55,
+    "last_7d_count": 128,
+    "last_30d_count": 829,
+    "high_critical_7d_count": 52,
     "high_critical_count": 329,
-    "high_critical_pct": 37.99,
-    "unrated_count": 184,
-    "previous_3w_avg": 205.33,
-    "growth_pct": -19.64,
+    "high_critical_pct": 39.69,
+    "unrated_count": 138,
+    "previous_3w_avg": 198.67,
+    "growth_pct": -35.57,
     "acceleration_threshold_pct": 30,
     "latest": [
       {
-        "id": "CVE-2026-162081",
-        "published": "2026-12-29T19:25:57.523",
+        "id": "CVE-2026-163684",
+        "published": "2026-12-31T22:19:18.117",
         "severity": "CRITICAL",
-        "summary": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification by setting InsecureSkipVerify to true for all outbound provi…"
+        "summary": "AgentBox before 0.39.0 contains an argument injection vulnerability in the relay's handleGitRpc() function that allows code inside a box to execute host commands via unsanitized git remote values."
       },
       {
-        "id": "CVE-2026-162071",
-        "published": "2026-12-29T19:25:55.120",
-        "severity": "HIGH",
-        "summary": "AstronRPA through 1.1.9 contains a code injection vulnerability in the astronverse-cua computer-use agent that allows attackers to execute Python by injecting unescaped model observation and thought …"
-      },
-      {
-        "id": "CVE-2026-162060",
-        "published": "2026-12-29T19:25:52.330",
+        "id": "CVE-2026-163682",
+        "published": "2026-12-31T22:19:17.760",
         "severity": "MEDIUM",
-        "summary": "xiaoju-survey through 1.3.4 contains a missing authentication vulnerability in AIGenerateController.callDeepseek() that allows unauthenticated attackers to access POST /api/ai-generate/call-deepseek …"
+        "summary": "MCP Registry 0.0.1 before 1.8.44 contains an incorrect authorization vulnerability that allows attackers to take over namespaces by registering released GitHub user or organization logins."
+      },
+      {
+        "id": "CVE-2026-163655",
+        "published": "2026-12-31T19:18:43.477",
+        "severity": "HIGH",
+        "summary": "jiuwenswarm before 0.2.11 contains an incorrect default permissions vulnerability that allows local users to access the JiuwenBox management socket because _chmod_uds_socket_if_any() applies a defaul…"
       }
     ],
     "trend_series": [
-      224,
-      208,
-      184,
-      165
+      213,
+      186,
+      197,
+      128
     ],
     "signal_level": "normal",
     "source": "NVD",
-    "source_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-11-30T00%3A00%3A00.000Z&pubEndDate=2026-12-29T23%3A59%3A59.999Z&resultsPerPage=2000&noRejected",
-    "fetched_at": "2026-12-30T01:40:08Z",
+    "source_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-12-02T00%3A00%3A00.000Z&pubEndDate=2026-12-31T23%3A59%3A59.999Z&resultsPerPage=2000&noRejected",
+    "fetched_at": "2027-01-01T06:15:50Z",
     "stale": false
   },
   "app_store": {
     "error": null,
     "source": "Apple iTunes RSS",
     "source_url": "https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/json",
-    "feed_updated_at": "2026-12-29T17:36:38-07:00",
-    "end_date": "2026-12-29",
+    "feed_updated_at": "2026-12-31T22:00:17-07:00",
+    "end_date": "2026-12-31",
     "sample": {
       "6448311069": "ChatGPT",
       "6473753684": "Claude",
@@ -170,40 +170,34 @@
         "title": "ChatGPT"
       },
       {
-        "rank": 10,
+        "rank": 12,
         "app_id": "6473753684",
         "name": "Claude",
         "title": "Claude by Anthropic"
       },
       {
-        "rank": 17,
+        "rank": 23,
         "app_id": "1500855883",
         "name": "CapCut",
         "title": "CapCut: Video & Photo Editor"
       },
       {
-        "rank": 35,
+        "rank": 37,
         "app_id": "6670324846",
         "name": "Grok",
         "title": "Grok"
       },
       {
-        "rank": 58,
+        "rank": 65,
         "app_id": "1668000334",
         "name": "Perplexity",
         "title": "Perplexity: AI Agent & Search"
-      },
-      {
-        "rank": 97,
-        "app_id": "6480136315",
-        "name": "Suno",
-        "title": "Suno - AI Songs & Music Maker"
       }
     ],
-    "seats": 6,
+    "seats": 5,
     "best_rank": 1,
     "signal_level": "normal",
-    "fetched_at": "2026-12-30T01:38:04Z",
+    "fetched_at": "2027-01-01T06:00:44Z",
     "stale": false
   },
   "vscode": {
@@ -213,12 +207,12 @@
     "plugins": {
       "GitHub.copilot": {
         "name": "GitHub Copilot",
-        "installs": 75096643,
+        "installs": 75102502,
         "rating": 4.077212810516357
       },
       "saoudrizwan.claude-dev": {
         "name": "Cline",
-        "installs": 6368675,
+        "installs": 6381546,
         "rating": 3.9315476417541504
       },
       "RooVeterinaryInc.roo-cline": {
@@ -228,19 +222,19 @@
       },
       "Continue.continue": {
         "name": "Continue",
-        "installs": 4767493,
+        "installs": 4773169,
         "rating": 3.130000114440918
       },
       "Codeium.codeium": {
         "name": "Windsurf (Codeium)",
-        "installs": 3977625,
+        "installs": 3977631,
         "rating": 4.726222991943359
       }
     },
-    "end_date": "2026-12-30",
-    "total_installs": 92331210,
+    "end_date": "2027-01-01",
+    "total_installs": 92355622,
     "signal_level": "normal",
-    "fetched_at": "2026-12-30T01:38:05Z",
+    "fetched_at": "2027-01-01T06:00:45Z",
     "stale": false
   }
 }

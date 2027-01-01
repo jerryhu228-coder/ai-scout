@@ -1,19 +1,19 @@
 {
   "sec_ai_8k": {
     "status": "partial",
-    "source_error": "EFTS 返回 100/1806 份命中文档，未确认全量",
-    "source_url": "https://efts.sec.gov/LATEST/search-index?q=%22AI+agent%22+OR+%22artificial+intelligence%22&forms=8-K&dateRange=custom&startdt=2026-10-01&enddt=2026-12-29&size=10000",
-    "fetched_at": "2026-12-30T01:07:58Z",
+    "source_error": "EFTS 返回 100/1788 份命中文档，未确认全量",
+    "source_url": "https://efts.sec.gov/LATEST/search-index?q=%22AI+agent%22+OR+%22artificial+intelligence%22&forms=8-K&dateRange=custom&startdt=2026-10-03&enddt=2026-12-31&size=10000",
+    "fetched_at": "2027-01-01T01:10:35Z",
     "stale": false,
     "signal_level": "normal",
     "query": "\"AI agent\" OR \"artificial intelligence\"",
-    "window_start": "2026-10-01",
-    "window_end": "2026-12-29",
-    "document_hits": 1806,
+    "window_start": "2026-10-03",
+    "window_end": "2026-12-31",
+    "document_hits": 1788,
     "documents_read": 100,
-    "unique_filings_read": 76,
-    "count_30d": 21,
-    "count_90d": 76,
+    "unique_filings_read": 77,
+    "count_30d": 19,
+    "count_90d": 77,
     "lower_bound": true,
     "daily_counts": {
       "2026-10-05": 2,
@@ -51,6 +51,7 @@
       "2026-12-07": 1,
       "2026-12-08": 4,
       "2026-12-11": 1,
+      "2026-12-14": 1,
       "2026-12-15": 1,
       "2026-12-16": 1,
       "2026-12-17": 2,
@@ -113,14 +114,14 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026079325/0001628280-26-079325-index.html"
       },
       {
-        "company": "Artificial Intelligence Technology Solutions Inc.  (AITX)  (CIK 0001498148)",
-        "date": "2026-12-11",
-        "accession": "0001493152-26-056278",
-        "url": "https://www.sec.gov/Archives/edgar/data/1498148/000149315226056278/0001493152-26-056278-index.html"
+        "company": "ChronoScale Holdings Corp  (CHRN)  (CIK 0001549084)",
+        "date": "2026-12-14",
+        "accession": "0001493152-26-056608",
+        "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226056608/0001493152-26-056608-index.html"
       }
     ],
-    "value": "≥21 份",
-    "summary_note": "近 30 天 · 近 90 天 ≥76 份"
+    "value": "≥19 份",
+    "summary_note": "近 30 天 · 近 90 天 ≥77 份"
   },
-  "updated_at": "2026-12-30T01:07:58Z"
+  "updated_at": "2027-01-01T01:10:35Z"
 }
