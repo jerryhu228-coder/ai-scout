@@ -1,11 +1,9 @@
 {
   "sec_capex_ocf": {
-    "status": "partial",
-    "source_error": {
-      "GOOGL": "TimeoutError: The read operation timed out"
-    },
+    "status": "ok",
+    "source_error": null,
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/",
-    "fetched_at": "2027-01-01T05:14:25Z",
+    "fetched_at": "2027-01-02T01:04:35Z",
     "stale": false,
     "signal_level": "normal",
     "vendors": {
@@ -116,11 +114,11 @@
         "capex_ocf_pct": 69.39,
         "ttm_fcf_usd": 59957000000,
         "stale": false,
-        "fetched_at": "2027-01-01T05:14:28Z"
+        "fetched_at": "2027-01-02T01:04:37Z"
       },
       "GOOGL": {
-        "status": "unavailable",
-        "source_error": "TimeoutError: The read operation timed out",
+        "status": "ok",
+        "source_error": null,
         "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
         "cik": "0001652044",
         "name": "Alphabet Inc.",
@@ -228,8 +226,8 @@
         "ttm_ocf_usd": 179551000000,
         "capex_ocf_pct": 89.0,
         "ttm_fcf_usd": 19747000000,
-        "stale": true,
-        "fetched_at": "2026-12-30T01:34:50Z"
+        "stale": false,
+        "fetched_at": "2027-01-02T01:04:39Z"
       },
       "META": {
         "status": "ok",
@@ -342,7 +340,7 @@
         "capex_ocf_pct": 78.47,
         "ttm_fcf_usd": 28649000000,
         "stale": false,
-        "fetched_at": "2027-01-01T05:42:24Z"
+        "fetched_at": "2027-01-02T01:04:41Z"
       },
       "AMZN": {
         "status": "ok",
@@ -451,11 +449,11 @@
         "capex_ocf_pct": 127.86,
         "ttm_fcf_usd": -46892000000,
         "stale": false,
-        "fetched_at": "2027-01-01T05:42:25Z"
+        "fetched_at": "2027-01-02T01:04:43Z"
       }
     },
-    "value": "3/4 家",
+    "value": "4/4 家",
     "summary_note": "TTM 资本开支与经营现金流 · 美元"
   },
-  "updated_at": "2027-01-01T05:14:25Z"
+  "updated_at": "2027-01-02T01:04:35Z"
 }

@@ -3214,5 +3214,852 @@
         "error": null
       }
     }
+  },
+  "2027-01-02": {
+    "M11": {
+      "top25_downloads": 849563075,
+      "family_downloads": 125466101,
+      "base_downloads": 6504969,
+      "recent_finetunes": 13,
+      "likes": 160590,
+      "likes_change": 249,
+      "prior_day": "2027-01-01",
+      "comparable_models": 169,
+      "model_likes": {
+        "deepseek-ai/DeepSeek-V3.2": 1572,
+        "Qwen/Qwen3-14B": 614,
+        "Qwen/Qwen3-0.6B": 1931,
+        "Qwen/Qwen2.5-7B-Instruct": 1648,
+        "Qwen/Qwen3-8B": 1622,
+        "Qwen/Qwen3-Embedding-0.6B": 1356,
+        "Qwen/Qwen2.5-0.5B-Instruct": 828,
+        "Qwen/Qwen3-32B": 794,
+        "meta-llama/Llama-3.1-8B-Instruct": 8615,
+        "Qwen/Qwen3-4B": 818,
+        "Qwen/Qwen2.5-1.5B-Instruct": 961,
+        "Qwen/Qwen3-1.7B": 656,
+        "deepseek-ai/DeepSeek-R1": 13773,
+        "Qwen/Qwen3-4B-GGUF": 296,
+        "Qwen/Qwen2.5-3B-Instruct": 636,
+        "Qwen/Qwen3-Reranker-4B": 200,
+        "Qwen/Qwen3-Embedding-4B": 360,
+        "Qwen/Qwen2.5-1.5B-Instruct-GGUF": 267,
+        "Qwen/Qwen3-8B-GGUF": 486,
+        "Qwen/Qwen3-14B-AWQ": 79,
+        "Qwen/Qwen3-14B-FP8": 55,
+        "Qwen/Qwen3-4B-Instruct-2507": 1139,
+        "Qwen/Qwen3-4B-Instruct-2507-FP8": 89,
+        "meta-llama/Llama-3.2-1B-Instruct": 2172,
+        "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8": 140,
+        "Qwen/Qwen3-Coder-30B-A3B-Instruct": 1395,
+        "Qwen/Qwen3-Embedding-8B": 888,
+        "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": 845,
+        "Qwen/Qwen2.5-7B-Instruct-AWQ": 57,
+        "Qwen/Qwen2.5-0.5B-Instruct-GGUF": 198,
+        "deepseek-ai/DeepSeek-V3": 4095,
+        "Qwen/Qwen3-8B-Base": 152,
+        "Qwen/Qwen3-Reranker-0.6B": 455,
+        "Qwen/Qwen2.5-0.5B": 495,
+        "prism-ml/Ternary-Bonsai-27B-mlx-2bit": 216,
+        "prism-ml/Bonsai-27B-mlx-1bit": 285,
+        "Qwen/Qwen2.5-Coder-14B-Instruct": 224,
+        "Qwen/Qwen3-4B-Base": 116,
+        "deepseek-ai/DeepSeek-V4.1-Flash": 5310,
+        "Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8": 238,
+        "Qwen/Qwen3-30B-A3B": 984,
+        "Qwen/Qwen3-8B-AWQ": 60,
+        "Qwen/Qwen3-1.7B-Base": 99,
+        "Qwen/Qwen3-14B-GGUF": 173,
+        "Qwen/Qwen2.5-Coder-7B-Instruct": 888,
+        "Qwen/Qwen2.5-32B-Instruct-AWQ": 104,
+        "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF": 739,
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B": 1662,
+        "Qwen/Qwen2.5-3B-Instruct-GGUF": 244,
+        "Qwen/Qwen2.5-Coder-7B": 210,
+        "Qwen/Qwen2.5-Coder-14B-Instruct-AWQ": 30,
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B": 1647,
+        "Qwen/Qwen2.5-Coder-32B-Instruct-AWQ": 42,
+        "meta-llama/Llama-3.1-405B-FP8": 124,
+        "meta-llama/Llama-3.1-70B-Instruct": 1042,
+        "deepseek-ai/DeepSeek-V4-Flash": 2395,
+        "Qwen/Qwen2.5-7B-Instruct-GGUF": 232,
+        "Qwen/Qwen3-0.6B-GGUF": 129,
+        "Qwen/Qwen2.5-1.5B": 246,
+        "deepseek-ai/DeepSeek-V4-Flash-0731": 3950,
+        "Qwen/Qwen3-1.7B-GGUF": 107,
+        "Qwen/Qwen3-0.6B-Base": 233,
+        "Qwen/Qwen3-30B-A3B-Instruct-2507": 850,
+        "deepseek-ai/DeepSeek-V3.1": 837,
+        "Qwen/Qwen3-32B-AWQ": 144,
+        "meta-llama/Llama-3.2-3B-Instruct": 3318,
+        "meta-llama/Meta-Llama-3-8B-Instruct": 8695,
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017": 6123,
+        "Qwen/Qwen2.5-Coder-32B-Instruct": 2228,
+        "Qwen/Qwen3-4B-FP8": 41,
+        "meta-llama/Llama-3.1-8B": 3111,
+        "Qwen/Qwen3-Coder-Next": 1801,
+        "meta-llama/Llama-3.2-3B": 1206,
+        "NousResearch/Hermes-3-Llama-3.1-8B": 564,
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214": 5808,
+        "meta-llama/Llama-3.2-1B": 2900,
+        "Qwen/Qwen2.5-7B-Instruct-GPTQ-Int4": 35,
+        "Qwen/Qwen2.5-Coder-3B-Instruct": 167,
+        "Qwen/Qwen2.5-14B-Instruct": 380,
+        "Qwen/Qwen2.5-7B": 345,
+        "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF": 212,
+        "meta-llama/Llama-Guard-3-1B": 169,
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B": 945,
+        "meta-llama/Llama-3.3-70B-Instruct": 3222,
+        "dongfangshuo/Dongfangshuo-Qwen3.8-27B-NSFW-v4": 108,
+        "Qwen/Qwen2.5-Coder-1.5B-Instruct": 171,
+        "incoai/Qwen3.8-27B-DFlash2": 322,
+        "unsloth/Llama-3.2-1B-Instruct": 105,
+        "mlx-community/Qwen2.5-Coder-7B-Instruct-4bit": 36,
+        "Qwen/Qwen2.5-32B-Instruct-GPTQ-Int8": 17,
+        "Qwen/Qwen2.5-Math-1.5B-Instruct": 61,
+        "aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF": 216,
+        "Qwen/Qwen3-30B-A3B-GGUF": 88,
+        "Qwen/Qwen2.5-14B-Instruct-AWQ": 40,
+        "Qwen/Qwen2-7B-Instruct": 692,
+        "Qwen/Qwen2.5-Coder-14B-Instruct-GGUF": 296,
+        "Qwen/Qwen2.5-32B-Instruct": 373,
+        "deepseek-ai/DeepSeek-V4-Pro": 5689,
+        "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF": 212,
+        "Qwen/Qwen3Guard-Gen-0.6B": 100,
+        "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-DwarfStar-GGUF": 6,
+        "unsloth/Llama-3.1-8B-Instruct": 18,
+        "litert-community/Qwen2.5-1.5B-Instruct": 64,
+        "Qwen/Qwen3-32B-GGUF": 82,
+        "Qwen/Qwen3-4B-Thinking-2507": 626,
+        "unsloth/Meta-Llama-3.1-8B-Instruct": 100,
+        "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ": 32,
+        "Qwen/Qwen2.5-3B-Instruct-AWQ": 21,
+        "Qwen/Qwen2.5-72B-Instruct": 1057,
+        "Qwen/Qwen2.5-3B": 228,
+        "Qwen/Qwen3-235B-A22B": 1120,
+        "unsloth/Llama-3.2-1B": 68,
+        "AtomicChat/Qwen3.8-Flash-Next-Uncensored-GGUF": 61,
+        "llamafactory/tiny-random-qwen3": 1,
+        "Qwen/Qwen3-Coder-Next-FP8": 209,
+        "Qwen/Qwen2-0.5B-Instruct": 212,
+        "Qwen/Qwen2-0.5B": 179,
+        "meta-llama/Llama-2-7b-hf": 2567,
+        "Qwen/Qwen2.5-Coder-32B-Instruct-GGUF": 245,
+        "meta-llama/Llama-2-13b-chat-hf": 1141,
+        "Qwen/Qwen3-Next-80B-A3B-Instruct": 1022,
+        "Qwen/Qwen3-32B-FP8": 88,
+        "llmsforall/Millie-2-Q3": 11,
+        "deepseek-ai/DeepSeek-V3.2-Exp": 1003,
+        "Qwen/Qwen3-235B-A22B-Instruct-2507-FP8": 151,
+        "deepseek-ai/DeepSeek-R1-0528": 2468,
+        "Qwen/Qwen3-Coder-Next-GGUF": 323,
+        "Qwen/Qwen3-Next-80B-A3B-Instruct-GGUF": 34,
+        "Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF": 43,
+        "Qwen/Qwen3-Next-80B-A3B-Instruct-FP8": 93,
+        "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-DwarfStar-GGUF": 21,
+        "deepseek-ai/DeepSeek-V2-Lite": 193,
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B": 733,
+        "Qwen/Qwen1.5-7B": 57,
+        "Qwen/Qwen2.5-14B": 171,
+        "unsloth/Llama-3.2-3B-Instruct": 101,
+        "Qwen/Qwen2-1.5B": 106,
+        "deepseek-ai/DeepSeek-R1-Distill-Llama-8B": 895,
+        "deepseek-ai/DeepSeek-V2-Lite-Chat": 147,
+        "deepseek-ai/DeepSeek-V3-0324": 3156,
+        "Qwen/Qwen3-30B-A3B-Base": 84,
+        "meta-llama/Meta-Llama-3-8B": 6785,
+        "unsloth/Qwen2.5-14B-Instruct": 12,
+        "meta-llama/Meta-Llama-3-70B": 891,
+        "Qwen/Qwen2.5-Coder-1.5B": 138,
+        "meta-llama/Llama-2-7b-chat-hf": 4952,
+        "incoai/Qwen3.8-Flash-Next-DFlash2": 99,
+        "deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct": 694,
+        "Qwen/Qwen2.5-Math-1.5B": 120,
+        "Qwen/Qwen2-7B": 181,
+        "Qwen/Qwen3-14B-Base": 66,
+        "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED": 108,
+        "Qwen/Qwen2.5-14B-Instruct-GGUF": 77,
+        "org2ai/Wald-4B": 16,
+        "ccore/Qwen3.5-4B-GLB-3D-Coder": 365,
+        "Qwen/Qwen2.5-Coder-0.5B-Instruct": 95,
+        "Qwen/Qwen2.5-72B-Instruct-AWQ": 84,
+        "Qwen/Qwen3-8B-FP8": 66,
+        "deepseek-ai/DeepSeek-V2-Chat": 462,
+        "Qwen/Qwen2-1.5B-Instruct": 171,
+        "incoai/Qwen3.6-35B-A3B-DFlash2": 28,
+        "milemileman/MileOne-RP-Qwen4-35B-A3B": 22,
+        "deepseek-ai/DeepSeek-V4-Flash-DSpark": 284,
+        "Qwen/Qwen1.5-1.8B-Chat": 80,
+        "aktor-lab/Qwen4-35B-A3B-Basalt-NVFP4": 4,
+        "litert-community/DeepSeek-R1-Distill-Qwen-1.5B": 61,
+        "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B": 1107,
+        "Qwen/Qwen3-Coder-480B-A35B-Instruct": 1395,
+        "Qwen/Qwen1.5-MoE-A2.7B": 233,
+        "banyohavlusu23/Qwen4-35B-A3B-DeepSeek-V4.1-Flash-Coding-Distilled-GGUF": 14
+      },
+      "families": {
+        "DeepSeek": {
+          "models": 28,
+          "downloads": 20568492,
+          "base_downloads": 0,
+          "recent_finetunes": 3,
+          "likes": 65144
+        },
+        "Qwen": {
+          "models": 120,
+          "downloads": 95901444,
+          "base_downloads": 5326647,
+          "recent_finetunes": 10,
+          "likes": 43580
+        },
+        "Llama": {
+          "models": 22,
+          "downloads": 8996165,
+          "base_downloads": 1178322,
+          "recent_finetunes": 0,
+          "likes": 51866
+        }
+      },
+      "observed_at": "2027-01-02T01:00:11Z",
+      "status": "ok"
+    },
+    "M10": {
+      "observed_at": "2027-01-02T01:00:19Z",
+      "status": "ok",
+      "vendors": {
+        "MSFT": {
+          "report_date": "2026-09-30",
+          "filed": "2026-10-28",
+          "form": "10-Q",
+          "accession": "0001193125-26-436133",
+          "amount_usd_100m": 3646.0,
+          "scope": "以数据中心为主，未单列数据中心金额",
+          "excerpt_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm#F_00fb2134-bdbe-4376-93cd-1969e7419f79"
+        },
+        "GOOGL": {
+          "report_date": "2026-09-30",
+          "filed": "2026-10-29",
+          "form": "10-Q",
+          "accession": "0001652044-26-000084",
+          "amount_usd_100m": 1305.0,
+          "scope": "含数据中心及其他基础设施，未单列数据中心金额",
+          "excerpt_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm#f-1222"
+        },
+        "META": {
+          "report_date": "2026-09-30",
+          "filed": "2026-10-22",
+          "form": "10-Q",
+          "accession": "0001628280-26-066773",
+          "amount_usd_100m": 3557.3,
+          "scope": "含数据中心及其他基础设施，未单列数据中心金额",
+          "excerpt_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm#f-807"
+        },
+        "AMZN": {
+          "report_date": "2026-09-30",
+          "filed": "2026-10-30",
+          "form": "10-Q",
+          "accession": "0001018724-26-000040",
+          "amount_usd_100m": 1649.22,
+          "scope": "未起租租赁总额，未单列数据中心金额",
+          "excerpt_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm#f-832"
+        }
+      }
+    },
+    "D15": {
+      "sample_size": 50,
+      "queried_count": 50,
+      "matched_count": 15,
+      "vendor_counts": {
+        "OpenAI": 15,
+        "Anthropic": 0,
+        "Cursor": 0
+      },
+      "coverage_pct": {
+        "OpenAI": 30.0,
+        "Anthropic": 0.0,
+        "Cursor": 0.0
+      },
+      "matches": [
+        {
+          "ticker": "WFC",
+          "sector": "银行与金融",
+          "domain": "wellsfargo.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        },
+        {
+          "ticker": "MS",
+          "sector": "银行与金融",
+          "domain": "morganstanley.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        },
+        {
+          "ticker": "PGR",
+          "sector": "保险与资管",
+          "domain": "progressive.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        },
+        {
+          "ticker": "BLK",
+          "sector": "保险与资管",
+          "domain": "blackrock.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        },
+        {
+          "ticker": "WMT",
+          "sector": "零售",
+          "domain": "walmart.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        },
+        {
+          "ticker": "DIS",
+          "sector": "消费",
+          "domain": "disney.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        },
+        {
+          "ticker": "PFE",
+          "sector": "医药",
+          "domain": "pfizer.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        },
+        {
+          "ticker": "NEE",
+          "sector": "能源与公用事业",
+          "domain": "nexteraenergy.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        },
+        {
+          "ticker": "MSFT",
+          "sector": "平台与软件",
+          "domain": "microsoft.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        },
+        {
+          "ticker": "META",
+          "sector": "平台与软件",
+          "domain": "meta.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        },
+        {
+          "ticker": "NVDA",
+          "sector": "半导体",
+          "domain": "nvidia.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        },
+        {
+          "ticker": "AMD",
+          "sector": "半导体",
+          "domain": "amd.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        },
+        {
+          "ticker": "INTC",
+          "sector": "半导体",
+          "domain": "intel.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        },
+        {
+          "ticker": "ANET",
+          "sector": "硬件与网络",
+          "domain": "arista.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        },
+        {
+          "ticker": "CRWD",
+          "sector": "硬件与网络",
+          "domain": "crowdstrike.com",
+          "vendors": [
+            "OpenAI"
+          ]
+        }
+      ],
+      "queried_domains": [
+        "jpmorganchase.com",
+        "bankofamerica.com",
+        "wellsfargo.com",
+        "goldmansachs.com",
+        "morganstanley.com",
+        "berkshirehathaway.com",
+        "progressive.com",
+        "chubb.com",
+        "unitedhealthgroup.com",
+        "blackrock.com",
+        "walmart.com",
+        "costco.com",
+        "homedepot.com",
+        "tjx.com",
+        "amazon.com",
+        "pg.com",
+        "coca-cola.com",
+        "pepsico.com",
+        "mcdonalds.com",
+        "disney.com",
+        "lilly.com",
+        "jnj.com",
+        "abbvie.com",
+        "merck.com",
+        "pfizer.com",
+        "cat.com",
+        "deere.com",
+        "geaerospace.com",
+        "rtx.com",
+        "tesla.com",
+        "exxonmobil.com",
+        "chevron.com",
+        "conocophillips.com",
+        "nexteraenergy.com",
+        "gevernova.com",
+        "microsoft.com",
+        "google.com",
+        "meta.com",
+        "oracle.com",
+        "ibm.com",
+        "nvidia.com",
+        "amd.com",
+        "intel.com",
+        "qualcomm.com",
+        "broadcom.com",
+        "apple.com",
+        "cisco.com",
+        "arista.com",
+        "paloaltonetworks.com",
+        "crowdstrike.com"
+      ],
+      "observed_at": "2027-01-02T01:00:21Z",
+      "status": "ok"
+    },
+    "M8": {
+      "port_count": 32,
+      "total_tbps": 4.4,
+      "networks": [
+        {
+          "vendor": "OpenAI",
+          "asn": 232,
+          "net_id": 40966,
+          "port_count": null,
+          "speed_mbps": null
+        },
+        {
+          "vendor": "OpenAI",
+          "asn": 401518,
+          "net_id": 42754,
+          "port_count": null,
+          "speed_mbps": null
+        },
+        {
+          "vendor": "Anthropic",
+          "asn": 399358,
+          "net_id": null,
+          "port_count": null,
+          "speed_mbps": null
+        },
+        {
+          "vendor": "xAI",
+          "asn": 63179,
+          "net_id": 42234,
+          "port_count": 2,
+          "speed_mbps": 200000
+        },
+        {
+          "vendor": "CoreWeave",
+          "asn": 33425,
+          "net_id": 33996,
+          "port_count": 30,
+          "speed_mbps": 4200000
+        }
+      ],
+      "observed_asns": [
+        63179,
+        33425
+      ],
+      "observed_at": "2027-01-02T01:01:00Z",
+      "status": "partial"
+    },
+    "D12": {
+      "observed_at": "2027-01-02T01:01:06Z",
+      "packages": {
+        "@modelcontextprotocol/sdk": {
+          "weekly_downloads": 93081963,
+          "downloads_30d": 432024246,
+          "previous_week": 101639259,
+          "wow_pct": -8.42,
+          "window_end": "2026-12-31",
+          "month_end": "2026-12-31"
+        },
+        "mcp": {
+          "weekly_downloads": 104300102,
+          "downloads_30d": 430897324,
+          "previous_week": 102984733,
+          "wow_pct": 1.28,
+          "window_end": "2026-12-31",
+          "month_end": "2026-12-31"
+        },
+        "langgraph": {
+          "weekly_downloads": 12547617,
+          "downloads_30d": 63001863,
+          "previous_week": 14509186,
+          "wow_pct": -13.52,
+          "window_end": "2026-12-31",
+          "month_end": "2026-12-31"
+        },
+        "crewai": {
+          "weekly_downloads": 588877,
+          "downloads_30d": 2544110,
+          "previous_week": 596227,
+          "wow_pct": -1.23,
+          "window_end": "2026-12-31",
+          "month_end": "2026-12-31"
+        }
+      },
+      "weekly_subtotal": 210518559,
+      "total_weekly_downloads": null,
+      "wow_pct": null
+    },
+    "D11": {
+      "lerobot_active_30d": 80,
+      "observed_at": "2027-01-02T01:05:05Z",
+      "lower_bound": false,
+      "sample_size": 1000
+    },
+    "D7": {
+      "copilot_pr": 86,
+      "devin_pr": 12843,
+      "total_pr": 12929,
+      "rolling_pr_change_1d": -325,
+      "observed_at": "2027-01-02T01:05:12Z",
+      "window_start": "2026-12-26T01:05:12Z",
+      "window_end": "2027-01-02T01:05:12Z"
+    },
+    "M6": {
+      "input_mean_usd": 3.7,
+      "output_mean_usd": 17.525,
+      "input_median_usd": 2.75,
+      "output_median_usd": 13.75,
+      "free_models": 15,
+      "free_pct": 3.06,
+      "total_models": 490,
+      "prices": {
+        "openai/gpt-6.3-astra": {
+          "name": "OpenAI: GPT-6.3 Astra",
+          "input_usd": 8.0,
+          "output_usd": 40.0
+        },
+        "anthropic/claude-opus-5.6": {
+          "name": "Anthropic: Claude Opus 5.6",
+          "input_usd": 4.0,
+          "output_usd": 20.0
+        },
+        "google/gemini-helium": {
+          "name": "Google: Gemini Helium",
+          "input_usd": 1.5,
+          "output_usd": 7.5
+        },
+        "deepseek/deepseek-v4-pro": {
+          "name": "DeepSeek: DeepSeek V4 Pro 0423",
+          "input_usd": 1.3,
+          "output_usd": 2.6
+        }
+      }
+    },
+    "U4": {
+      "ercot_eligible_gw": 155.555,
+      "ercot_report_date": "2026-12-10",
+      "ercot_queue_gw": 166.798,
+      "ercot_eligibility_rate_pct": 93.26,
+      "pjm_utilities": 12,
+      "pjm_report_date": "2026-09-29"
+    },
+    "D3": {
+      "seats": 5,
+      "best_rank": 1
+    },
+    "D4": {
+      "total_installs": 92366175,
+      "plugins": {
+        "GitHub.copilot": {
+          "name": "GitHub Copilot",
+          "installs": 75104374,
+          "rating": 4.077212810516357
+        },
+        "saoudrizwan.claude-dev": {
+          "name": "Cline",
+          "installs": 6387535,
+          "rating": 3.9315476417541504
+        },
+        "RooVeterinaryInc.roo-cline": {
+          "name": "Roo Code",
+          "installs": 2120774,
+          "rating": 4.666666507720947
+        },
+        "Continue.continue": {
+          "name": "Continue",
+          "installs": 4775860,
+          "rating": 3.130000114440918
+        },
+        "Codeium.codeium": {
+          "name": "Windsurf (Codeium)",
+          "installs": 3977632,
+          "rating": 4.726222991943359
+        }
+      }
+    },
+    "U2": {
+      "3017": {
+        "ym": "2026-11",
+        "revenue_ntd": 24130820000,
+        "yoy_pct": 38.82,
+        "mom_pct": 9.18
+      },
+      "3324": {
+        "ym": "2026-11",
+        "revenue_ntd": 4186386000,
+        "yoy_pct": 71.32,
+        "mom_pct": 24.15
+      }
+    },
+    "U3": {
+      "2383": {
+        "ym": "2026-11",
+        "revenue_ntd": 26512098000,
+        "yoy_pct": 226.14,
+        "mom_pct": 8.33
+      }
+    },
+    "M1": {
+      "openai_hits_7d": 1,
+      "anthropic_hits_7d": 0,
+      "observed_at": "2027-01-02T01:06:21Z",
+      "snapshot": [
+        {
+          "vendor": "OpenAI",
+          "current_status": {
+            "indicator": "none",
+            "description": "All Systems Operational"
+          },
+          "incidents_7d": 1,
+          "incidents_30d": 22,
+          "api_load_hits_7d": 1,
+          "api_load_hits_30d": 16,
+          "latest_incident": {
+            "title": "Elevated errors with ChatGPT Work and Projects",
+            "date": "2027-01-01"
+          },
+          "signal_level": "elevated",
+          "oldest_fetched_at": "2026-12-01T14:43:33+00:00",
+          "history_added_30d": 0,
+          "coverage_warning": null,
+          "error": null,
+          "stale": false
+        },
+        {
+          "vendor": "Anthropic",
+          "current_status": {
+            "indicator": "none",
+            "description": "All Systems Operational"
+          },
+          "incidents_7d": 2,
+          "incidents_30d": 7,
+          "api_load_hits_7d": 0,
+          "api_load_hits_30d": 3,
+          "latest_incident": {
+            "title": "Some purchases in the Claude iOS app failed or were delayed",
+            "date": "2026-12-31"
+          },
+          "signal_level": "normal",
+          "oldest_fetched_at": "2026-09-03T13:26:04.201000+00:00",
+          "history_added_30d": 0,
+          "coverage_warning": null,
+          "error": null,
+          "stale": false
+        }
+      ]
+    },
+    "M2": {
+      "high_price_pct": 22.86,
+      "total_models": 490,
+      "top_model": "DeepSeek V4.1 Flash 1214",
+      "observed_at": "2027-01-02T01:06:32Z",
+      "snapshot": {
+        "total_models": 490,
+        "free_models": 15,
+        "high_price_models": 112,
+        "high_price_pct": 22.86,
+        "unknown_prompt_prices": 9,
+        "vendor_counts": {
+          "OpenAI": 94,
+          "Anthropic": 37,
+          "Google": 52,
+          "DeepSeek": 22,
+          "MiniMax": 6
+        },
+        "top_models": [
+          "DeepSeek V4.1 Flash 1214",
+          "DeepSeek V4.1 Flash 1017",
+          "Hy4.1 flash"
+        ],
+        "ranking_as_of": "2027-01-01",
+        "programming_share_pct": null,
+        "programming_as_of": null,
+        "signal_level": "normal",
+        "summary_note": "在架 490 个，免费 15 个；输入价 ≥ $2/百万 tokens 的模型 112 个（22.86%）。动态或缺失输入价 9 个。",
+        "sources": [
+          "https://openrouter.ai/api/v1/models",
+          "https://openrouter.ai/rankings?view=week",
+          "https://openrouter.ai/api/v1/classifications/task"
+        ],
+        "error": "Programming 份额不可用（HTTP 401）",
+        "updated_at": "2027-01-02T01:06:32Z"
+      }
+    },
+    "M3": {
+      "h100_median_dph_usd": 2.5336,
+      "h100_min_dph_usd": 1.7344,
+      "h100_available_count": 23,
+      "h100_total_count": null,
+      "h100_rented_count": null,
+      "h100_idle_rate_pct": null,
+      "h100_rental_rate_pct": null,
+      "b200_median_dph_usd": 7.501,
+      "available_count": 128,
+      "observed_at": "2027-01-02T01:06:31Z",
+      "snapshot": {
+        "gpus": {
+          "H100_SXM": {
+            "available_count": 13,
+            "min_dph_usd": 1.7344,
+            "median_dph_usd": 2.4022,
+            "spread_dph_usd": 0.6678,
+            "idle_rate_pct": null
+          },
+          "H100_PCIE": {
+            "available_count": 10,
+            "min_dph_usd": 2.3194,
+            "median_dph_usd": 2.5336,
+            "spread_dph_usd": 0.2142,
+            "idle_rate_pct": null
+          },
+          "H200": {
+            "available_count": 47,
+            "min_dph_usd": 3.7425,
+            "median_dph_usd": 4.0145,
+            "spread_dph_usd": 0.272,
+            "idle_rate_pct": null
+          },
+          "B200": {
+            "available_count": 58,
+            "min_dph_usd": 5.7194,
+            "median_dph_usd": 7.501,
+            "spread_dph_usd": 1.7816,
+            "idle_rate_pct": null
+          }
+        },
+        "h100": {
+          "available_count": 23,
+          "min_dph_usd": 1.7344,
+          "median_dph_usd": 2.5336,
+          "spread_dph_usd": 0.7992,
+          "idle_rate_pct": null,
+          "total_count": null,
+          "rented_count": null,
+          "rental_rate_pct": null
+        },
+        "signal_level": "elevated",
+        "available_count": 128,
+        "idle_rate_pct": null,
+        "summary_note": "H100 偏松。按需挂牌价按 GPU ID 去重，每张卡采用最低折算时价。",
+        "error": "H100 在架总数及租用率不可用（未返回可核验的 H100 已租样本）",
+        "source_error": "H100 在架总数及租用率不可用（未返回可核验的 H100 已租样本）",
+        "source": "https://console.vast.ai/api/v0/bundles/",
+        "updated_at": "2027-01-02T01:06:31Z"
+      }
+    },
+    "U1": {
+      "ym": "2026-11",
+      "revenue_ntd_billion": 561.907,
+      "yoy_pct": 63.5,
+      "mom_pct": -4.26,
+      "observed_at": "2027-01-02T01:06:32Z",
+      "snapshot": {
+        "fetched_at": "2027-01-02T01:06:32Z",
+        "source_url": "https://investor.tsmc.com/english/monthly-revenue/2026",
+        "monthly": [
+          {
+            "ym": "2026-06",
+            "revenue_ntd_billion": 442.68,
+            "yoy_pct": 67.9,
+            "mom_pct": 6.16
+          },
+          {
+            "ym": "2026-07",
+            "revenue_ntd_billion": 467.58,
+            "yoy_pct": 44.7,
+            "mom_pct": 5.62
+          },
+          {
+            "ym": "2026-08",
+            "revenue_ntd_billion": 514.806,
+            "yoy_pct": 53.3,
+            "mom_pct": 10.1
+          },
+          {
+            "ym": "2026-09",
+            "revenue_ntd_billion": 511.857,
+            "yoy_pct": 54.6,
+            "mom_pct": -0.57
+          },
+          {
+            "ym": "2026-10",
+            "revenue_ntd_billion": 586.89,
+            "yoy_pct": 59.7,
+            "mom_pct": 14.66
+          },
+          {
+            "ym": "2026-11",
+            "revenue_ntd_billion": 561.907,
+            "yoy_pct": 63.5,
+            "mom_pct": -4.26
+          }
+        ],
+        "trend_series": [
+          67.9,
+          44.7,
+          53.3,
+          54.6,
+          59.7,
+          63.5
+        ],
+        "signal_level": "normal",
+        "signal_reason": "同比达到 30% 且未连续两个月走弱",
+        "error": null
+      }
+    }
   }
 }

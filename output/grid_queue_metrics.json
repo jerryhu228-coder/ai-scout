@@ -19,7 +19,7 @@
         "eligibility_rate_pct": 93.26,
         "summary_note": "Batch Zero 申请 166.798 GW，资格通过 155.555 GW，实际通电转化率待披露",
         "stale": false,
-        "fetched_at": "2027-01-01T06:00:42Z"
+        "fetched_at": "2027-01-02T01:06:17Z"
       },
       "PJM": {
         "status": "ok",
@@ -31,10 +31,10 @@
         "forecast_year": 2027,
         "scope": "无独立负荷并网队列，仅列年度预测调整申报单位，不能换算为项目数或容量",
         "stale": false,
-        "fetched_at": "2027-01-01T06:00:43Z"
+        "fetched_at": "2027-01-02T01:06:19Z"
       }
     },
-    "fetched_at": "2027-01-01T06:00:43Z",
+    "fetched_at": "2027-01-02T01:06:19Z",
     "stale": false,
     "source_error": {
       "ERCOT": "未核实同批次获批送电、实际通电容量"
@@ -43,5 +43,5 @@
     "status": "partial",
     "signal_level": "normal"
   },
-  "updated_at": "2027-01-01T06:00:43Z"
+  "updated_at": "2027-01-02T01:06:19Z"
 }

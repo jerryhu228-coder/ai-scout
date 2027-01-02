@@ -3,8 +3,8 @@
     "source_url": "https://www.deq.virginia.gov/news-info/shortcuts/permits/air/issued-air-permits-for-data-centers",
     "status": "unavailable",
     "stale": false,
-    "source_error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>",
+    "source_error": "HTTPError: HTTP Error 403: Forbidden",
     "signal_level": "unknown"
   },
-  "updated_at": "2027-01-01T01:35:58Z"
+  "updated_at": "2027-01-02T01:00:15Z"
 }

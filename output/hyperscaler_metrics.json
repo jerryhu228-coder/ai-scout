@@ -2,8 +2,8 @@
   "hiring": {
     "vendors": {
       "AWS": {
-        "status": "ok",
-        "source_error": null,
+        "status": "unavailable",
+        "source_error": "IncompleteRead: IncompleteRead(633437 bytes read)",
         "source_url": "https://www.amazon.jobs/en/search.json",
         "count": 122,
         "keyword_hits": {
@@ -143,7 +143,7 @@
           "10608485": "Controls Technician, AWS DC Acquisition & Construction - VAR"
         },
         "method": "按招聘编号去重并筛选基建岗标题",
-        "stale": false,
+        "stale": true,
         "fetched_at": "2027-01-01T06:00:39Z"
       },
       "Microsoft": {
@@ -153,8 +153,8 @@
         "source_error": "ValueError: 原接口 URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gcsservices.careers.microsoft.com'. (_ssl.c:1082)> / 微软招聘站 HTTPError: HTTP Error 429: Too Many Requests"
       },
       "Google": {
-        "status": "ok",
-        "source_error": null,
+        "status": "unavailable",
+        "source_error": "TimeoutError: The read operation timed out",
         "source_url": "https://www.google.com/about/careers/applications/jobs/results/",
         "count": 9,
         "keyword_hits": {
@@ -181,7 +181,7 @@
           "103122909202916038": "program manager data center construction"
         },
         "method": "按招聘编号去重并筛选基建岗标题",
-        "stale": false,
+        "stale": true,
         "fetched_at": "2027-01-01T06:00:15Z"
       },
       "Meta": {
@@ -201,7 +201,7 @@
         },
         "method": "Greenhouse 全量标题筛选",
         "stale": false,
-        "fetched_at": "2027-01-01T06:00:04Z"
+        "fetched_at": "2027-01-02T01:05:21Z"
       }
     },
     "counts": {
@@ -213,11 +213,13 @@
     "change": 0,
     "change_pct": 0.0,
     "coverage_changed": false,
-    "status": "partial",
+    "status": "unavailable",
     "fetched_at": "2027-01-01T06:00:39Z",
-    "stale": false,
+    "stale": true,
     "source_error": {
+      "AWS": "IncompleteRead: IncompleteRead(633437 bytes read)",
       "Microsoft": "ValueError: 原接口 URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gcsservices.careers.microsoft.com'. (_ssl.c:1082)> / 微软招聘站 HTTPError: HTTP Error 429: Too Many Requests",
+      "Google": "TimeoutError: The read operation timed out",
       "Meta": "ValueError: https://www.metacareers.com/jobs?q=%22Data+Center+Electrical%22&page=1 职位与编号匹配 0 条，结果总数未披露，无法核验完整列表"
     },
     "signal_level": "elevated",
@@ -253,11 +255,11 @@
     "output_mean_usd": 17.525,
     "input_median_usd": 2.75,
     "output_median_usd": 13.75,
-    "total_models": 489,
+    "total_models": 490,
     "free_models": 15,
-    "free_pct": 3.07,
+    "free_pct": 3.06,
     "free_change": 0,
-    "previous_day": "2026-12-30",
+    "previous_day": "2027-01-01",
     "changes": {
       "openai/gpt-6.3-astra": {
         "input_usd": 0.0,
@@ -272,17 +274,17 @@
         "output_usd": 0.0
       },
       "deepseek/deepseek-v4-pro": {
-        "input_usd": 0.41,
-        "output_usd": 1.0931
+        "input_usd": 0.0,
+        "output_usd": 0.0
       }
     },
-    "direction": "涨价",
-    "changed_models": 1,
+    "direction": "持平",
+    "changed_models": 0,
     "price_cuts": 0,
-    "price_hikes": 2,
+    "price_hikes": 0,
     "signal_level": "normal",
     "stale": false,
-    "fetched_at": "2027-01-01T06:00:04Z"
+    "fetched_at": "2027-01-02T01:05:21Z"
   },
-  "updated_at": "2027-01-01T06:00:39Z"
+  "updated_at": "2027-01-02T01:06:15Z"
 }

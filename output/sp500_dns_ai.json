@@ -1,12 +1,9 @@
 {
   "sp500_dns_ai": {
-    "status": "partial",
-    "source_error": {
-      "lilly.com": "URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>",
-      "stopped": "本轮停止查询其余域名"
-    },
+    "status": "ok",
+    "source_error": null,
     "source_url": "https://dns.google/resolve",
-    "fetched_at": "2027-01-01T01:54:09Z",
+    "fetched_at": "2027-01-02T01:00:21Z",
     "stale": false,
     "signal_level": "normal",
     "sample_size": 50,
@@ -30,10 +27,40 @@
       "coca-cola.com",
       "pepsico.com",
       "mcdonalds.com",
-      "disney.com"
+      "disney.com",
+      "lilly.com",
+      "jnj.com",
+      "abbvie.com",
+      "merck.com",
+      "pfizer.com",
+      "cat.com",
+      "deere.com",
+      "geaerospace.com",
+      "rtx.com",
+      "tesla.com",
+      "exxonmobil.com",
+      "chevron.com",
+      "conocophillips.com",
+      "nexteraenergy.com",
+      "gevernova.com",
+      "microsoft.com",
+      "google.com",
+      "meta.com",
+      "oracle.com",
+      "ibm.com",
+      "nvidia.com",
+      "amd.com",
+      "intel.com",
+      "qualcomm.com",
+      "broadcom.com",
+      "apple.com",
+      "cisco.com",
+      "arista.com",
+      "paloaltonetworks.com",
+      "crowdstrike.com"
     ],
-    "queried_count": 20,
-    "matched_count": 6,
+    "queried_count": 50,
+    "matched_count": 15,
     "matches": [
       {
         "ticker": "WFC",
@@ -82,10 +109,82 @@
         "vendors": [
           "OpenAI"
         ]
+      },
+      {
+        "ticker": "PFE",
+        "sector": "医药",
+        "domain": "pfizer.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "NEE",
+        "sector": "能源与公用事业",
+        "domain": "nexteraenergy.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "MSFT",
+        "sector": "平台与软件",
+        "domain": "microsoft.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "META",
+        "sector": "平台与软件",
+        "domain": "meta.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "sector": "半导体",
+        "domain": "nvidia.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "sector": "半导体",
+        "domain": "amd.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "sector": "半导体",
+        "domain": "intel.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "ANET",
+        "sector": "硬件与网络",
+        "domain": "arista.com",
+        "vendors": [
+          "OpenAI"
+        ]
+      },
+      {
+        "ticker": "CRWD",
+        "sector": "硬件与网络",
+        "domain": "crowdstrike.com",
+        "vendors": [
+          "OpenAI"
+        ]
       }
     ],
     "vendor_counts": {
-      "OpenAI": 6,
+      "OpenAI": 15,
       "Anthropic": 0,
       "Cursor": 0
     },
@@ -94,8 +193,8 @@
       "Anthropic": 0.0,
       "Cursor": 0.0
     },
-    "value": "6 家",
-    "summary_note": "有效查询 20/50 家 · 厂商覆盖率按有效样本计算"
+    "value": "15 家",
+    "summary_note": "有效查询 50/50 家 · 厂商覆盖率按有效样本计算"
   },
-  "updated_at": "2027-01-01T01:54:09Z"
+  "updated_at": "2027-01-02T01:00:21Z"
 }

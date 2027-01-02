@@ -3,7 +3,7 @@
     "status": "ok",
     "source_error": null,
     "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-    "fetched_at": "2027-01-01T06:00:00Z",
+    "fetched_at": "2027-01-02T01:05:16Z",
     "stale": false,
     "signal_level": "normal",
     "ym": "2027-01",
@@ -38,9 +38,9 @@
     "catalog_version": "2026.12.31",
     "date_released": "2026-12-31T16:00:17.7836Z",
     "catalog_count": 1883,
-    "window_start": "2026-12-03",
-    "window_end": "2027-01-01",
-    "last_30d_count": 73,
+    "window_start": "2026-12-04",
+    "window_end": "2027-01-02",
+    "last_30d_count": 72,
     "latest": [
       {
         "cveID": "CVE-2026-160777",
@@ -133,8 +133,8 @@
         "knownRansomwareCampaignUse": "Unknown"
       }
     ],
-    "value": "73 条",
+    "value": "72 条",
     "summary_note": "近 30 天新增 · 本月尚未结束"
   },
-  "updated_at": "2027-01-01T06:00:00Z"
+  "updated_at": "2027-01-02T01:05:16Z"
 }

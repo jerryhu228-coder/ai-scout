@@ -3,8 +3,8 @@
     "source_url": "https://www.reddit.com/r/",
     "status": "unavailable",
     "stale": false,
-    "source_error": "ValueError: {'ClaudeAI': 'TimeoutError: The read operation timed out'}",
+    "source_error": "ValueError: {'ClaudeAI': 'JSON: HTTPError: HTTP Error 403: Blocked / HTTPError: HTTP Error 404: Not Found', 'OpenAI': 'JSON: HTTPError: HTTP Error 403: Blocked / HTTPError: HTTP Error 429: Too Many Requests'}",
     "signal_level": "unknown"
   },
-  "updated_at": "2027-01-01T02:11:28Z"
+  "updated_at": "2027-01-02T01:01:02Z"
 }

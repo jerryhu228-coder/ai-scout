@@ -2,13 +2,13 @@
   "clinicaltrials_ai": {
     "status": "ok",
     "source_error": null,
-    "source_url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22artificial+intelligence%22+OR+%22machine+learning%22+OR+%22large+language+model%22&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-02-01%2C+2027-01-01%5D&sort=StudyFirstPostDate%3Adesc&fields=NCTId%2CStudyFirstPostDate&format=json&pageSize=1000&countTotal=true",
-    "fetched_at": "2027-01-01T05:42:25Z",
+    "source_url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22artificial+intelligence%22+OR+%22machine+learning%22+OR+%22large+language+model%22&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-02-01%2C+2027-01-02%5D&sort=StudyFirstPostDate%3Adesc&fields=NCTId%2CStudyFirstPostDate&format=json&pageSize=1000&countTotal=true",
+    "fetched_at": "2027-01-02T01:04:43Z",
     "stale": false,
     "signal_level": "normal",
     "query": "\"artificial intelligence\" OR \"machine learning\" OR \"large language model\"",
     "window_start": "2026-02-01",
-    "window_end": "2027-01-01",
+    "window_end": "2027-01-02",
     "ym": "2027-01",
     "months": [
       "2026-02",
@@ -43,5 +43,5 @@
     "value": "1,829 项",
     "summary_note": "12 个月首次公示 AI 试验 · 含当月"
   },
-  "updated_at": "2027-01-01T05:42:25Z"
+  "updated_at": "2027-01-02T01:04:43Z"
 }

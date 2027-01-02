@@ -1,11 +1,11 @@
 {
   "sec_cyber_105": {
-    "status": "ok",
-    "source_error": null,
+    "status": "unavailable",
+    "source_error": "ValueError: D16 已触发同源降级，跳过查询 · ValueError: SEC 停止同源请求 · HTTPError: HTTP Error 500: Internal Server Error",
     "source_url": "https://efts.sec.gov/LATEST/search-index?q=%22Item+1.05%22+OR+%22material+cybersecurity+incident%22&forms=8-K&dateRange=custom&startdt=2026-10-03&enddt=2026-12-31&size=10000",
     "fetched_at": "2027-01-01T01:10:37Z",
-    "stale": false,
-    "signal_level": "normal",
+    "stale": true,
+    "signal_level": "unknown",
     "query": "\"Item 1.05\" OR \"material cybersecurity incident\"",
     "window_start": "2026-10-03",
     "window_end": "2026-12-31",
@@ -50,5 +50,5 @@
     "value": "3 份",
     "summary_note": "近 30 天 · 近 90 天 4 份"
   },
-  "updated_at": "2027-01-01T01:10:37Z"
+  "updated_at": "2027-01-02T01:00:10Z"
 }

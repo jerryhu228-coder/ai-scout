@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:00:56Z",
+  "updated_at": "2027-01-02T01:06:32Z",
   "status_pages": [
     {
       "vendor": "OpenAI",
@@ -45,12 +45,12 @@
     }
   ],
   "placeholders": [],
-  "status_pages_updated_at": "2027-01-01T06:00:46Z",
+  "status_pages_updated_at": "2027-01-02T01:06:21Z",
   "openrouter": {
-    "total_models": 489,
+    "total_models": 490,
     "free_models": 15,
     "high_price_models": 112,
-    "high_price_pct": 22.9,
+    "high_price_pct": 22.86,
     "unknown_prompt_prices": 9,
     "vendor_counts": {
       "OpenAI": 94,
@@ -64,67 +64,67 @@
       "DeepSeek V4.1 Flash 1017",
       "Hy4.1 flash"
     ],
-    "ranking_as_of": "2026-12-31",
+    "ranking_as_of": "2027-01-01",
     "programming_share_pct": null,
     "programming_as_of": null,
     "signal_level": "normal",
-    "summary_note": "在架 489 个，免费 15 个；输入价 ≥ $2/百万 tokens 的模型 112 个（22.90%）。动态或缺失输入价 9 个。",
+    "summary_note": "在架 490 个，免费 15 个；输入价 ≥ $2/百万 tokens 的模型 112 个（22.86%）。动态或缺失输入价 9 个。",
     "sources": [
       "https://openrouter.ai/api/v1/models",
       "https://openrouter.ai/rankings?view=week",
       "https://openrouter.ai/api/v1/classifications/task"
     ],
     "error": "Programming 份额不可用（HTTP 401）",
-    "updated_at": "2027-01-01T06:00:56Z"
+    "updated_at": "2027-01-02T01:06:32Z"
   },
   "vast_ai": {
     "gpus": {
       "H100_SXM": {
-        "available_count": 8,
-        "min_dph_usd": 2.3889,
-        "median_dph_usd": 3.4027,
-        "spread_dph_usd": 1.0138,
+        "available_count": 13,
+        "min_dph_usd": 1.7344,
+        "median_dph_usd": 2.4022,
+        "spread_dph_usd": 0.6678,
         "idle_rate_pct": null
       },
       "H100_PCIE": {
-        "available_count": 1,
-        "min_dph_usd": 2.5356,
-        "median_dph_usd": 2.5356,
-        "spread_dph_usd": 0.0,
+        "available_count": 10,
+        "min_dph_usd": 2.3194,
+        "median_dph_usd": 2.5336,
+        "spread_dph_usd": 0.2142,
         "idle_rate_pct": null
       },
       "H200": {
-        "available_count": 50,
-        "min_dph_usd": 3.732,
-        "median_dph_usd": 3.9281,
-        "spread_dph_usd": 0.196,
+        "available_count": 47,
+        "min_dph_usd": 3.7425,
+        "median_dph_usd": 4.0145,
+        "spread_dph_usd": 0.272,
         "idle_rate_pct": null
       },
       "B200": {
-        "available_count": 67,
-        "min_dph_usd": 6.2378,
-        "median_dph_usd": 7.5005,
-        "spread_dph_usd": 1.2627,
+        "available_count": 58,
+        "min_dph_usd": 5.7194,
+        "median_dph_usd": 7.501,
+        "spread_dph_usd": 1.7816,
         "idle_rate_pct": null
       }
     },
     "h100": {
-      "available_count": 9,
-      "min_dph_usd": 2.3889,
-      "median_dph_usd": 3.4027,
-      "spread_dph_usd": 1.0138,
+      "available_count": 23,
+      "min_dph_usd": 1.7344,
+      "median_dph_usd": 2.5336,
+      "spread_dph_usd": 0.7992,
       "idle_rate_pct": null,
       "total_count": null,
       "rented_count": null,
       "rental_rate_pct": null
     },
-    "signal_level": "normal",
-    "available_count": 126,
+    "signal_level": "elevated",
+    "available_count": 128,
     "idle_rate_pct": null,
-    "summary_note": "H100 紧缺坚挺。按需挂牌价按 GPU ID 去重，每张卡采用最低折算时价。",
+    "summary_note": "H100 偏松。按需挂牌价按 GPU ID 去重，每张卡采用最低折算时价。",
     "error": "H100 在架总数及租用率不可用（未返回可核验的 H100 已租样本）",
     "source_error": "H100 在架总数及租用率不可用（未返回可核验的 H100 已租样本）",
     "source": "https://console.vast.ai/api/v0/bundles/",
-    "updated_at": "2027-01-01T06:00:55Z"
+    "updated_at": "2027-01-02T01:06:31Z"
   }
 }

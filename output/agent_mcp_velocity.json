@@ -2,74 +2,73 @@
   "agent_mcp_velocity": {
     "status": "partial",
     "source_error": {
-      "crewai": "HTTPError: HTTP Error 429: Too Many Requests",
-      "openai-agents": "ValueError: PyPI Stats 已限流，本轮停止请求"
+      "openai-agents": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "source_url": "https://api.npmjs.org/downloads/range/last-month/@modelcontextprotocol/sdk",
-    "fetched_at": "2027-01-01T02:36:29Z",
+    "fetched_at": "2027-01-02T01:01:06Z",
     "stale": false,
     "signal_level": "unknown",
     "packages": {
       "@modelcontextprotocol/sdk": {
-        "window_end": "2026-12-30",
-        "weekly_downloads": 95209133,
-        "previous_week": 103136681,
-        "month_end": "2026-12-30",
-        "downloads_30d": 436128860,
-        "wow_pct": -7.69,
+        "window_end": "2026-12-31",
+        "weekly_downloads": 93081963,
+        "previous_week": 101639259,
+        "month_end": "2026-12-31",
+        "downloads_30d": 432024246,
+        "wow_pct": -8.42,
         "status": "ok",
         "stale": false,
-        "fetched_at": "2027-01-01T02:36:29Z",
+        "fetched_at": "2027-01-02T01:01:06Z",
         "source_url": "https://api.npmjs.org/downloads/range/last-month/@modelcontextprotocol/sdk",
         "source_error": null
       },
       "mcp": {
-        "window_end": "2026-12-30",
-        "weekly_downloads": 105078507,
-        "previous_week": 102335335,
+        "window_end": "2026-12-31",
+        "weekly_downloads": 104300102,
+        "previous_week": 102984733,
         "month_end": "2026-12-31",
         "downloads_30d": 430897324,
-        "wow_pct": 2.68,
+        "wow_pct": 1.28,
         "recent_week": 104300102,
         "recent_month": 430897324,
         "history_url": "https://pypistats.org/api/packages/mcp/overall?mirrors=false",
         "status": "ok",
         "stale": false,
-        "fetched_at": "2027-01-01T02:36:29Z",
+        "fetched_at": "2027-01-02T01:01:06Z",
         "source_url": "https://pypistats.org/api/packages/mcp/recent",
         "source_error": null
       },
       "langgraph": {
-        "window_end": "2026-12-30",
-        "weekly_downloads": 12765145,
-        "previous_week": 15023726,
+        "window_end": "2026-12-31",
+        "weekly_downloads": 12547617,
+        "previous_week": 14509186,
         "month_end": "2026-12-31",
         "downloads_30d": 63001863,
-        "wow_pct": -15.03,
+        "wow_pct": -13.52,
         "recent_week": 12547617,
         "recent_month": 63001863,
         "history_url": "https://pypistats.org/api/packages/langgraph/overall?mirrors=false",
         "status": "ok",
         "stale": false,
-        "fetched_at": "2027-01-01T02:36:29Z",
+        "fetched_at": "2027-01-02T01:01:06Z",
         "source_url": "https://pypistats.org/api/packages/langgraph/recent",
         "source_error": null
       },
       "crewai": {
-        "window_end": "2026-12-23",
-        "weekly_downloads": 598073,
-        "previous_week": 595918,
-        "month_end": "2026-12-24",
-        "downloads_30d": 2516567,
-        "wow_pct": 0.36,
-        "recent_week": 596227,
-        "recent_month": 2516567,
+        "window_end": "2026-12-31",
+        "weekly_downloads": 588877,
+        "previous_week": 596227,
+        "month_end": "2026-12-31",
+        "downloads_30d": 2544110,
+        "wow_pct": -1.23,
+        "recent_week": 588877,
+        "recent_month": 2544110,
         "history_url": "https://pypistats.org/api/packages/crewai/overall?mirrors=false",
-        "status": "unavailable",
-        "stale": true,
-        "fetched_at": "2026-12-25T03:06:45Z",
+        "status": "ok",
+        "stale": false,
+        "fetched_at": "2027-01-02T01:01:06Z",
         "source_url": "https://pypistats.org/api/packages/crewai/recent",
-        "source_error": "HTTPError: HTTP Error 429: Too Many Requests"
+        "source_error": null
       },
       "openai-agents": {
         "window_end": "2026-12-23",
@@ -85,16 +84,16 @@
         "stale": true,
         "fetched_at": "2026-12-25T03:06:45Z",
         "source_url": "https://pypistats.org/api/packages/openai-agents/recent",
-        "source_error": "ValueError: PyPI Stats 已限流，本轮停止请求"
+        "source_error": "HTTPError: HTTP Error 429: Too Many Requests"
       }
     },
-    "window_end": "2026-12-30",
-    "weekly_subtotal": 213052785,
+    "window_end": "2026-12-31",
+    "weekly_subtotal": 210518559,
     "total_weekly_downloads": null,
     "previous_week": null,
     "wow_pct": null,
-    "value": "213,052,785 次",
-    "summary_note": "周下载 · 3/5 包"
+    "value": "210,518,559 次",
+    "summary_note": "周下载 · 4/5 包"
   },
-  "updated_at": "2027-01-01T02:36:29Z"
+  "updated_at": "2027-01-02T01:01:06Z"
 }

@@ -3,7 +3,7 @@
     "status": "ok",
     "source_error": null,
     "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCU335311335311",
-    "fetched_at": "2027-01-01T05:59:54Z",
+    "fetched_at": "2027-01-02T01:05:11Z",
     "stale": false,
     "signal_level": "normal",
     "series_id": "PCU335311335311",
@@ -66,5 +66,5 @@
     "value": "482.724",
     "summary_note": "2026-11 · 同比 +5.91% · 环比 +0.06%"
   },
-  "updated_at": "2027-01-01T05:59:54Z"
+  "updated_at": "2027-01-02T01:05:11Z"
 }

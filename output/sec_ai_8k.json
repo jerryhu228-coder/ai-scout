@@ -1,11 +1,11 @@
 {
   "sec_ai_8k": {
-    "status": "partial",
-    "source_error": "EFTS 返回 100/1788 份命中文档，未确认全量",
+    "status": "unavailable",
+    "source_error": "ValueError: SEC 停止同源请求 · HTTPError: HTTP Error 500: Internal Server Error",
     "source_url": "https://efts.sec.gov/LATEST/search-index?q=%22AI+agent%22+OR+%22artificial+intelligence%22&forms=8-K&dateRange=custom&startdt=2026-10-03&enddt=2026-12-31&size=10000",
     "fetched_at": "2027-01-01T01:10:35Z",
-    "stale": false,
-    "signal_level": "normal",
+    "stale": true,
+    "signal_level": "unknown",
     "query": "\"AI agent\" OR \"artificial intelligence\"",
     "window_start": "2026-10-03",
     "window_end": "2026-12-31",
@@ -123,5 +123,5 @@
     "value": "≥19 份",
     "summary_note": "近 30 天 · 近 90 天 ≥77 份"
   },
-  "updated_at": "2027-01-01T01:10:35Z"
+  "updated_at": "2027-01-02T01:00:10Z"
 }

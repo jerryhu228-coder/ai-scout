@@ -1,100 +1,100 @@
 {
-  "updated_at": "2027-01-01T06:15:50Z",
+  "updated_at": "2027-01-02T01:06:47Z",
   "sdk_downloads": {
     "error": null,
     "source": "npm",
-    "start_date": "2026-11-05",
-    "end_date": "2026-12-30",
+    "start_date": "2026-11-06",
+    "end_date": "2026-12-31",
     "week_ends": [
-      "2026-11-11",
-      "2026-11-18",
-      "2026-11-25",
-      "2026-12-02",
-      "2026-12-09",
-      "2026-12-16",
-      "2026-12-23",
-      "2026-12-30"
+      "2026-11-12",
+      "2026-11-19",
+      "2026-11-26",
+      "2026-12-03",
+      "2026-12-10",
+      "2026-12-17",
+      "2026-12-24",
+      "2026-12-31"
     ],
-    "total_weekly_downloads": 237669809,
+    "total_weekly_downloads": 233448493,
     "wow_pct": -7.65,
     "packages": {
       "openai": {
-        "weekly_downloads": 59324153,
-        "wow_pct": -9.92,
+        "weekly_downloads": 58542678,
+        "wow_pct": -8.64,
         "trend_series": [
-          57709553,
-          61498968,
-          61512078,
-          61292332,
-          68964379,
-          69179838,
-          65854815,
-          59324153
+          57897784,
+          61851531,
+          59684191,
+          64260708,
+          69050732,
+          68611694,
+          64076056,
+          58542678
         ],
-        "source_url": "https://api.npmjs.org/downloads/range/2026-11-05:2026-12-30/openai"
+        "source_url": "https://api.npmjs.org/downloads/range/2026-11-06:2026-12-31/openai"
       },
       "@anthropic-ai/sdk": {
-        "weekly_downloads": 79705699,
-        "wow_pct": -5.37,
+        "weekly_downloads": 78404701,
+        "wow_pct": -5.7,
         "trend_series": [
-          68101243,
-          74257906,
-          73653379,
-          72981436,
-          82609199,
-          85085365,
-          84225585,
-          79705699
+          68632182,
+          74772193,
+          71369630,
+          76384649,
+          83268728,
+          84410966,
+          83147152,
+          78404701
         ],
-        "source_url": "https://api.npmjs.org/downloads/range/2026-11-05:2026-12-30/@anthropic-ai%2Fsdk"
+        "source_url": "https://api.npmjs.org/downloads/range/2026-11-06:2026-12-31/@anthropic-ai%2Fsdk"
       },
       "@modelcontextprotocol/sdk": {
-        "weekly_downloads": 95209133,
-        "wow_pct": -7.69,
+        "weekly_downloads": 93081963,
+        "wow_pct": -8.42,
         "trend_series": [
-          87494194,
-          93275937,
-          91258233,
-          88752067,
-          100419668,
-          103281417,
-          103136681,
-          95209133
+          87824410,
+          94097667,
+          87805927,
+          92827523,
+          100894758,
+          102774264,
+          101639259,
+          93081963
         ],
-        "source_url": "https://api.npmjs.org/downloads/range/2026-11-05:2026-12-30/@modelcontextprotocol%2Fsdk"
+        "source_url": "https://api.npmjs.org/downloads/range/2026-11-06:2026-12-31/@modelcontextprotocol%2Fsdk"
       },
       "langchain": {
-        "weekly_downloads": 3430824,
-        "wow_pct": -17.25,
+        "weekly_downloads": 3419151,
+        "wow_pct": -13.1,
         "trend_series": [
-          3985795,
-          4216519,
-          3950231,
-          3866538,
-          4335382,
-          4622768,
-          4146152,
-          3430824
+          3966598,
+          4264339,
+          3767910,
+          4036986,
+          4351144,
+          4644906,
+          3934443,
+          3419151
         ],
-        "source_url": "https://api.npmjs.org/downloads/range/2026-11-05:2026-12-30/langchain"
+        "source_url": "https://api.npmjs.org/downloads/range/2026-11-06:2026-12-31/langchain"
       }
     },
     "trend_series": [
-      217290785,
-      233249330,
-      230373921,
-      226892373,
-      256328628,
-      262169388,
-      257363233,
-      237669809
+      218320974,
+      234985730,
+      222627658,
+      237509866,
+      257565362,
+      260441830,
+      252796910,
+      233448493
     ],
     "signal_level": "elevated",
-    "fetched_at": "2027-01-01T06:01:05Z",
+    "fetched_at": "2027-01-02T01:06:43Z",
     "stale": false
   },
   "ai_cves": {
-    "error": null,
+    "error": "NVD · HTTP Error 500: Internal Server Error",
     "start_date": "2026-12-02",
     "end_date": "2026-12-31",
     "week_ends": [
@@ -142,14 +142,14 @@
     "source": "NVD",
     "source_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-12-02T00%3A00%3A00.000Z&pubEndDate=2026-12-31T23%3A59%3A59.999Z&resultsPerPage=2000&noRejected",
     "fetched_at": "2027-01-01T06:15:50Z",
-    "stale": false
+    "stale": true
   },
   "app_store": {
     "error": null,
     "source": "Apple iTunes RSS",
     "source_url": "https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/json",
-    "feed_updated_at": "2026-12-31T22:00:17-07:00",
-    "end_date": "2026-12-31",
+    "feed_updated_at": "2027-01-01T17:06:19-07:00",
+    "end_date": "2027-01-01",
     "sample": {
       "6448311069": "ChatGPT",
       "6473753684": "Claude",
@@ -170,25 +170,25 @@
         "title": "ChatGPT"
       },
       {
-        "rank": 12,
+        "rank": 11,
         "app_id": "6473753684",
         "name": "Claude",
         "title": "Claude by Anthropic"
       },
       {
-        "rank": 23,
+        "rank": 17,
         "app_id": "1500855883",
         "name": "CapCut",
         "title": "CapCut: Video & Photo Editor"
       },
       {
-        "rank": 37,
+        "rank": 36,
         "app_id": "6670324846",
         "name": "Grok",
         "title": "Grok"
       },
       {
-        "rank": 65,
+        "rank": 62,
         "app_id": "1668000334",
         "name": "Perplexity",
         "title": "Perplexity: AI Agent & Search"
@@ -197,7 +197,7 @@
     "seats": 5,
     "best_rank": 1,
     "signal_level": "normal",
-    "fetched_at": "2027-01-01T06:00:44Z",
+    "fetched_at": "2027-01-02T01:06:20Z",
     "stale": false
   },
   "vscode": {
@@ -207,12 +207,12 @@
     "plugins": {
       "GitHub.copilot": {
         "name": "GitHub Copilot",
-        "installs": 75102502,
+        "installs": 75104374,
         "rating": 4.077212810516357
       },
       "saoudrizwan.claude-dev": {
         "name": "Cline",
-        "installs": 6381546,
+        "installs": 6387535,
         "rating": 3.9315476417541504
       },
       "RooVeterinaryInc.roo-cline": {
@@ -222,19 +222,19 @@
       },
       "Continue.continue": {
         "name": "Continue",
-        "installs": 4773169,
+        "installs": 4775860,
         "rating": 3.130000114440918
       },
       "Codeium.codeium": {
         "name": "Windsurf (Codeium)",
-        "installs": 3977631,
+        "installs": 3977632,
         "rating": 4.726222991943359
       }
     },
-    "end_date": "2027-01-01",
-    "total_installs": 92355622,
+    "end_date": "2027-01-02",
+    "total_installs": 92366175,
     "signal_level": "normal",
-    "fetched_at": "2027-01-01T06:00:45Z",
+    "fetched_at": "2027-01-02T01:06:20Z",
     "stale": false
   }
 }
